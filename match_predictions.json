@@ -90657,7 +90657,7 @@
       }
     ],
     "pool_round": 1,
-    "final_sent": false,
+    "final_sent": true,
     "result_sent": false,
     "test_mode": false,
     "context_prefetch_attempt_at": "2026-12-08T18:31:40.458009+00:00",
@@ -91704,13 +91704,81 @@
     "consensus_status": "FINAL",
     "image_required": true,
     "photo_delivery": {
-      "status": "SENDING",
+      "status": "SENT",
       "mode": "group",
       "attempted_at": "2026-12-08T19:21:58.797384+00:00",
       "first_attempt_at": "2026-12-08T19:21:58.797370+00:00",
       "attempt_count": 1,
       "group_key": "2026-12-08T20:00",
-      "group_size": 1
+      "group_size": 1,
+      "finished_at": "2026-12-08T19:22:01.135629+00:00",
+      "message_id": 157
+    },
+    "photo_sent": true,
+    "delivered_consensus": {
+      "min_successful": 3,
+      "successful_ai": 5,
+      "total_ai": 5,
+      "outcome": "AWAY",
+      "outcome_votes": 3,
+      "outcome_share": 60,
+      "score": "1-2",
+      "score_votes": 3,
+      "score_share": 60,
+      "winner_consensus": true,
+      "score_consensus": true,
+      "consensus_mode": "NORMAL",
+      "top_outcome": "AWAY",
+      "top_outcome_votes": 3,
+      "top_score": "1-2",
+      "top_score_votes": 3,
+      "average_subjective_confidence": 23,
+      "all_outcomes": {
+        "HOME": 1,
+        "AWAY": 3,
+        "DRAW": 1
+      },
+      "all_scores": {
+        "2-1": 1,
+        "1-2": 3,
+        "1-1": 1
+      },
+      "reasons_by_outcome": {
+        "HOME": [
+          "Napoli kadrosunda Kevin De Bruyne ve Scott McTominay gibi önemli yıldızlar yer alıyor.",
+          "Club Brugge deplasmanda gol yollarında etkili olsa da savunma zaafları bulunuyor.",
+          "Şampiyonlar Ligi grup aşaması bağlamında ev sahibinin galibiyete ihtiyacı yüksek.",
+          "Takımların son maçlarındaki skor trendleri dengeli bir mücadeleyi işaret ediyor."
+        ],
+        "AWAY": [
+          "Club Brugge son 4 maçta 9 gol atarak yüksek gol potansiyeli gösteriyor.",
+          "Napoli son 5 maçta sadece 4 gol atıp 4 gol yiyerek durgun bir formda.",
+          "Brugge deplasman maçlarında ortalama 3 gol atarak etkili bir hücum performansı sergiliyor.",
+          "Napoli'nin evindeki düşük gol ortalaması (0.67) ve Brugge'un agresif hücum yapısı deplasman galibiyetini destekliyor.",
+          "Napoli ortalama 0,8 gol attı evde"
+        ],
+        "DRAW": [
+          "Cloudflare Clef-omni structured pre-match decision"
+        ]
+      },
+      "disagreement": true,
+      "failed_ai": []
+    },
+    "delivered_models": [
+      "Gemini 3.5 Flash-Lite",
+      "Groq Qwen 3.8 27B",
+      "Cohere Command A+",
+      "Groq GPT-OSS 120B",
+      "Cloudflare Clef-omni"
+    ],
+    "published_successful_ai": 5,
+    "published_prediction_complete": true,
+    "prediction_receipt": {
+      "complete": true,
+      "transport": "photo",
+      "group_key": "2026-12-08T20:00",
+      "group_size": 1,
+      "message_id": 157
     }
   },
   "575419": {
