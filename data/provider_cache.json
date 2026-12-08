@@ -1,6 +1,6 @@
 {
   "dd6ff7728762bbe657e40b58720464c11c0adb0393f7ca7fbe786b98b2dbba20": {
-    "at": 1796744155.9654715,
+    "at": 1796745351.9798586,
     "data": {
       "filters": {
         "season": 2026
@@ -6016,7 +6016,14 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": []
+          "referees": [
+            {
+              "id": 15680,
+              "name": "Irfan Peljto",
+              "type": "REFEREE",
+              "nationality": "Bosnia and Herzegovina"
+            }
+          ]
         },
         {
           "area": {
@@ -6075,7 +6082,14 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": []
+          "referees": [
+            {
+              "id": 57878,
+              "name": "Andrea Colombo",
+              "type": "REFEREE",
+              "nationality": "Italy"
+            }
+          ]
         },
         {
           "area": {
