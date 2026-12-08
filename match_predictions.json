@@ -90002,7 +90002,7 @@
     },
     "context_prepared_at": "2026-12-08T18:31:15.502886+00:00",
     "context_ready": true,
-    "xi_checked_at": "2026-12-08T19:15:46.726008+00:00"
+    "xi_checked_at": "2026-12-08T19:20:59.447182+00:00"
   },
   "575416": {
     "schema_version": 3,
@@ -90226,7 +90226,7 @@
     },
     "context_prepared_at": "2026-12-08T18:31:28.006370+00:00",
     "context_ready": true,
-    "xi_checked_at": "2026-12-08T19:15:53.193923+00:00"
+    "xi_checked_at": "2026-12-08T19:21:05.910519+00:00"
   },
   "575417": {
     "schema_version": 3,
@@ -90450,7 +90450,7 @@
     },
     "context_prepared_at": "2026-12-08T18:31:40.373923+00:00",
     "context_ready": true,
-    "xi_checked_at": "2026-12-08T19:15:59.493647+00:00"
+    "xi_checked_at": "2026-12-08T19:21:12.135472+00:00"
   },
   "575418": {
     "schema_version": 3,
@@ -90468,8 +90468,195 @@
     "score_scope": "REGULAR_90",
     "learning_policy": "balanced_v1",
     "policy_revision": 0,
-    "ai_votes": [],
-    "pool_round": 0,
+    "ai_votes": [
+      {
+        "model": "Gemini 3.5 Flash-Lite",
+        "success": true,
+        "result": {
+          "home_team": "SSC Napoli",
+          "away_team": "Club Brugge KV",
+          "outcome": "HOME",
+          "score": "2-1",
+          "confidence": 0,
+          "reasons": [
+            "Napoli kadrosunda Kevin De Bruyne ve Scott McTominay gibi önemli yıldızlar yer alıyor.",
+            "Club Brugge deplasmanda gol yollarında etkili olsa da savunma zaafları bulunuyor.",
+            "Şampiyonlar Ligi grup aşaması bağlamında ev sahibinin galibiyete ihtiyacı yüksek.",
+            "Takımların son maçlarındaki skor trendleri dengeli bir mücadeleyi işaret ediyor."
+          ],
+          "short_reason": "Ev sahibi kadro kalitesiyle kazanır",
+          "score_candidates": [
+            "2-1",
+            "1-1",
+            "2-2"
+          ],
+          "change_vs_previous": "İlk analiz",
+          "factors_used": [
+            "form",
+            "standings",
+            "official_xi",
+            "research"
+          ],
+          "model_id": "gemini-3.5-flash-lite"
+        },
+        "error": null,
+        "retry_after": null,
+        "error_stage": null,
+        "http_status": null,
+        "error_detail": null,
+        "request_attempts": null,
+        "elapsed_seconds": null,
+        "queue_wait_seconds": null
+      },
+      {
+        "model": "Groq Qwen 3.8 27B",
+        "success": true,
+        "result": {
+          "home_team": "SSC Napoli",
+          "away_team": "Club Brugge KV",
+          "outcome": "AWAY",
+          "score": "1-2",
+          "confidence": 65,
+          "reasons": [
+            "Club Brugge son 4 maçta 9 gol atarak yüksek gol potansiyeli gösteriyor.",
+            "Napoli son 5 maçta sadece 4 gol atıp 4 gol yiyerek durgun bir formda.",
+            "Brugge deplasman maçlarında ortalama 3 gol atarak etkili bir hücum performansı sergiliyor.",
+            "Napoli'nin evindeki düşük gol ortalaması (0.67) ve Brugge'un agresif hücum yapısı deplasman galibiyetini destekliyor."
+          ],
+          "short_reason": "Brugge'un yüksek gol ortalaması ve Napoli'nin durgun formu",
+          "score_candidates": [
+            "1-2",
+            "0-2",
+            "1-1"
+          ],
+          "change_vs_previous": "yok",
+          "factors_used": [
+            "form",
+            "official_xi",
+            "standings"
+          ],
+          "model_id": "qwen/qwen3.8-27b"
+        },
+        "error": null,
+        "retry_after": null,
+        "error_stage": null,
+        "http_status": null,
+        "error_detail": null,
+        "request_attempts": 1,
+        "elapsed_seconds": 1.815,
+        "queue_wait_seconds": 0.0
+      },
+      {
+        "model": "Cohere Command A+",
+        "success": true,
+        "result": {
+          "home_team": "SSC Napoli",
+          "away_team": "Club Brugge KV",
+          "outcome": "AWAY",
+          "score": "1-2",
+          "confidence": 0,
+          "reasons": [
+            "Napoli ortalama 0,8 gol attı evde",
+            "Brugge ortalama 2,25 gol attı deplasmanda",
+            "Napoli 5 maçta 13 gol yedi",
+            "Brugge puan için gol atma ihtiyacı"
+          ],
+          "short_reason": "Brugge'nin deplasman üstünlüğü",
+          "score_candidates": [
+            "1-2",
+            "0-1",
+            "2-2"
+          ],
+          "change_vs_previous": "None",
+          "factors_used": [
+            "form",
+            "official_xi",
+            "standings"
+          ],
+          "model_id": "command-a-plus-05-2026"
+        },
+        "error": null,
+        "retry_after": null,
+        "error_stage": null,
+        "http_status": null,
+        "error_detail": null,
+        "request_attempts": 1,
+        "elapsed_seconds": 13.25,
+        "queue_wait_seconds": null
+      },
+      {
+        "model": "Groq GPT-OSS 120B",
+        "success": true,
+        "result": {
+          "home_team": "SSC Napoli",
+          "away_team": "Club Brugge KV",
+          "outcome": "AWAY",
+          "score": "1-2",
+          "confidence": 0,
+          "reasons": [
+            "Brugge son maçlarda yüksek gol ortalaması",
+            "Napoli savunma gol yeme oranı düşük",
+            "Brugge deplasmanda formunu koruyor",
+            "Napoli ev sahibi olarak düşük puanlı"
+          ],
+          "short_reason": "Brugge formu üstün, Napoli savunma zayıf",
+          "score_candidates": [
+            "0-2",
+            "1-2",
+            "1-3"
+          ],
+          "change_vs_previous": "yok",
+          "factors_used": [
+            "form",
+            "standings",
+            "official_xi"
+          ],
+          "model_id": "openai/gpt-oss-120b"
+        },
+        "error": null,
+        "retry_after": null,
+        "error_stage": null,
+        "http_status": null,
+        "error_detail": null,
+        "request_attempts": 1,
+        "elapsed_seconds": 1.216,
+        "queue_wait_seconds": 1.816
+      },
+      {
+        "model": "Cloudflare Clef-omni",
+        "success": true,
+        "result": {
+          "home_team": "SSC Napoli",
+          "away_team": "Club Brugge KV",
+          "outcome": "DRAW",
+          "score": "1-1",
+          "confidence": 49,
+          "reasons": [
+            "Cloudflare Clef-omni structured pre-match decision"
+          ],
+          "short_reason": "Clef-omni maç öncesi verileri değerlendirdi.",
+          "score_candidates": [
+            "1-1",
+            "0-0",
+            "2-2"
+          ],
+          "change_vs_previous": "",
+          "factors_used": [
+            "form"
+          ],
+          "model_id": "@cf/cloudflare/clef-omni"
+        },
+        "error": null,
+        "retry_after": null,
+        "error_stage": null,
+        "http_status": null,
+        "error_detail": null,
+        "request_attempts": null,
+        "elapsed_seconds": null,
+        "queue_wait_seconds": null
+      }
+    ],
+    "pool_round": 1,
     "final_sent": false,
     "result_sent": false,
     "test_mode": false,
@@ -90657,14 +90844,874 @@
         }
       },
       "official_xi": {
-        "status": "NOT_ANNOUNCED",
+        "status": "ANNOUNCED",
+        "home": [
+          {
+            "id": 543021,
+            "name": "Vanja Milinković-Savić",
+            "number": "32",
+            "pos": 11,
+            "grid": null
+          },
+          {
+            "id": 414906,
+            "name": "Giovanni Di Lorenzo",
+            "number": "22",
+            "pos": 32,
+            "grid": null
+          },
+          {
+            "id": 873573,
+            "name": "Sam Beukema",
+            "number": "31",
+            "pos": 34,
+            "grid": null
+          },
+          {
+            "id": 955376,
+            "name": "Benoît Badiashile",
+            "number": "5",
+            "pos": 36,
+            "grid": null
+          },
+          {
+            "id": 215242,
+            "name": "Leonardo Spinazzola",
+            "number": "37",
+            "pos": 38,
+            "grid": null
+          },
+          {
+            "id": 169200,
+            "name": "Kevin De Bruyne",
+            "number": "11",
+            "pos": 73,
+            "grid": null
+          },
+          {
+            "id": 942549,
+            "name": "Billy Gilmour",
+            "number": "6",
+            "pos": 75,
+            "grid": null
+          },
+          {
+            "id": 843099,
+            "name": "Scott McTominay",
+            "number": "8",
+            "pos": 77,
+            "grid": null
+          },
+          {
+            "id": 415539,
+            "name": "Matteo Politano",
+            "number": "21",
+            "pos": 103,
+            "grid": null
+          },
+          {
+            "id": 1199272,
+            "name": "Rasmus Højlund",
+            "number": "19",
+            "pos": 105,
+            "grid": null
+          },
+          {
+            "id": 837341,
+            "name": "Noa Lang",
+            "number": "70",
+            "pos": 107,
+            "grid": null
+          }
+        ],
+        "away": [
+          {
+            "id": 41618,
+            "name": "Yann Sommer",
+            "number": "1",
+            "pos": 11,
+            "grid": null
+          },
+          {
+            "id": 1227590,
+            "name": "Kyriani Sabbe",
+            "number": "64",
+            "pos": 32,
+            "grid": null
+          },
+          {
+            "id": 1232253,
+            "name": "Han-Beom Lee",
+            "number": "3",
+            "pos": 34,
+            "grid": null
+          },
+          {
+            "id": 445873,
+            "name": "Brandon Mechele",
+            "number": "44",
+            "pos": 36,
+            "grid": null
+          },
+          {
+            "id": 1489449,
+            "name": "Joaquin Seys",
+            "number": "65",
+            "pos": 38,
+            "grid": null
+          },
+          {
+            "id": 1612843,
+            "name": "Cheveyo Tsawa",
+            "number": "16",
+            "pos": 73,
+            "grid": null
+          },
+          {
+            "id": 1206287,
+            "name": "Freddie Potts",
+            "number": "8",
+            "pos": 75,
+            "grid": null
+          },
+          {
+            "id": 203666,
+            "name": "Hans Vanaken",
+            "number": "20",
+            "pos": 77,
+            "grid": null
+          },
+          {
+            "id": 1186529,
+            "name": "Carlos Forbs",
+            "number": "9",
+            "pos": 103,
+            "grid": null
+          },
+          {
+            "id": 1334552,
+            "name": "Nicolò Tresoldi",
+            "number": "7",
+            "pos": 105,
+            "grid": null
+          },
+          {
+            "id": 1284071,
+            "name": "Félix Lemaréchal",
+            "number": "80",
+            "pos": 107,
+            "grid": null
+          }
+        ],
+        "home_source": "FotMob",
+        "home_formation": "4-3-3",
+        "away_source": "FotMob",
+        "away_formation": "4-3-3",
+        "checked_at": "2026-12-08T19:21:24.330320+00:00",
+        "source": "FotMob"
+      },
+      "predicted_xi": {
+        "status": "PREDICTED",
         "home": [],
         "away": []
+      },
+      "lineup_availability": {
+        "home": "OFFICIAL",
+        "away": "OFFICIAL"
       }
     },
     "context_prepared_at": "2026-12-08T18:31:52.707697+00:00",
     "context_ready": true,
-    "xi_checked_at": "2026-12-08T19:16:05.503589+00:00"
+    "xi_checked_at": "2026-12-08T19:21:18.261112+00:00",
+    "research": {
+      "status": "STRUCTURED_ONLY",
+      "summary": "Yalnızca football-data.org API'den alınmış tamamlanan maç sonuçları ve kayıtlı puan durumuna dayalı yapılandırılmış karşılaştırma. Sakatlık/ceza, oyuncu uygunluğu ve güncel haberler doğrulanmış DEĞİL. Ev sahibi: son 5 maçta 4-4 gol dengesi. Deplasman: son 4 maçta 9-7 gol dengesi.",
+      "home": {
+        "form": "Son 5 doğrulanmış maç: L-D-D-W-D.",
+        "goals_trend": "Son 5 maç: 4 gol attı, 4 gol yedi; maç başına 0.80 attı / 0.80 yedi.",
+        "recent_fixtures": [
+          "2026-12-05 US Lecce: 0-1 (HOME)",
+          "2026-11-29 US Sassuolo Calcio: 0-0 (AWAY)",
+          "2026-11-24 Manchester City FC: 2-2 (AWAY)",
+          "2026-11-21 Torino FC: 1-0 (HOME)",
+          "2026-11-08 SS Lazio: 1-1 (HOME)"
+        ],
+        "home_away": "Son 3 ilgili saha maçı: 1W-1D-1L; 2 gol attı, 2 gol yedi."
+      },
+      "away": {
+        "form": "Son 4 doğrulanmış maç: L-W-W-W.",
+        "goals_trend": "Son 4 maç: 9 gol attı, 7 gol yedi; maç başına 2.25 attı / 1.75 yedi.",
+        "recent_fixtures": [
+          "2026-11-25 Liverpool FC: 0-3 (HOME)",
+          "2026-11-04 PSV: 2-1 (AWAY)",
+          "2026-10-21 Racing Club de Lens: 3-0 (HOME)",
+          "2026-10-13 FC Internazionale Milano: 4-3 (AWAY)"
+        ],
+        "home_away": "Son 2 ilgili saha maçı: 2W-0D-0L; 6 gol attı, 4 gol yedi."
+      },
+      "comparison": "",
+      "league_context": {
+        "home": {
+          "scope": "Champions League standings",
+          "position": 28,
+          "points": 4,
+          "played": 5
+        },
+        "away": {
+          "scope": "Champions League standings",
+          "position": 13,
+          "points": 9,
+          "played": 5
+        }
+      },
+      "opponent_quality": {},
+      "fixture_congestion": {
+        "home": "Maç geçmişinin tüm turnuvaları kapsadığı doğrulanmadı; dinlenme süresi ve maç yoğunluğu bilinmiyor.",
+        "away": "Maç geçmişinin tüm turnuvaları kapsadığı doğrulanmadı; dinlenme süresi ve maç yoğunluğu bilinmiyor."
+      },
+      "motivation": {},
+      "rotation_risk": {},
+      "official_squad": {},
+      "official_xi": {
+        "status": "ANNOUNCED",
+        "home": [
+          {
+            "id": 543021,
+            "name": "Vanja Milinković-Savić",
+            "number": "32",
+            "pos": 11,
+            "grid": null
+          },
+          {
+            "id": 414906,
+            "name": "Giovanni Di Lorenzo",
+            "number": "22",
+            "pos": 32,
+            "grid": null
+          },
+          {
+            "id": 873573,
+            "name": "Sam Beukema",
+            "number": "31",
+            "pos": 34,
+            "grid": null
+          },
+          {
+            "id": 955376,
+            "name": "Benoît Badiashile",
+            "number": "5",
+            "pos": 36,
+            "grid": null
+          },
+          {
+            "id": 215242,
+            "name": "Leonardo Spinazzola",
+            "number": "37",
+            "pos": 38,
+            "grid": null
+          },
+          {
+            "id": 169200,
+            "name": "Kevin De Bruyne",
+            "number": "11",
+            "pos": 73,
+            "grid": null
+          },
+          {
+            "id": 942549,
+            "name": "Billy Gilmour",
+            "number": "6",
+            "pos": 75,
+            "grid": null
+          },
+          {
+            "id": 843099,
+            "name": "Scott McTominay",
+            "number": "8",
+            "pos": 77,
+            "grid": null
+          },
+          {
+            "id": 415539,
+            "name": "Matteo Politano",
+            "number": "21",
+            "pos": 103,
+            "grid": null
+          },
+          {
+            "id": 1199272,
+            "name": "Rasmus Højlund",
+            "number": "19",
+            "pos": 105,
+            "grid": null
+          },
+          {
+            "id": 837341,
+            "name": "Noa Lang",
+            "number": "70",
+            "pos": 107,
+            "grid": null
+          }
+        ],
+        "away": [
+          {
+            "id": 41618,
+            "name": "Yann Sommer",
+            "number": "1",
+            "pos": 11,
+            "grid": null
+          },
+          {
+            "id": 1227590,
+            "name": "Kyriani Sabbe",
+            "number": "64",
+            "pos": 32,
+            "grid": null
+          },
+          {
+            "id": 1232253,
+            "name": "Han-Beom Lee",
+            "number": "3",
+            "pos": 34,
+            "grid": null
+          },
+          {
+            "id": 445873,
+            "name": "Brandon Mechele",
+            "number": "44",
+            "pos": 36,
+            "grid": null
+          },
+          {
+            "id": 1489449,
+            "name": "Joaquin Seys",
+            "number": "65",
+            "pos": 38,
+            "grid": null
+          },
+          {
+            "id": 1612843,
+            "name": "Cheveyo Tsawa",
+            "number": "16",
+            "pos": 73,
+            "grid": null
+          },
+          {
+            "id": 1206287,
+            "name": "Freddie Potts",
+            "number": "8",
+            "pos": 75,
+            "grid": null
+          },
+          {
+            "id": 203666,
+            "name": "Hans Vanaken",
+            "number": "20",
+            "pos": 77,
+            "grid": null
+          },
+          {
+            "id": 1186529,
+            "name": "Carlos Forbs",
+            "number": "9",
+            "pos": 103,
+            "grid": null
+          },
+          {
+            "id": 1334552,
+            "name": "Nicolò Tresoldi",
+            "number": "7",
+            "pos": 105,
+            "grid": null
+          },
+          {
+            "id": 1284071,
+            "name": "Félix Lemaréchal",
+            "number": "80",
+            "pos": 107,
+            "grid": null
+          }
+        ],
+        "home_source": "FotMob",
+        "home_formation": "4-3-3",
+        "away_source": "FotMob",
+        "away_formation": "4-3-3",
+        "checked_at": "2026-12-08T19:21:24.330320+00:00",
+        "source": "FotMob"
+      },
+      "news": [],
+      "conflicts": [
+        "Harici güncel haberler doğrulanamadı."
+      ],
+      "sources": [
+        "football-data.org API: tamamlanan maç sonuçları ve turnuva puan durumu"
+      ],
+      "research_confidence": "LOW",
+      "researched_at": "2026-12-08T19:21:24.394812+00:00",
+      "source_kind": "FOOTBALL_DATA_API",
+      "provider_warning": "STRUCTURED_RESEARCH_ONLY",
+      "verified_at": "2026-12-08T19:21:24.394825+00:00",
+      "source_refs": [
+        {
+          "team_id": 113,
+          "endpoint": "/v4/teams/113/matches",
+          "source": "football-data.org"
+        },
+        {
+          "team_id": 851,
+          "endpoint": "/v4/teams/851/matches",
+          "source": "football-data.org"
+        }
+      ],
+      "predicted_xi": {
+        "status": "PREDICTED",
+        "home": [],
+        "away": []
+      },
+      "score_drivers": [
+        "Ev sahibi: son 5 maçta 4-4 gol dengesi.",
+        "Deplasman: son 4 maçta 9-7 gol dengesi."
+      ]
+    },
+    "history": {
+      "policy": "balanced_v1",
+      "instruction": "Tam skor önceliklidir. Verileri dengeli tart; eksik veriyi uydurma.",
+      "historical_matches": 78,
+      "models": {
+        "Gemini 3.6 Flash": {
+          "opportunities": 62,
+          "available": 25,
+          "points": 90,
+          "exact": 3,
+          "outcome": 21,
+          "goal_error": 57,
+          "coverage_pct": 40.3,
+          "exact_pct": 12.0,
+          "outcome_pct": 84.0,
+          "avg_points": 3.6,
+          "mean_goal_error": 2.28
+        },
+        "Mistral Small Latest": {
+          "opportunities": 13,
+          "available": 0,
+          "points": 0,
+          "exact": 0,
+          "outcome": 0,
+          "goal_error": 0,
+          "coverage_pct": 0.0,
+          "exact_pct": null,
+          "outcome_pct": null,
+          "avg_points": null,
+          "mean_goal_error": null
+        },
+        "Groq Qwen 3.6 27B": {
+          "opportunities": 13,
+          "available": 13,
+          "points": 33,
+          "exact": 3,
+          "outcome": 9,
+          "goal_error": 20,
+          "coverage_pct": 100.0,
+          "exact_pct": 23.1,
+          "outcome_pct": 69.2,
+          "avg_points": 2.54,
+          "mean_goal_error": 1.54
+        },
+        "Cohere Command A+": {
+          "opportunities": 78,
+          "available": 68,
+          "points": 177,
+          "exact": 4,
+          "outcome": 43,
+          "goal_error": 149,
+          "coverage_pct": 87.2,
+          "exact_pct": 5.9,
+          "outcome_pct": 63.2,
+          "avg_points": 2.6,
+          "mean_goal_error": 2.19
+        },
+        "Groq GPT-OSS 120B": {
+          "opportunities": 78,
+          "available": 75,
+          "points": 201,
+          "exact": 7,
+          "outcome": 47,
+          "goal_error": 170,
+          "coverage_pct": 96.2,
+          "exact_pct": 9.3,
+          "outcome_pct": 62.7,
+          "avg_points": 2.68,
+          "mean_goal_error": 2.27
+        },
+        "Groq Qwen 3.8 27B": {
+          "opportunities": 65,
+          "available": 65,
+          "points": 184,
+          "exact": 4,
+          "outcome": 40,
+          "goal_error": 147,
+          "coverage_pct": 100.0,
+          "exact_pct": 6.2,
+          "outcome_pct": 61.5,
+          "avg_points": 2.83,
+          "mean_goal_error": 2.26
+        },
+        "Cloudflare Clef-omni": {
+          "opportunities": 65,
+          "available": 65,
+          "points": 152,
+          "exact": 4,
+          "outcome": 34,
+          "goal_error": 155,
+          "coverage_pct": 100.0,
+          "exact_pct": 6.2,
+          "outcome_pct": 52.3,
+          "avg_points": 2.34,
+          "mean_goal_error": 2.38
+        },
+        "Gemini 3.5 Flash-Lite": {
+          "opportunities": 16,
+          "available": 11,
+          "points": 38,
+          "exact": 2,
+          "outcome": 7,
+          "goal_error": 14,
+          "coverage_pct": 68.8,
+          "exact_pct": 18.2,
+          "outcome_pct": 63.6,
+          "avg_points": 3.45,
+          "mean_goal_error": 1.27
+        }
+      },
+      "feature_associations": {
+        "official_xi=False": {
+          "matches": 33,
+          "exact_matches": 6
+        },
+        "research_available=False": {
+          "matches": 78,
+          "exact_matches": 14
+        },
+        "home_form=True": {
+          "matches": 76,
+          "exact_matches": 14
+        },
+        "away_form=True": {
+          "matches": 72,
+          "exact_matches": 12
+        },
+        "standings=True": {
+          "matches": 77,
+          "exact_matches": 14
+        },
+        "away_form=False": {
+          "matches": 6,
+          "exact_matches": 2
+        },
+        "official_xi=True": {
+          "matches": 45,
+          "exact_matches": 8
+        },
+        "home_form=False": {
+          "matches": 2,
+          "exact_matches": 0
+        },
+        "standings=False": {
+          "matches": 1,
+          "exact_matches": 0
+        }
+      },
+      "declared_factor_associations": {
+        "Groq Qwen 3.8 27B:rest": {
+          "used": 65,
+          "exact": 4,
+          "outcome_correct": 40,
+          "goal_error": 147
+        },
+        "Groq Qwen 3.8 27B:form": {
+          "used": 65,
+          "exact": 4,
+          "outcome_correct": 40,
+          "goal_error": 147
+        },
+        "Cloudflare Clef-omni:form": {
+          "used": 65,
+          "exact": 4,
+          "outcome_correct": 34,
+          "goal_error": 155
+        },
+        "Groq Qwen 3.8 27B:standings": {
+          "used": 64,
+          "exact": 4,
+          "outcome_correct": 40,
+          "goal_error": 145
+        },
+        "Groq GPT-OSS 120B:form": {
+          "used": 62,
+          "exact": 5,
+          "outcome_correct": 37,
+          "goal_error": 149
+        },
+        "Groq GPT-OSS 120B:standings": {
+          "used": 61,
+          "exact": 5,
+          "outcome_correct": 36,
+          "goal_error": 147
+        },
+        "Groq GPT-OSS 120B:rest": {
+          "used": 61,
+          "exact": 5,
+          "outcome_correct": 36,
+          "goal_error": 147
+        },
+        "Cohere Command A+:form": {
+          "used": 56,
+          "exact": 2,
+          "outcome_correct": 35,
+          "goal_error": 124
+        },
+        "Groq Qwen 3.8 27B:official_xi": {
+          "used": 40,
+          "exact": 2,
+          "outcome_correct": 23,
+          "goal_error": 91
+        },
+        "Groq GPT-OSS 120B:official_xi": {
+          "used": 37,
+          "exact": 3,
+          "outcome_correct": 22,
+          "goal_error": 89
+        }
+      },
+      "warning": "Örneklem küçük olabilir. Korelasyon neden değildir; geçmiş sonuçları kopyalama."
+    },
+    "input_hash": "22995a7446ed0f0d48e6e067c1193a2ef231bb97fa1d4fcd09841860978edeeb",
+    "inputs_frozen": true,
+    "model_versions": {
+      "GEMINI_MODEL": "gemini-3.5-flash-lite",
+      "MISTRAL_MODEL": "mistral-small-latest",
+      "GROQ_QWEN_MODEL": "qwen/qwen3.8-27b",
+      "GROQ_120B_MODEL": "openai/gpt-oss-120b",
+      "COHERE_MODEL": "command-a-plus-05-2026"
+    },
+    "prompt_version": 4,
+    "total_ai": 5,
+    "prediction_complete": true,
+    "consensus_min_successful": 3,
+    "prediction_kind": "AI",
+    "consensus": {
+      "min_successful": 3,
+      "successful_ai": 5,
+      "total_ai": 5,
+      "outcome": "AWAY",
+      "outcome_votes": 3,
+      "outcome_share": 60,
+      "score": "1-2",
+      "score_votes": 3,
+      "score_share": 60,
+      "winner_consensus": true,
+      "score_consensus": true,
+      "consensus_mode": "NORMAL",
+      "top_outcome": "AWAY",
+      "top_outcome_votes": 3,
+      "top_score": "1-2",
+      "top_score_votes": 3,
+      "average_subjective_confidence": 23,
+      "all_outcomes": {
+        "HOME": 1,
+        "AWAY": 3,
+        "DRAW": 1
+      },
+      "all_scores": {
+        "2-1": 1,
+        "1-2": 3,
+        "1-1": 1
+      },
+      "reasons_by_outcome": {
+        "HOME": [
+          "Napoli kadrosunda Kevin De Bruyne ve Scott McTominay gibi önemli yıldızlar yer alıyor.",
+          "Club Brugge deplasmanda gol yollarında etkili olsa da savunma zaafları bulunuyor.",
+          "Şampiyonlar Ligi grup aşaması bağlamında ev sahibinin galibiyete ihtiyacı yüksek.",
+          "Takımların son maçlarındaki skor trendleri dengeli bir mücadeleyi işaret ediyor."
+        ],
+        "AWAY": [
+          "Club Brugge son 4 maçta 9 gol atarak yüksek gol potansiyeli gösteriyor.",
+          "Napoli son 5 maçta sadece 4 gol atıp 4 gol yiyerek durgun bir formda.",
+          "Brugge deplasman maçlarında ortalama 3 gol atarak etkili bir hücum performansı sergiliyor.",
+          "Napoli'nin evindeki düşük gol ortalaması (0.67) ve Brugge'un agresif hücum yapısı deplasman galibiyetini destekliyor.",
+          "Napoli ortalama 0,8 gol attı evde"
+        ],
+        "DRAW": [
+          "Cloudflare Clef-omni structured pre-match decision"
+        ]
+      },
+      "disagreement": true,
+      "failed_ai": []
+    },
+    "prediction_created_at": "2026-12-08T19:21:50.376472+00:00",
+    "experimental_predictions": {
+      "schema_version": 1,
+      "classification": "PROSPECTIVE",
+      "methods": {
+        "al_score_average_v1": {
+          "match_id": "575418",
+          "method": "al_score_average_v1",
+          "version": 1,
+          "classification": "PROSPECTIVE",
+          "predicted_score": "1-2",
+          "predicted_outcome": "AWAY",
+          "valid_ai_count": 5,
+          "models_used": [
+            {
+              "model": "Gemini 3.5 Flash-Lite",
+              "model_id": "gemini-3.5-flash-lite"
+            },
+            {
+              "model": "Groq Qwen 3.8 27B",
+              "model_id": "qwen/qwen3.8-27b"
+            },
+            {
+              "model": "Cohere Command A+",
+              "model_id": "command-a-plus-05-2026"
+            },
+            {
+              "model": "Groq GPT-OSS 120B",
+              "model_id": "openai/gpt-oss-120b"
+            },
+            {
+              "model": "Cloudflare Clef-omni",
+              "model_id": "@cf/cloudflare/clef-omni"
+            }
+          ],
+          "created_at": "2026-12-08T19:21:50.376472+00:00",
+          "failure_reason": null,
+          "source_votes_sha256": "669fba507ed59cd1cf79dc0c6c9441c9628548fa8da06609929896c3456c31bf"
+        },
+        "al_most_frequent_score_v1": {
+          "match_id": "575418",
+          "method": "al_most_frequent_score_v1",
+          "version": 1,
+          "classification": "PROSPECTIVE",
+          "predicted_score": "1-2",
+          "predicted_outcome": "AWAY",
+          "valid_ai_count": 5,
+          "models_used": [
+            {
+              "model": "Gemini 3.5 Flash-Lite",
+              "model_id": "gemini-3.5-flash-lite"
+            },
+            {
+              "model": "Groq Qwen 3.8 27B",
+              "model_id": "qwen/qwen3.8-27b"
+            },
+            {
+              "model": "Cohere Command A+",
+              "model_id": "command-a-plus-05-2026"
+            },
+            {
+              "model": "Groq GPT-OSS 120B",
+              "model_id": "openai/gpt-oss-120b"
+            },
+            {
+              "model": "Cloudflare Clef-omni",
+              "model_id": "@cf/cloudflare/clef-omni"
+            }
+          ],
+          "created_at": "2026-12-08T19:21:50.376472+00:00",
+          "failure_reason": null,
+          "source_votes_sha256": "669fba507ed59cd1cf79dc0c6c9441c9628548fa8da06609929896c3456c31bf"
+        }
+      }
+    },
+    "minutes_before_match": 38.2,
+    "prediction_mode": "NORMAL",
+    "published_consensus": {
+      "min_successful": 3,
+      "successful_ai": 5,
+      "total_ai": 5,
+      "outcome": "AWAY",
+      "outcome_votes": 3,
+      "outcome_share": 60,
+      "score": "1-2",
+      "score_votes": 3,
+      "score_share": 60,
+      "winner_consensus": true,
+      "score_consensus": true,
+      "consensus_mode": "NORMAL",
+      "top_outcome": "AWAY",
+      "top_outcome_votes": 3,
+      "top_score": "1-2",
+      "top_score_votes": 3,
+      "average_subjective_confidence": 23,
+      "all_outcomes": {
+        "HOME": 1,
+        "AWAY": 3,
+        "DRAW": 1
+      },
+      "all_scores": {
+        "2-1": 1,
+        "1-2": 3,
+        "1-1": 1
+      },
+      "reasons_by_outcome": {
+        "HOME": [
+          "Napoli kadrosunda Kevin De Bruyne ve Scott McTominay gibi önemli yıldızlar yer alıyor.",
+          "Club Brugge deplasmanda gol yollarında etkili olsa da savunma zaafları bulunuyor.",
+          "Şampiyonlar Ligi grup aşaması bağlamında ev sahibinin galibiyete ihtiyacı yüksek.",
+          "Takımların son maçlarındaki skor trendleri dengeli bir mücadeleyi işaret ediyor."
+        ],
+        "AWAY": [
+          "Club Brugge son 4 maçta 9 gol atarak yüksek gol potansiyeli gösteriyor.",
+          "Napoli son 5 maçta sadece 4 gol atıp 4 gol yiyerek durgun bir formda.",
+          "Brugge deplasman maçlarında ortalama 3 gol atarak etkili bir hücum performansı sergiliyor.",
+          "Napoli'nin evindeki düşük gol ortalaması (0.67) ve Brugge'un agresif hücum yapısı deplasman galibiyetini destekliyor.",
+          "Napoli ortalama 0,8 gol attı evde"
+        ],
+        "DRAW": [
+          "Cloudflare Clef-omni structured pre-match decision"
+        ]
+      },
+      "disagreement": true,
+      "failed_ai": []
+    },
+    "message_format_version": 4,
+    "prediction_table": {
+      "mode": "NORMAL",
+      "summary_headers": [
+        "⚽ Maç",
+        "🕒 Saat",
+        "📋 Durum",
+        "🤖 Başarılı Tahmin Üreten AL",
+        "🏆 Ortak tahmin",
+        "🎯 Ortak skor",
+        "🤖 Skoru seçen AI’lar"
+      ],
+      "summary": [
+        "SSC Napoli – Club Brugge KV",
+        "23:00 TSİ",
+        "✅ Resmî 11",
+        "5/5",
+        "Club Brugge KV · 3/5",
+        "1–2 · 3/5",
+        "Qwen, Cohere, GPT-OSS"
+      ],
+      "headers": [],
+      "rows": [],
+      "note": ""
+    },
+    "prediction_text": "⚽ Maç | 🕒 Saat | 📋 Durum | 🤖 Başarılı Tahmin Üreten AL | 🏆 Ortak tahmin | 🎯 Ortak skor | 🤖 Skoru seçen AI’lar\nSSC Napoli – Club Brugge KV | 23:00 TSİ | ✅ Resmî 11 | 5/5 | Club Brugge KV · 3/5 | 1–2 · 3/5 | Qwen, Cohere, GPT-OSS",
+    "prediction_ready": true,
+    "consensus_status": "FINAL",
+    "image_required": true,
+    "photo_delivery": {
+      "status": "SENDING",
+      "mode": "group",
+      "attempted_at": "2026-12-08T19:21:58.797384+00:00",
+      "first_attempt_at": "2026-12-08T19:21:58.797370+00:00",
+      "attempt_count": 1,
+      "group_key": "2026-12-08T20:00",
+      "group_size": 1
+    }
   },
   "575419": {
     "schema_version": 3,
@@ -90888,7 +91935,7 @@
     },
     "context_prepared_at": "2026-12-08T18:32:05.145118+00:00",
     "context_ready": true,
-    "xi_checked_at": "2026-12-08T19:16:12.073785+00:00"
+    "xi_checked_at": "2026-12-08T19:21:50.443963+00:00"
   },
   "575420": {
     "schema_version": 3,
@@ -91112,6 +92159,6 @@
     },
     "context_prepared_at": "2026-12-08T18:32:17.572882+00:00",
     "context_ready": true,
-    "xi_checked_at": "2026-12-08T19:16:18.166492+00:00"
+    "xi_checked_at": "2026-12-08T19:21:51.083044+00:00"
   }
 }
