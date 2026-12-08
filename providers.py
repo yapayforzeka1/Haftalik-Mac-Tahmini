@@ -388,6 +388,7 @@ def official_xi(football, match):
     """Collect source-verified starting XIs independently for each team."""
     home = match["homeTeam"]["name"]
     away = match["awayTeam"]["name"]
+    match_id = str(match.get("id", "unknown"))
     kickoff = datetime.fromisoformat(match["utcDate"].replace("Z", "+00:00"))
     combined = merge_official_xi(None, None)
 
@@ -399,9 +400,11 @@ def official_xi(football, match):
             "home": h, "away": a, "source": "football-data.org",
         })
         if combined["status"] == "ANNOUNCED":
+            print(f"XI_SOURCE | {match_id} | source=football-data.org | status=ANNOUNCED", flush=True)
             return combined
-    except FootballDataError:
-        pass
+        print(f"XI_SOURCE | {match_id} | source=football-data.org | status=NOT_AVAILABLE | reason=LINEUP_NOT_VERIFIED", flush=True)
+    except FootballDataError as exc:
+        print(f"XI_SOURCE | {match_id} | source=football-data.org | status=ERROR | reason={str(exc)[:160]}", flush=True)
 
     clients = []
     if os.getenv("API_FOOTBALL_KEY"):
@@ -409,14 +412,19 @@ def official_xi(football, match):
     clients.append(FotMobClient)
 
     for factory in clients:
+        source = "API-Football" if factory is APIFootballClient else "FotMob"
         try:
             xi = factory().get_match_official_xi(home, away, kickoff)
             combined = merge_official_xi(combined, xi)
             if combined["status"] == "ANNOUNCED":
+                print(f"XI_SOURCE | {match_id} | source={source} | status=ANNOUNCED", flush=True)
                 return combined
-        except Exception:
+            state = "PARTIAL" if combined["status"] == "PARTIAL" else "NOT_AVAILABLE"
+            print(f"XI_SOURCE | {match_id} | source={source} | status={state} | reason=NO_COMPLETE_VERIFIED_XI", flush=True)
+        except Exception as exc:
             # A failed fallback must not erase a previously verified team.
-            pass
+            detail = _safe_source_error(exc)
+            print(f"XI_SOURCE | {match_id} | source={source} | status=ERROR | type={type(exc).__name__} | reason={detail or 'UNSPECIFIED'}", flush=True)
 
     return combined if combined["status"] != "NOT_ANNOUNCED" else None
 
@@ -434,8 +442,19 @@ def source_predicted_xi(match):
         )
     except Exception as exc:
         # A source outage must not prevent the T-30 fallback prediction.
-        print(f"XI_SOURCE | {match['id']} | FOTMOB_PREDICTED_UNAVAILABLE | {type(exc).__name__}", flush=True)
+        detail = _safe_source_error(exc)
+        print(f"XI_SOURCE | {match['id']} | source=FotMob | status=ERROR | type={type(exc).__name__} | reason={detail}", flush=True)
         return None
+
+
+def _safe_source_error(exc):
+    """Return a short provider error without exposing configured API keys."""
+    detail = str(exc)
+    for name in ("FOOTBALL_DATA_API_KEY", "API_FOOTBALL_KEY"):
+        secret = os.getenv(name)
+        if secret:
+            detail = detail.replace(secret, "[REDACTED]")
+    return detail[:160] or "UNSPECIFIED"
 
 
 def merge_predicted_xi(source, research, official=None):
