@@ -87762,12 +87762,37 @@
     "ai_votes": [
       {
         "model": "Gemini 3.5 Flash-Lite",
-        "success": false,
-        "result": null,
-        "error": "PROVIDER_UNAVAILABLE",
-        "retry_after": "2026-12-08T17:21:23.600815+00:00",
-        "error_stage": "REQUEST",
-        "http_status": 503,
+        "success": true,
+        "result": {
+          "home_team": "Villarreal CF",
+          "away_team": "Sabah FK",
+          "outcome": "HOME",
+          "score": "3-1",
+          "confidence": 0,
+          "reasons": [
+            "Villarreal son dönemde formda ve iç sahada etkili bir performans sergiliyor.",
+            "Sabah FK Şampiyonlar Ligi grup aşamasında deplasmanda savunma zaafları yaşadı.",
+            "İspanyol temsilcisi kadro kalitesi ve genel oyun gücüyle rakibinin üstünde yer alıyor.",
+            "Konuk ekibin deplasmandaki yüksek gol yeme ortalaması ev sahibinin skor bulmasını kolaylaştıracaktır."
+          ],
+          "short_reason": "Villarreal iç sahada formda ve üstün.",
+          "score_candidates": [
+            "3-1",
+            "2-1",
+            "3-0"
+          ],
+          "change_vs_previous": "İlk analiz",
+          "factors_used": [
+            "form",
+            "standings",
+            "research"
+          ],
+          "model_id": "gemini-3.5-flash-lite"
+        },
+        "error": null,
+        "retry_after": null,
+        "error_stage": null,
+        "http_status": null,
         "error_detail": null,
         "request_attempts": null,
         "elapsed_seconds": null,
@@ -88446,15 +88471,15 @@
     },
     "prompt_version": 4,
     "total_ai": 5,
-    "prediction_complete": false,
+    "prediction_complete": true,
     "consensus_min_successful": 3,
     "prediction_kind": "AI",
     "consensus": {
       "min_successful": 3,
-      "successful_ai": 4,
+      "successful_ai": 5,
       "total_ai": 5,
       "outcome": "HOME",
-      "outcome_votes": 4,
+      "outcome_votes": 5,
       "outcome_share": 100,
       "score": null,
       "score_votes": 0,
@@ -88463,34 +88488,30 @@
       "score_consensus": false,
       "consensus_mode": "OUTCOME_COMMON_SCORE_SPLIT",
       "top_outcome": "HOME",
-      "top_outcome_votes": 4,
+      "top_outcome_votes": 5,
       "top_score": "2-0",
       "top_score_votes": 2,
-      "average_subjective_confidence": 75,
+      "average_subjective_confidence": 60,
       "all_outcomes": {
-        "HOME": 4
+        "HOME": 5
       },
       "all_scores": {
+        "3-1": 1,
         "2-1": 1,
         "2-0": 2,
         "4-1": 1
       },
       "reasons_by_outcome": {
         "HOME": [
-          "Villarreal evinde son 2 maçta 5 gol atıp sadece 1 gol yedi.",
-          "Sabah FK deplasman formu çok zayıf; son 2 deplasman maçında 8 gol yedi.",
-          "Villarreal'in genel gol üretimi (maç başı 2.0) rakibin savunma zafiyetini (maç başı 2.8 gol yeme) karşılıyor.",
-          "Sabah FK'nın Barcelona ve Man Utd gibi devlere karşı aldığı ağır yenilgiler, takımın Avrupa seviyesindeki savunma kırılganlığını gösteriyor.",
-          "Villarreal evde güçlü skorlama, Sabah deplasmanda zayıf savunma gösterdi"
+          "Villarreal son dönemde formda ve iç sahada etkili bir performans sergiliyor.",
+          "Sabah FK Şampiyonlar Ligi grup aşamasında deplasmanda savunma zaafları yaşadı.",
+          "İspanyol temsilcisi kadro kalitesi ve genel oyun gücüyle rakibinin üstünde yer alıyor.",
+          "Konuk ekibin deplasmandaki yüksek gol yeme ortalaması ev sahibinin skor bulmasını kolaylaştıracaktır.",
+          "Villarreal evinde son 2 maçta 5 gol atıp sadece 1 gol yedi."
         ]
       },
       "disagreement": false,
-      "failed_ai": [
-        {
-          "model": "Gemini 3.5 Flash-Lite",
-          "error": "PROVIDER_UNAVAILABLE"
-        }
-      ]
+      "failed_ai": []
     },
     "prediction_created_at": "2026-12-08T17:16:24.648560+00:00",
     "experimental_predictions": {
@@ -88563,10 +88584,10 @@
     "prediction_mode": "OUTCOME_COMMON_SCORE_SPLIT",
     "published_consensus": {
       "min_successful": 3,
-      "successful_ai": 4,
+      "successful_ai": 5,
       "total_ai": 5,
       "outcome": "HOME",
-      "outcome_votes": 4,
+      "outcome_votes": 5,
       "outcome_share": 100,
       "score": null,
       "score_votes": 0,
@@ -88575,34 +88596,30 @@
       "score_consensus": false,
       "consensus_mode": "OUTCOME_COMMON_SCORE_SPLIT",
       "top_outcome": "HOME",
-      "top_outcome_votes": 4,
+      "top_outcome_votes": 5,
       "top_score": "2-0",
       "top_score_votes": 2,
-      "average_subjective_confidence": 75,
+      "average_subjective_confidence": 60,
       "all_outcomes": {
-        "HOME": 4
+        "HOME": 5
       },
       "all_scores": {
+        "3-1": 1,
         "2-1": 1,
         "2-0": 2,
         "4-1": 1
       },
       "reasons_by_outcome": {
         "HOME": [
-          "Villarreal evinde son 2 maçta 5 gol atıp sadece 1 gol yedi.",
-          "Sabah FK deplasman formu çok zayıf; son 2 deplasman maçında 8 gol yedi.",
-          "Villarreal'in genel gol üretimi (maç başı 2.0) rakibin savunma zafiyetini (maç başı 2.8 gol yeme) karşılıyor.",
-          "Sabah FK'nın Barcelona ve Man Utd gibi devlere karşı aldığı ağır yenilgiler, takımın Avrupa seviyesindeki savunma kırılganlığını gösteriyor.",
-          "Villarreal evde güçlü skorlama, Sabah deplasmanda zayıf savunma gösterdi"
+          "Villarreal son dönemde formda ve iç sahada etkili bir performans sergiliyor.",
+          "Sabah FK Şampiyonlar Ligi grup aşamasında deplasmanda savunma zaafları yaşadı.",
+          "İspanyol temsilcisi kadro kalitesi ve genel oyun gücüyle rakibinin üstünde yer alıyor.",
+          "Konuk ekibin deplasmandaki yüksek gol yeme ortalaması ev sahibinin skor bulmasını kolaylaştıracaktır.",
+          "Villarreal evinde son 2 maçta 5 gol atıp sadece 1 gol yedi."
         ]
       },
       "disagreement": false,
-      "failed_ai": [
-        {
-          "model": "Gemini 3.5 Flash-Lite",
-          "error": "PROVIDER_UNAVAILABLE"
-        }
-      ]
+      "failed_ai": []
     },
     "message_format_version": 4,
     "prediction_table": {
@@ -88619,8 +88636,8 @@
         "Villarreal CF – Sabah FK",
         "20:45 TSİ",
         "⚠️ Kadro eksik",
-        "4/5",
-        "Villarreal CF · 4/4",
+        "5/5",
+        "Villarreal CF · 5/5",
         "Yok"
       ],
       "headers": [
@@ -88632,25 +88649,39 @@
         [
           "Cohere, GPT-OSS",
           "2–0",
-          "2/4"
+          "2/5"
+        ],
+        [
+          "Gem 3.5L",
+          "3–1",
+          "1/5"
         ],
         [
           "Qwen",
           "2–1",
-          "1/4"
+          "1/5"
         ],
         [
           "Clef",
           "4–1",
-          "1/4"
+          "1/5"
         ]
       ],
-      "note": "⚠️ GEÇİCİ ORTAK KARAR: Villarreal CF (4/4 geçerli oy); toplam 4/5 AL yanıtladı. Eksik AL tahminleri yeniden denenecek."
+      "note": ""
     },
-    "prediction_text": "⚽ Maç | 🕒 Saat | 📋 Durum | 🤖 Başarılı Tahmin Üreten AL | 🏆 Ortak tahmin | 🎯 Ortak skor\nVillarreal CF – Sabah FK | 20:45 TSİ | ⚠️ Kadro eksik | 4/5 | Villarreal CF · 4/4 | Yok\n\n🤖 AI Modelleri | 🎯 Skor | Oy\nCohere, GPT-OSS | 2–0 | 2/4\nQwen | 2–1 | 1/4\nClef | 4–1 | 1/4\n\n⚠️ GEÇİCİ ORTAK KARAR: Villarreal CF (4/4 geçerli oy); toplam 4/5 AL yanıtladı. Eksik AL tahminleri yeniden denenecek.",
+    "prediction_text": "⚽ Maç | 🕒 Saat | 📋 Durum | 🤖 Başarılı Tahmin Üreten AL | 🏆 Ortak tahmin | 🎯 Ortak skor\nVillarreal CF – Sabah FK | 20:45 TSİ | ⚠️ Kadro eksik | 5/5 | Villarreal CF · 5/5 | Yok\n\n🤖 AI Modelleri | 🎯 Skor | Oy\nCohere, GPT-OSS | 2–0 | 2/5\nGem 3.5L | 3–1 | 1/5\nQwen | 2–1 | 1/5\nClef | 4–1 | 1/5",
     "prediction_ready": true,
-    "consensus_status": "PROVISIONAL",
-    "image_required": true
+    "consensus_status": "FINAL",
+    "image_required": true,
+    "photo_delivery": {
+      "status": "SENDING",
+      "mode": "group",
+      "attempted_at": "2026-12-08T17:26:03.744237+00:00",
+      "first_attempt_at": "2026-12-08T17:26:03.744222+00:00",
+      "attempt_count": 1,
+      "group_key": "2026-12-08T17:45",
+      "group_size": 1
+    }
   },
   "575414": {
     "schema_version": 3,
