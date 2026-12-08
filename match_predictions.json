@@ -87944,7 +87944,7 @@
       }
     ],
     "pool_round": 1,
-    "final_sent": false,
+    "final_sent": true,
     "result_sent": false,
     "test_mode": false,
     "context_prefetch_attempt_at": "2026-12-08T16:15:53.054097+00:00",
@@ -88674,13 +88674,71 @@
     "consensus_status": "FINAL",
     "image_required": true,
     "photo_delivery": {
-      "status": "SENDING",
+      "status": "SENT",
       "mode": "group",
       "attempted_at": "2026-12-08T17:26:03.744237+00:00",
       "first_attempt_at": "2026-12-08T17:26:03.744222+00:00",
       "attempt_count": 1,
       "group_key": "2026-12-08T17:45",
-      "group_size": 1
+      "group_size": 1,
+      "finished_at": "2026-12-08T17:26:07.273286+00:00",
+      "message_id": 156
+    },
+    "photo_sent": true,
+    "delivered_consensus": {
+      "min_successful": 3,
+      "successful_ai": 5,
+      "total_ai": 5,
+      "outcome": "HOME",
+      "outcome_votes": 5,
+      "outcome_share": 100,
+      "score": null,
+      "score_votes": 0,
+      "score_share": 0,
+      "winner_consensus": true,
+      "score_consensus": false,
+      "consensus_mode": "OUTCOME_COMMON_SCORE_SPLIT",
+      "top_outcome": "HOME",
+      "top_outcome_votes": 5,
+      "top_score": "2-0",
+      "top_score_votes": 2,
+      "average_subjective_confidence": 60,
+      "all_outcomes": {
+        "HOME": 5
+      },
+      "all_scores": {
+        "3-1": 1,
+        "2-1": 1,
+        "2-0": 2,
+        "4-1": 1
+      },
+      "reasons_by_outcome": {
+        "HOME": [
+          "Villarreal son dönemde formda ve iç sahada etkili bir performans sergiliyor.",
+          "Sabah FK Şampiyonlar Ligi grup aşamasında deplasmanda savunma zaafları yaşadı.",
+          "İspanyol temsilcisi kadro kalitesi ve genel oyun gücüyle rakibinin üstünde yer alıyor.",
+          "Konuk ekibin deplasmandaki yüksek gol yeme ortalaması ev sahibinin skor bulmasını kolaylaştıracaktır.",
+          "Villarreal evinde son 2 maçta 5 gol atıp sadece 1 gol yedi."
+        ]
+      },
+      "disagreement": false,
+      "failed_ai": []
+    },
+    "delivered_models": [
+      "Gemini 3.5 Flash-Lite",
+      "Groq Qwen 3.8 27B",
+      "Cohere Command A+",
+      "Groq GPT-OSS 120B",
+      "Cloudflare Clef-omni"
+    ],
+    "published_successful_ai": 5,
+    "published_prediction_complete": true,
+    "prediction_receipt": {
+      "complete": true,
+      "transport": "photo",
+      "group_key": "2026-12-08T17:45",
+      "group_size": 1,
+      "message_id": 156
     }
   },
   "575414": {
