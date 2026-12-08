@@ -1,6 +1,6 @@
 {
   "dd6ff7728762bbe657e40b58720464c11c0adb0393f7ca7fbe786b98b2dbba20": {
-    "at": 1796763051.4064639,
+    "at": 1796763352.3862364,
     "data": {
       "filters": {
         "season": 2026
@@ -5986,7 +5986,7 @@
           "matchday": 6,
           "stage": "LEAGUE_STAGE",
           "group": null,
-          "lastUpdated": "2026-12-08T19:46:50Z",
+          "lastUpdated": "2026-12-08T19:46:51Z",
           "homeTeam": {
             "id": 94,
             "name": "Villarreal CF",
@@ -6118,7 +6118,7 @@
           "matchday": 6,
           "stage": "LEAGUE_STAGE",
           "group": null,
-          "lastUpdated": "2026-12-08T20:49:15Z",
+          "lastUpdated": "2026-12-08T20:52:27Z",
           "homeTeam": {
             "id": 81,
             "name": "FC Barcelona",
@@ -6141,8 +6141,8 @@
               "away": 0
             },
             "halfTime": {
-              "home": null,
-              "away": null
+              "home": 1,
+              "away": 0
             }
           },
           "odds": {
@@ -6184,7 +6184,7 @@
           "matchday": 6,
           "stage": "LEAGUE_STAGE",
           "group": null,
-          "lastUpdated": "2026-12-08T20:49:47Z",
+          "lastUpdated": "2026-12-08T20:51:55Z",
           "homeTeam": {
             "id": 58,
             "name": "Aston Villa FC",
@@ -6207,8 +6207,8 @@
               "away": 0
             },
             "halfTime": {
-              "home": null,
-              "away": null
+              "home": 1,
+              "away": 0
             }
           },
           "odds": {
@@ -6250,7 +6250,7 @@
           "matchday": 6,
           "stage": "LEAGUE_STAGE",
           "group": null,
-          "lastUpdated": "2026-12-08T20:49:15Z",
+          "lastUpdated": "2026-12-08T20:53:31Z",
           "homeTeam": {
             "id": 5,
             "name": "FC Bayern München",
@@ -6270,11 +6270,11 @@
             "duration": "REGULAR",
             "fullTime": {
               "home": 1,
-              "away": 2
+              "away": 3
             },
             "halfTime": {
-              "home": null,
-              "away": null
+              "home": 1,
+              "away": 3
             }
           },
           "odds": {
@@ -6316,7 +6316,7 @@
           "matchday": 6,
           "stage": "LEAGUE_STAGE",
           "group": null,
-          "lastUpdated": "2026-12-08T20:49:47Z",
+          "lastUpdated": "2026-12-08T20:52:27Z",
           "homeTeam": {
             "id": 113,
             "name": "SSC Napoli",
@@ -6339,8 +6339,8 @@
               "away": 1
             },
             "halfTime": {
-              "home": null,
-              "away": null
+              "home": 1,
+              "away": 1
             }
           },
           "odds": {
@@ -6382,7 +6382,7 @@
           "matchday": 6,
           "stage": "LEAGUE_STAGE",
           "group": null,
-          "lastUpdated": "2026-12-08T20:49:15Z",
+          "lastUpdated": "2026-12-08T20:54:35Z",
           "homeTeam": {
             "id": 100,
             "name": "AS Roma",
@@ -6448,7 +6448,7 @@
           "matchday": 6,
           "stage": "LEAGUE_STAGE",
           "group": null,
-          "lastUpdated": "2026-12-08T20:49:47Z",
+          "lastUpdated": "2026-12-08T20:52:59Z",
           "homeTeam": {
             "id": 66,
             "name": "Manchester United FC",
@@ -6471,8 +6471,8 @@
               "away": 0
             },
             "halfTime": {
-              "home": null,
-              "away": null
+              "home": 1,
+              "away": 0
             }
           },
           "odds": {
@@ -6514,7 +6514,7 @@
           "matchday": 6,
           "stage": "LEAGUE_STAGE",
           "group": null,
-          "lastUpdated": "2026-12-08T20:49:15Z",
+          "lastUpdated": "2026-12-08T20:54:35Z",
           "homeTeam": {
             "id": 1899,
             "name": "PAE AEK",
