@@ -90062,6 +90062,16 @@
       "policy": "balanced_v1",
       "evidence_hash": "77dcde74f55c95135cb15600a69d53c364cf0951f8ddb95eda046b0ae6866e26",
       "interpretation": "Birlikte görülme ölçümüdür; veri etkisinin nedensel kanıtı değildir."
+    },
+    "result_correction_pending_review": {
+      "proposed_actual": {
+        "home": 3,
+        "away": 2,
+        "status": "FINISHED",
+        "scope": "REGULAR_90"
+      },
+      "observed_at": "2026-12-08T19:55:48.761655+00:00",
+      "reason": "Official result differs from stored result; manual review required."
     }
   },
   "575415": {
