@@ -87759,8 +87759,166 @@
     "score_scope": "REGULAR_90",
     "learning_policy": "balanced_v1",
     "policy_revision": 0,
-    "ai_votes": [],
-    "pool_round": 0,
+    "ai_votes": [
+      {
+        "model": "Gemini 3.5 Flash-Lite",
+        "success": false,
+        "result": null,
+        "error": "PROVIDER_UNAVAILABLE",
+        "retry_after": "2026-12-08T17:21:23.600815+00:00",
+        "error_stage": "REQUEST",
+        "http_status": 503,
+        "error_detail": null,
+        "request_attempts": null,
+        "elapsed_seconds": null,
+        "queue_wait_seconds": null
+      },
+      {
+        "model": "Groq Qwen 3.8 27B",
+        "success": true,
+        "result": {
+          "home_team": "Villarreal CF",
+          "away_team": "Sabah FK",
+          "outcome": "HOME",
+          "score": "2-1",
+          "confidence": 65,
+          "reasons": [
+            "Villarreal evinde son 2 maçta 5 gol atıp sadece 1 gol yedi.",
+            "Sabah FK deplasman formu çok zayıf; son 2 deplasman maçında 8 gol yedi.",
+            "Villarreal'in genel gol üretimi (maç başı 2.0) rakibin savunma zafiyetini (maç başı 2.8 gol yeme) karşılıyor.",
+            "Sabah FK'nın Barcelona ve Man Utd gibi devlere karşı aldığı ağır yenilgiler, takımın Avrupa seviyesindeki savunma kırılganlığını gösteriyor."
+          ],
+          "short_reason": "Villarreal ev avantajı ve form üstünlüğüyle",
+          "score_candidates": [
+            "2-1",
+            "2-0",
+            "3-1"
+          ],
+          "change_vs_previous": "yok",
+          "factors_used": [
+            "form",
+            "standings"
+          ],
+          "model_id": "qwen/qwen3.8-27b"
+        },
+        "error": null,
+        "retry_after": null,
+        "error_stage": null,
+        "http_status": null,
+        "error_detail": null,
+        "request_attempts": 1,
+        "elapsed_seconds": 1.712,
+        "queue_wait_seconds": 0.0
+      },
+      {
+        "model": "Cohere Command A+",
+        "success": true,
+        "result": {
+          "home_team": "Villarreal CF",
+          "away_team": "Sabah FK",
+          "outcome": "HOME",
+          "score": "2-0",
+          "confidence": 70,
+          "reasons": [
+            "Villarreal evde güçlü skorlama, Sabah deplasmanda zayıf savunma gösterdi",
+            "Villarreal maç başına 2,5 gol attı, Sabah deplasmanda maç başına 4 gol yedi",
+            "Puan durumu Villarreal'in Sabah'ın önünde olduğunu gösteriyor, kalite farkı"
+          ],
+          "short_reason": "Ev sahibi formı iyi, deplasman savunmasız",
+          "score_candidates": [
+            "2-0",
+            "3-1",
+            "1-0"
+          ],
+          "change_vs_previous": "None",
+          "factors_used": [
+            "form",
+            "standings"
+          ],
+          "model_id": "command-a-plus-05-2026"
+        },
+        "error": null,
+        "retry_after": null,
+        "error_stage": null,
+        "http_status": null,
+        "error_detail": null,
+        "request_attempts": 1,
+        "elapsed_seconds": 21.485,
+        "queue_wait_seconds": null
+      },
+      {
+        "model": "Groq GPT-OSS 120B",
+        "success": true,
+        "result": {
+          "home_team": "Villarreal CF",
+          "away_team": "Sabah FK",
+          "outcome": "HOME",
+          "score": "2-0",
+          "confidence": 78,
+          "reasons": [
+            "Villarreal son 5 maçta 2.00 ort. gol",
+            "Sabah son 5 maçta 2.80 ort. gol yedi",
+            "Ev sahibi savunma 0.5 gol yedi",
+            "Deplasman evinde 0 galibiyet",
+            ""
+          ],
+          "short_reason": "ev sahibi form üstünlüğü",
+          "score_candidates": [
+            "2-0",
+            "3-0",
+            "1-0"
+          ],
+          "change_vs_previous": "yok",
+          "factors_used": [
+            "form",
+            "standings"
+          ],
+          "model_id": "openai/gpt-oss-120b"
+        },
+        "error": null,
+        "retry_after": null,
+        "error_stage": null,
+        "http_status": null,
+        "error_detail": null,
+        "request_attempts": 1,
+        "elapsed_seconds": 1.71,
+        "queue_wait_seconds": 1.71
+      },
+      {
+        "model": "Cloudflare Clef-omni",
+        "success": true,
+        "result": {
+          "home_team": "Villarreal CF",
+          "away_team": "Sabah FK",
+          "outcome": "HOME",
+          "score": "4-1",
+          "confidence": 88,
+          "reasons": [
+            "Cloudflare Clef-omni structured pre-match decision"
+          ],
+          "short_reason": "Clef-omni maç öncesi verileri değerlendirdi.",
+          "score_candidates": [
+            "4-1",
+            "3-1",
+            "4-0"
+          ],
+          "change_vs_previous": "",
+          "factors_used": [
+            "form"
+          ],
+          "model_id": "@cf/cloudflare/clef-omni"
+        },
+        "error": null,
+        "retry_after": null,
+        "error_stage": null,
+        "http_status": null,
+        "error_detail": null,
+        "request_attempts": null,
+        "elapsed_seconds": null,
+        "queue_wait_seconds": null
+      }
+    ],
+    "pool_round": 1,
     "final_sent": false,
     "result_sent": false,
     "test_mode": false,
@@ -87961,11 +88119,538 @@
         "status": "NOT_ANNOUNCED",
         "home": [],
         "away": []
+      },
+      "source_predicted_xi": {},
+      "predicted_xi": {
+        "status": "PREDICTED",
+        "home": [],
+        "away": []
+      },
+      "lineup_availability": {
+        "home": "MISSING",
+        "away": "MISSING"
       }
     },
     "context_prepared_at": "2026-12-08T16:16:11.550133+00:00",
     "context_ready": true,
-    "xi_checked_at": "2026-12-08T17:10:49.618686+00:00"
+    "xi_checked_at": "2026-12-08T17:15:55.779487+00:00",
+    "xi_final_checked": true,
+    "probable_xi_checked_at": "2026-12-08T17:16:02.361705+00:00",
+    "research": {
+      "status": "STRUCTURED_ONLY",
+      "summary": "Yalnızca football-data.org API'den alınmış tamamlanan maç sonuçları ve kayıtlı puan durumuna dayalı yapılandırılmış karşılaştırma. Sakatlık/ceza, oyuncu uygunluğu ve güncel haberler doğrulanmış DEĞİL. Ev sahibi: son 5 maçta 10-5 gol dengesi. Deplasman: son 5 maçta 5-14 gol dengesi.",
+      "home": {
+        "form": "Son 5 doğrulanmış maç: W-W-W-L-W.",
+        "goals_trend": "Son 5 maç: 10 gol attı, 5 gol yedi; maç başına 2.00 attı / 1.00 yedi.",
+        "recent_fixtures": [
+          "2026-12-05 Real Sociedad de Fútbol: 3-1 (HOME)",
+          "2026-11-29 RC Celta de Vigo: 2-1 (AWAY)",
+          "2026-11-25 SK Slavia Praha: 1-0 (AWAY)",
+          "2026-11-22 FC Barcelona: 2-3 (AWAY)",
+          "2026-11-08 Getafe CF: 2-0 (HOME)"
+        ],
+        "home_away": "Son 2 ilgili saha maçı: 2W-0D-0L; 5 gol attı, 1 gol yedi."
+      },
+      "away": {
+        "form": "Son 5 doğrulanmış maç: L-L-L-W-L.",
+        "goals_trend": "Son 5 maç: 5 gol attı, 14 gol yedi; maç başına 1.00 attı / 2.80 yedi.",
+        "recent_fixtures": [
+          "2026-11-25 FC Barcelona: 1-4 (HOME)",
+          "2026-11-04 Viking FK: 1-4 (AWAY)",
+          "2026-10-20 Borussia Dortmund: 1-2 (HOME)",
+          "2026-10-13 SK Slavia Praha: 2-0 (HOME)",
+          "2026-09-10 Manchester United FC: 0-4 (AWAY)"
+        ],
+        "home_away": "Son 2 ilgili saha maçı: 0W-0D-2L; 1 gol attı, 8 gol yedi."
+      },
+      "comparison": "",
+      "league_context": {
+        "home": {
+          "scope": "Champions League standings",
+          "position": 24,
+          "points": 6,
+          "played": 5
+        },
+        "away": {
+          "scope": "Champions League standings",
+          "position": 33,
+          "points": 3,
+          "played": 5
+        }
+      },
+      "opponent_quality": {},
+      "fixture_congestion": {
+        "home": "Maç geçmişinin tüm turnuvaları kapsadığı doğrulanmadı; dinlenme süresi ve maç yoğunluğu bilinmiyor.",
+        "away": "Maç geçmişinin tüm turnuvaları kapsadığı doğrulanmadı; dinlenme süresi ve maç yoğunluğu bilinmiyor."
+      },
+      "motivation": {},
+      "rotation_risk": {},
+      "official_squad": {},
+      "official_xi": {
+        "status": "NOT_ANNOUNCED"
+      },
+      "news": [],
+      "conflicts": [
+        "Harici güncel haberler doğrulanamadı."
+      ],
+      "sources": [
+        "football-data.org API: tamamlanan maç sonuçları ve turnuva puan durumu"
+      ],
+      "research_confidence": "LOW",
+      "researched_at": "2026-12-08T17:16:02.717081+00:00",
+      "source_kind": "FOOTBALL_DATA_API",
+      "provider_warning": "STRUCTURED_RESEARCH_ONLY",
+      "verified_at": "2026-12-08T17:16:02.717095+00:00",
+      "source_refs": [
+        {
+          "team_id": 94,
+          "endpoint": "/v4/teams/94/matches",
+          "source": "football-data.org"
+        },
+        {
+          "team_id": 10233,
+          "endpoint": "/v4/teams/10233/matches",
+          "source": "football-data.org"
+        }
+      ],
+      "predicted_xi": {
+        "status": "PREDICTED",
+        "home": [],
+        "away": []
+      },
+      "score_drivers": [
+        "Ev sahibi: son 5 maçta 10-5 gol dengesi.",
+        "Deplasman: son 5 maçta 5-14 gol dengesi."
+      ]
+    },
+    "history": {
+      "policy": "balanced_v1",
+      "instruction": "Tam skor önceliklidir. Verileri dengeli tart; eksik veriyi uydurma.",
+      "historical_matches": 78,
+      "models": {
+        "Gemini 3.6 Flash": {
+          "opportunities": 62,
+          "available": 25,
+          "points": 90,
+          "exact": 3,
+          "outcome": 21,
+          "goal_error": 57,
+          "coverage_pct": 40.3,
+          "exact_pct": 12.0,
+          "outcome_pct": 84.0,
+          "avg_points": 3.6,
+          "mean_goal_error": 2.28
+        },
+        "Mistral Small Latest": {
+          "opportunities": 13,
+          "available": 0,
+          "points": 0,
+          "exact": 0,
+          "outcome": 0,
+          "goal_error": 0,
+          "coverage_pct": 0.0,
+          "exact_pct": null,
+          "outcome_pct": null,
+          "avg_points": null,
+          "mean_goal_error": null
+        },
+        "Groq Qwen 3.6 27B": {
+          "opportunities": 13,
+          "available": 13,
+          "points": 33,
+          "exact": 3,
+          "outcome": 9,
+          "goal_error": 20,
+          "coverage_pct": 100.0,
+          "exact_pct": 23.1,
+          "outcome_pct": 69.2,
+          "avg_points": 2.54,
+          "mean_goal_error": 1.54
+        },
+        "Cohere Command A+": {
+          "opportunities": 78,
+          "available": 68,
+          "points": 177,
+          "exact": 4,
+          "outcome": 43,
+          "goal_error": 149,
+          "coverage_pct": 87.2,
+          "exact_pct": 5.9,
+          "outcome_pct": 63.2,
+          "avg_points": 2.6,
+          "mean_goal_error": 2.19
+        },
+        "Groq GPT-OSS 120B": {
+          "opportunities": 78,
+          "available": 75,
+          "points": 201,
+          "exact": 7,
+          "outcome": 47,
+          "goal_error": 170,
+          "coverage_pct": 96.2,
+          "exact_pct": 9.3,
+          "outcome_pct": 62.7,
+          "avg_points": 2.68,
+          "mean_goal_error": 2.27
+        },
+        "Groq Qwen 3.8 27B": {
+          "opportunities": 65,
+          "available": 65,
+          "points": 184,
+          "exact": 4,
+          "outcome": 40,
+          "goal_error": 147,
+          "coverage_pct": 100.0,
+          "exact_pct": 6.2,
+          "outcome_pct": 61.5,
+          "avg_points": 2.83,
+          "mean_goal_error": 2.26
+        },
+        "Cloudflare Clef-omni": {
+          "opportunities": 65,
+          "available": 65,
+          "points": 152,
+          "exact": 4,
+          "outcome": 34,
+          "goal_error": 155,
+          "coverage_pct": 100.0,
+          "exact_pct": 6.2,
+          "outcome_pct": 52.3,
+          "avg_points": 2.34,
+          "mean_goal_error": 2.38
+        },
+        "Gemini 3.5 Flash-Lite": {
+          "opportunities": 16,
+          "available": 11,
+          "points": 38,
+          "exact": 2,
+          "outcome": 7,
+          "goal_error": 14,
+          "coverage_pct": 68.8,
+          "exact_pct": 18.2,
+          "outcome_pct": 63.6,
+          "avg_points": 3.45,
+          "mean_goal_error": 1.27
+        }
+      },
+      "feature_associations": {
+        "official_xi=False": {
+          "matches": 33,
+          "exact_matches": 6
+        },
+        "research_available=False": {
+          "matches": 78,
+          "exact_matches": 14
+        },
+        "home_form=True": {
+          "matches": 76,
+          "exact_matches": 14
+        },
+        "away_form=True": {
+          "matches": 72,
+          "exact_matches": 12
+        },
+        "standings=True": {
+          "matches": 77,
+          "exact_matches": 14
+        },
+        "away_form=False": {
+          "matches": 6,
+          "exact_matches": 2
+        },
+        "official_xi=True": {
+          "matches": 45,
+          "exact_matches": 8
+        },
+        "home_form=False": {
+          "matches": 2,
+          "exact_matches": 0
+        },
+        "standings=False": {
+          "matches": 1,
+          "exact_matches": 0
+        }
+      },
+      "declared_factor_associations": {
+        "Groq Qwen 3.8 27B:form": {
+          "used": 65,
+          "exact": 4,
+          "outcome_correct": 40,
+          "goal_error": 147
+        },
+        "Groq Qwen 3.8 27B:rest": {
+          "used": 65,
+          "exact": 4,
+          "outcome_correct": 40,
+          "goal_error": 147
+        },
+        "Cloudflare Clef-omni:form": {
+          "used": 65,
+          "exact": 4,
+          "outcome_correct": 34,
+          "goal_error": 155
+        },
+        "Groq Qwen 3.8 27B:standings": {
+          "used": 64,
+          "exact": 4,
+          "outcome_correct": 40,
+          "goal_error": 145
+        },
+        "Groq GPT-OSS 120B:form": {
+          "used": 62,
+          "exact": 5,
+          "outcome_correct": 37,
+          "goal_error": 149
+        },
+        "Groq GPT-OSS 120B:rest": {
+          "used": 61,
+          "exact": 5,
+          "outcome_correct": 36,
+          "goal_error": 147
+        },
+        "Groq GPT-OSS 120B:standings": {
+          "used": 61,
+          "exact": 5,
+          "outcome_correct": 36,
+          "goal_error": 147
+        },
+        "Cohere Command A+:form": {
+          "used": 56,
+          "exact": 2,
+          "outcome_correct": 35,
+          "goal_error": 124
+        },
+        "Groq Qwen 3.8 27B:official_xi": {
+          "used": 40,
+          "exact": 2,
+          "outcome_correct": 23,
+          "goal_error": 91
+        },
+        "Groq GPT-OSS 120B:official_xi": {
+          "used": 37,
+          "exact": 3,
+          "outcome_correct": 22,
+          "goal_error": 89
+        }
+      },
+      "warning": "Örneklem küçük olabilir. Korelasyon neden değildir; geçmiş sonuçları kopyalama."
+    },
+    "input_hash": "6ee40867269863bdfacf7b5929ae9521f73e6f0ace2eb74c29e0092048b07422",
+    "inputs_frozen": true,
+    "model_versions": {
+      "GEMINI_MODEL": "gemini-3.5-flash-lite",
+      "MISTRAL_MODEL": "mistral-small-latest",
+      "GROQ_QWEN_MODEL": "qwen/qwen3.8-27b",
+      "GROQ_120B_MODEL": "openai/gpt-oss-120b",
+      "COHERE_MODEL": "command-a-plus-05-2026"
+    },
+    "prompt_version": 4,
+    "total_ai": 5,
+    "prediction_complete": false,
+    "consensus_min_successful": 3,
+    "prediction_kind": "AI",
+    "consensus": {
+      "min_successful": 3,
+      "successful_ai": 4,
+      "total_ai": 5,
+      "outcome": "HOME",
+      "outcome_votes": 4,
+      "outcome_share": 100,
+      "score": null,
+      "score_votes": 0,
+      "score_share": 0,
+      "winner_consensus": true,
+      "score_consensus": false,
+      "consensus_mode": "OUTCOME_COMMON_SCORE_SPLIT",
+      "top_outcome": "HOME",
+      "top_outcome_votes": 4,
+      "top_score": "2-0",
+      "top_score_votes": 2,
+      "average_subjective_confidence": 75,
+      "all_outcomes": {
+        "HOME": 4
+      },
+      "all_scores": {
+        "2-1": 1,
+        "2-0": 2,
+        "4-1": 1
+      },
+      "reasons_by_outcome": {
+        "HOME": [
+          "Villarreal evinde son 2 maçta 5 gol atıp sadece 1 gol yedi.",
+          "Sabah FK deplasman formu çok zayıf; son 2 deplasman maçında 8 gol yedi.",
+          "Villarreal'in genel gol üretimi (maç başı 2.0) rakibin savunma zafiyetini (maç başı 2.8 gol yeme) karşılıyor.",
+          "Sabah FK'nın Barcelona ve Man Utd gibi devlere karşı aldığı ağır yenilgiler, takımın Avrupa seviyesindeki savunma kırılganlığını gösteriyor.",
+          "Villarreal evde güçlü skorlama, Sabah deplasmanda zayıf savunma gösterdi"
+        ]
+      },
+      "disagreement": false,
+      "failed_ai": [
+        {
+          "model": "Gemini 3.5 Flash-Lite",
+          "error": "PROVIDER_UNAVAILABLE"
+        }
+      ]
+    },
+    "prediction_created_at": "2026-12-08T17:16:24.648560+00:00",
+    "experimental_predictions": {
+      "schema_version": 1,
+      "classification": "PROSPECTIVE",
+      "methods": {
+        "al_score_average_v1": {
+          "match_id": "575413",
+          "method": "al_score_average_v1",
+          "version": 1,
+          "classification": "PROSPECTIVE",
+          "predicted_score": "3-1",
+          "predicted_outcome": "HOME",
+          "valid_ai_count": 4,
+          "models_used": [
+            {
+              "model": "Groq Qwen 3.8 27B",
+              "model_id": "qwen/qwen3.8-27b"
+            },
+            {
+              "model": "Cohere Command A+",
+              "model_id": "command-a-plus-05-2026"
+            },
+            {
+              "model": "Groq GPT-OSS 120B",
+              "model_id": "openai/gpt-oss-120b"
+            },
+            {
+              "model": "Cloudflare Clef-omni",
+              "model_id": "@cf/cloudflare/clef-omni"
+            }
+          ],
+          "created_at": "2026-12-08T17:16:24.648560+00:00",
+          "failure_reason": null,
+          "source_votes_sha256": "1b641f3d21fcccead38f43f0e7013c392a2896202a7cb70569439bf0d154104d"
+        },
+        "al_most_frequent_score_v1": {
+          "match_id": "575413",
+          "method": "al_most_frequent_score_v1",
+          "version": 1,
+          "classification": "PROSPECTIVE",
+          "predicted_score": "2-0",
+          "predicted_outcome": "HOME",
+          "valid_ai_count": 4,
+          "models_used": [
+            {
+              "model": "Groq Qwen 3.8 27B",
+              "model_id": "qwen/qwen3.8-27b"
+            },
+            {
+              "model": "Cohere Command A+",
+              "model_id": "command-a-plus-05-2026"
+            },
+            {
+              "model": "Groq GPT-OSS 120B",
+              "model_id": "openai/gpt-oss-120b"
+            },
+            {
+              "model": "Cloudflare Clef-omni",
+              "model_id": "@cf/cloudflare/clef-omni"
+            }
+          ],
+          "created_at": "2026-12-08T17:16:24.648560+00:00",
+          "failure_reason": null,
+          "source_votes_sha256": "1b641f3d21fcccead38f43f0e7013c392a2896202a7cb70569439bf0d154104d"
+        }
+      }
+    },
+    "minutes_before_match": 28.6,
+    "prediction_mode": "OUTCOME_COMMON_SCORE_SPLIT",
+    "published_consensus": {
+      "min_successful": 3,
+      "successful_ai": 4,
+      "total_ai": 5,
+      "outcome": "HOME",
+      "outcome_votes": 4,
+      "outcome_share": 100,
+      "score": null,
+      "score_votes": 0,
+      "score_share": 0,
+      "winner_consensus": true,
+      "score_consensus": false,
+      "consensus_mode": "OUTCOME_COMMON_SCORE_SPLIT",
+      "top_outcome": "HOME",
+      "top_outcome_votes": 4,
+      "top_score": "2-0",
+      "top_score_votes": 2,
+      "average_subjective_confidence": 75,
+      "all_outcomes": {
+        "HOME": 4
+      },
+      "all_scores": {
+        "2-1": 1,
+        "2-0": 2,
+        "4-1": 1
+      },
+      "reasons_by_outcome": {
+        "HOME": [
+          "Villarreal evinde son 2 maçta 5 gol atıp sadece 1 gol yedi.",
+          "Sabah FK deplasman formu çok zayıf; son 2 deplasman maçında 8 gol yedi.",
+          "Villarreal'in genel gol üretimi (maç başı 2.0) rakibin savunma zafiyetini (maç başı 2.8 gol yeme) karşılıyor.",
+          "Sabah FK'nın Barcelona ve Man Utd gibi devlere karşı aldığı ağır yenilgiler, takımın Avrupa seviyesindeki savunma kırılganlığını gösteriyor.",
+          "Villarreal evde güçlü skorlama, Sabah deplasmanda zayıf savunma gösterdi"
+        ]
+      },
+      "disagreement": false,
+      "failed_ai": [
+        {
+          "model": "Gemini 3.5 Flash-Lite",
+          "error": "PROVIDER_UNAVAILABLE"
+        }
+      ]
+    },
+    "message_format_version": 4,
+    "prediction_table": {
+      "mode": "OUTCOME_COMMON_SCORE_SPLIT",
+      "summary_headers": [
+        "⚽ Maç",
+        "🕒 Saat",
+        "📋 Durum",
+        "🤖 Başarılı Tahmin Üreten AL",
+        "🏆 Ortak tahmin",
+        "🎯 Ortak skor"
+      ],
+      "summary": [
+        "Villarreal CF – Sabah FK",
+        "20:45 TSİ",
+        "⚠️ Kadro eksik",
+        "4/5",
+        "Villarreal CF · 4/4",
+        "Yok"
+      ],
+      "headers": [
+        "🤖 AI Modelleri",
+        "🎯 Skor",
+        "Oy"
+      ],
+      "rows": [
+        [
+          "Cohere, GPT-OSS",
+          "2–0",
+          "2/4"
+        ],
+        [
+          "Qwen",
+          "2–1",
+          "1/4"
+        ],
+        [
+          "Clef",
+          "4–1",
+          "1/4"
+        ]
+      ],
+      "note": "⚠️ GEÇİCİ ORTAK KARAR: Villarreal CF (4/4 geçerli oy); toplam 4/5 AL yanıtladı. Eksik AL tahminleri yeniden denenecek."
+    },
+    "prediction_text": "⚽ Maç | 🕒 Saat | 📋 Durum | 🤖 Başarılı Tahmin Üreten AL | 🏆 Ortak tahmin | 🎯 Ortak skor\nVillarreal CF – Sabah FK | 20:45 TSİ | ⚠️ Kadro eksik | 4/5 | Villarreal CF · 4/4 | Yok\n\n🤖 AI Modelleri | 🎯 Skor | Oy\nCohere, GPT-OSS | 2–0 | 2/4\nQwen | 2–1 | 1/4\nClef | 4–1 | 1/4\n\n⚠️ GEÇİCİ ORTAK KARAR: Villarreal CF (4/4 geçerli oy); toplam 4/5 AL yanıtladı. Eksik AL tahminleri yeniden denenecek.",
+    "prediction_ready": true,
+    "consensus_status": "PROVISIONAL",
+    "image_required": true
   },
   "575414": {
     "schema_version": 3,
@@ -87983,8 +88668,191 @@
     "score_scope": "REGULAR_90",
     "learning_policy": "balanced_v1",
     "policy_revision": 0,
-    "ai_votes": [],
-    "pool_round": 0,
+    "ai_votes": [
+      {
+        "model": "Gemini 3.5 Flash-Lite",
+        "success": true,
+        "result": {
+          "home_team": "Viking FK",
+          "away_team": "Feyenoord Rotterdam",
+          "outcome": "HOME",
+          "score": "2-1",
+          "confidence": 0,
+          "reasons": [
+            "Ev sahibi Viking FK iç sahada daha üretken.",
+            "Feyenoord son dönemde deplasmanda zorlanıyor.",
+            "İki takımın genel gol yeme eğilimleri yüksek.",
+            "Ev sahibi puan tablosunda hafif üstün konumda."
+          ],
+          "short_reason": "Viking iç sahadaki formuyla kazanır.",
+          "score_candidates": [
+            "2-1",
+            "1-1",
+            "2-0"
+          ],
+          "change_vs_previous": "İlk analiz",
+          "factors_used": [
+            "form",
+            "standings",
+            "research"
+          ],
+          "model_id": "gemini-3.5-flash-lite"
+        },
+        "error": null,
+        "retry_after": null,
+        "error_stage": null,
+        "http_status": null,
+        "error_detail": null,
+        "request_attempts": null,
+        "elapsed_seconds": null,
+        "queue_wait_seconds": null
+      },
+      {
+        "model": "Groq Qwen 3.8 27B",
+        "success": true,
+        "result": {
+          "home_team": "Viking FK",
+          "away_team": "Feyenoord Rotterdam",
+          "outcome": "AWAY",
+          "score": "1-2",
+          "confidence": 45,
+          "reasons": [
+            "Viking'in deplasman performansı çok zayıf (3 maçta 3 yenilgi, 0.67 gol ort.)",
+            "Feyenoord'un genel formu kötü olsa da (5 maçta 1 puan) teknik kapasitesi Viking'ten yüksek",
+            "Viking evinde gol atabiliyor (3.5 ort.) ancak savunması kırılgan (2.0 gol yeme ort.)",
+            "Feyenoord'un deplasman savunması çok kötü (3.0 gol yeme ort.) bu da karşılıklı gollere işaret ediyor"
+          ],
+          "short_reason": "Feyenoord kalitesi ve Viking deplasman zayıflığı",
+          "score_candidates": [
+            "1-2",
+            "1-1",
+            "0-2"
+          ],
+          "change_vs_previous": "yok",
+          "factors_used": [
+            "form",
+            "standings",
+            "research"
+          ],
+          "model_id": "qwen/qwen3.8-27b"
+        },
+        "error": null,
+        "retry_after": null,
+        "error_stage": null,
+        "http_status": null,
+        "error_detail": null,
+        "request_attempts": 1,
+        "elapsed_seconds": 1.241,
+        "queue_wait_seconds": 0.0
+      },
+      {
+        "model": "Cohere Command A+",
+        "success": true,
+        "result": {
+          "home_team": "Viking FK",
+          "away_team": "Feyenoord Rotterdam",
+          "outcome": "HOME",
+          "score": "2-1",
+          "confidence": 0,
+          "reasons": [
+            "Viking son 5 maçında evinde 7 gol attı ve ortalama 3.5 gol üretti.",
+            "Feyenoord deplasmanında son 5 maçta sadece 3 gol attı ve ortalama 1.5 gol üretti.",
+            "Her iki takımın savunma performansı zayıf, Feyenoord 2 deplasman maçında 6 gol yedi.",
+            "Ev sahibi avantajı ve form eğilimleri 2-1 sonucunu destekliyor."
+          ],
+          "short_reason": "Ev sahibi form ve avantajı ile galibiyet",
+          "score_candidates": [
+            "2-1",
+            "1-0",
+            "3-1"
+          ],
+          "change_vs_previous": "None",
+          "factors_used": [
+            "form"
+          ],
+          "model_id": "command-a-plus-05-2026"
+        },
+        "error": null,
+        "retry_after": null,
+        "error_stage": null,
+        "http_status": null,
+        "error_detail": null,
+        "request_attempts": 1,
+        "elapsed_seconds": 8.489,
+        "queue_wait_seconds": null
+      },
+      {
+        "model": "Groq GPT-OSS 120B",
+        "success": true,
+        "result": {
+          "home_team": "Viking FK",
+          "away_team": "Feyenoord Rotterdam",
+          "outcome": "HOME",
+          "score": "1-0",
+          "confidence": 0,
+          "reasons": [
+            "Ev sahibi son 2 ev maçında savunma güçlü",
+            "Deplasman son 5 maçta gol üretiminde zayıf",
+            "Ev sahibi ortalama gol yeme 2.0, deplasman 2.2",
+            "Her iki takım da düşük puanlı, ev sahibi avantajlı"
+          ],
+          "short_reason": "Ev sahibi savunma daha istikrarlı",
+          "score_candidates": [
+            "1-0",
+            "2-0",
+            "1-1"
+          ],
+          "change_vs_previous": "yok",
+          "factors_used": [
+            "form",
+            "standings"
+          ],
+          "model_id": "openai/gpt-oss-120b"
+        },
+        "error": null,
+        "retry_after": null,
+        "error_stage": null,
+        "http_status": null,
+        "error_detail": null,
+        "request_attempts": 1,
+        "elapsed_seconds": 1.131,
+        "queue_wait_seconds": 1.24
+      },
+      {
+        "model": "Cloudflare Clef-omni",
+        "success": true,
+        "result": {
+          "home_team": "Viking FK",
+          "away_team": "Feyenoord Rotterdam",
+          "outcome": "DRAW",
+          "score": "1-1",
+          "confidence": 55,
+          "reasons": [
+            "Cloudflare Clef-omni structured pre-match decision"
+          ],
+          "short_reason": "Clef-omni maç öncesi verileri değerlendirdi.",
+          "score_candidates": [
+            "1-1",
+            "0-0",
+            "2-2"
+          ],
+          "change_vs_previous": "",
+          "factors_used": [
+            "form"
+          ],
+          "model_id": "@cf/cloudflare/clef-omni"
+        },
+        "error": null,
+        "retry_after": null,
+        "error_stage": null,
+        "http_status": null,
+        "error_detail": null,
+        "request_attempts": null,
+        "elapsed_seconds": null,
+        "queue_wait_seconds": null
+      }
+    ],
+    "pool_round": 1,
     "final_sent": false,
     "result_sent": false,
     "test_mode": false,
@@ -88185,10 +89053,573 @@
         "status": "NOT_ANNOUNCED",
         "home": [],
         "away": []
+      },
+      "source_predicted_xi": {},
+      "predicted_xi": {
+        "status": "PREDICTED",
+        "home": [],
+        "away": []
+      },
+      "lineup_availability": {
+        "home": "MISSING",
+        "away": "MISSING"
       }
     },
     "context_prepared_at": "2026-12-08T16:16:24.046266+00:00",
     "context_ready": true,
-    "xi_checked_at": "2026-12-08T17:10:56.189000+00:00"
+    "xi_checked_at": "2026-12-08T17:16:24.740446+00:00",
+    "xi_final_checked": true,
+    "probable_xi_checked_at": "2026-12-08T17:16:26.498027+00:00",
+    "research": {
+      "status": "STRUCTURED_ONLY",
+      "summary": "Yalnızca football-data.org API'den alınmış tamamlanan maç sonuçları ve kayıtlı puan durumuna dayalı yapılandırılmış karşılaştırma. Sakatlık/ceza, oyuncu uygunluğu ve güncel haberler doğrulanmış DEĞİL. Ev sahibi: son 5 maçta 9-12 gol dengesi. Deplasman: son 5 maçta 6-11 gol dengesi.",
+      "home": {
+        "form": "Son 5 doğrulanmış maç: L-W-L-D-L.",
+        "goals_trend": "Son 5 maç: 9 gol attı, 12 gol yedi; maç başına 1.80 attı / 2.40 yedi.",
+        "recent_fixtures": [
+          "2026-11-25 Club Atlético de Madrid: 0-2 (AWAY)",
+          "2026-11-04 Sabah FK: 4-1 (HOME)",
+          "2026-10-21 Aston Villa FC: 1-3 (AWAY)",
+          "2026-10-13 FC Bayern München: 3-3 (HOME)",
+          "2026-09-09 VfB Stuttgart: 1-3 (AWAY)"
+        ],
+        "home_away": "Son 2 ilgili saha maçı: 1W-1D-0L; 7 gol attı, 4 gol yedi."
+      },
+      "away": {
+        "form": "Son 5 doğrulanmış maç: L-D-L-L-L.",
+        "goals_trend": "Son 5 maç: 6 gol attı, 11 gol yedi; maç başına 1.20 attı / 2.20 yedi.",
+        "recent_fixtures": [
+          "2026-12-05 Willem II Tilburg: 0-1 (AWAY)",
+          "2026-11-29 AFC Ajax: 1-1 (HOME)",
+          "2026-11-24 FC Porto: 0-1 (HOME)",
+          "2026-11-21 SBV Excelsior: 2-3 (HOME)",
+          "2026-11-08 SC Heerenveen: 3-5 (AWAY)"
+        ],
+        "home_away": "Son 2 ilgili saha maçı: 0W-0D-2L; 3 gol attı, 6 gol yedi."
+      },
+      "comparison": "",
+      "league_context": {
+        "home": {
+          "scope": "Champions League standings",
+          "position": 27,
+          "points": 4,
+          "played": 5
+        },
+        "away": {
+          "scope": "Champions League standings",
+          "position": 32,
+          "points": 3,
+          "played": 5
+        }
+      },
+      "opponent_quality": {},
+      "fixture_congestion": {
+        "home": "Maç geçmişinin tüm turnuvaları kapsadığı doğrulanmadı; dinlenme süresi ve maç yoğunluğu bilinmiyor.",
+        "away": "Maç geçmişinin tüm turnuvaları kapsadığı doğrulanmadı; dinlenme süresi ve maç yoğunluğu bilinmiyor."
+      },
+      "motivation": {},
+      "rotation_risk": {},
+      "official_squad": {},
+      "official_xi": {
+        "status": "NOT_ANNOUNCED"
+      },
+      "news": [],
+      "conflicts": [
+        "Harici güncel haberler doğrulanamadı."
+      ],
+      "sources": [
+        "football-data.org API: tamamlanan maç sonuçları ve turnuva puan durumu"
+      ],
+      "research_confidence": "LOW",
+      "researched_at": "2026-12-08T17:16:26.857256+00:00",
+      "source_kind": "FOOTBALL_DATA_API",
+      "provider_warning": "STRUCTURED_RESEARCH_ONLY",
+      "verified_at": "2026-12-08T17:16:26.857270+00:00",
+      "source_refs": [
+        {
+          "team_id": 5720,
+          "endpoint": "/v4/teams/5720/matches",
+          "source": "football-data.org"
+        },
+        {
+          "team_id": 675,
+          "endpoint": "/v4/teams/675/matches",
+          "source": "football-data.org"
+        }
+      ],
+      "predicted_xi": {
+        "status": "PREDICTED",
+        "home": [],
+        "away": []
+      },
+      "score_drivers": [
+        "Ev sahibi: son 5 maçta 9-12 gol dengesi.",
+        "Deplasman: son 5 maçta 6-11 gol dengesi."
+      ]
+    },
+    "history": {
+      "policy": "balanced_v1",
+      "instruction": "Tam skor önceliklidir. Verileri dengeli tart; eksik veriyi uydurma.",
+      "historical_matches": 78,
+      "models": {
+        "Gemini 3.6 Flash": {
+          "opportunities": 62,
+          "available": 25,
+          "points": 90,
+          "exact": 3,
+          "outcome": 21,
+          "goal_error": 57,
+          "coverage_pct": 40.3,
+          "exact_pct": 12.0,
+          "outcome_pct": 84.0,
+          "avg_points": 3.6,
+          "mean_goal_error": 2.28
+        },
+        "Mistral Small Latest": {
+          "opportunities": 13,
+          "available": 0,
+          "points": 0,
+          "exact": 0,
+          "outcome": 0,
+          "goal_error": 0,
+          "coverage_pct": 0.0,
+          "exact_pct": null,
+          "outcome_pct": null,
+          "avg_points": null,
+          "mean_goal_error": null
+        },
+        "Groq Qwen 3.6 27B": {
+          "opportunities": 13,
+          "available": 13,
+          "points": 33,
+          "exact": 3,
+          "outcome": 9,
+          "goal_error": 20,
+          "coverage_pct": 100.0,
+          "exact_pct": 23.1,
+          "outcome_pct": 69.2,
+          "avg_points": 2.54,
+          "mean_goal_error": 1.54
+        },
+        "Cohere Command A+": {
+          "opportunities": 78,
+          "available": 68,
+          "points": 177,
+          "exact": 4,
+          "outcome": 43,
+          "goal_error": 149,
+          "coverage_pct": 87.2,
+          "exact_pct": 5.9,
+          "outcome_pct": 63.2,
+          "avg_points": 2.6,
+          "mean_goal_error": 2.19
+        },
+        "Groq GPT-OSS 120B": {
+          "opportunities": 78,
+          "available": 75,
+          "points": 201,
+          "exact": 7,
+          "outcome": 47,
+          "goal_error": 170,
+          "coverage_pct": 96.2,
+          "exact_pct": 9.3,
+          "outcome_pct": 62.7,
+          "avg_points": 2.68,
+          "mean_goal_error": 2.27
+        },
+        "Groq Qwen 3.8 27B": {
+          "opportunities": 65,
+          "available": 65,
+          "points": 184,
+          "exact": 4,
+          "outcome": 40,
+          "goal_error": 147,
+          "coverage_pct": 100.0,
+          "exact_pct": 6.2,
+          "outcome_pct": 61.5,
+          "avg_points": 2.83,
+          "mean_goal_error": 2.26
+        },
+        "Cloudflare Clef-omni": {
+          "opportunities": 65,
+          "available": 65,
+          "points": 152,
+          "exact": 4,
+          "outcome": 34,
+          "goal_error": 155,
+          "coverage_pct": 100.0,
+          "exact_pct": 6.2,
+          "outcome_pct": 52.3,
+          "avg_points": 2.34,
+          "mean_goal_error": 2.38
+        },
+        "Gemini 3.5 Flash-Lite": {
+          "opportunities": 16,
+          "available": 11,
+          "points": 38,
+          "exact": 2,
+          "outcome": 7,
+          "goal_error": 14,
+          "coverage_pct": 68.8,
+          "exact_pct": 18.2,
+          "outcome_pct": 63.6,
+          "avg_points": 3.45,
+          "mean_goal_error": 1.27
+        }
+      },
+      "feature_associations": {
+        "official_xi=False": {
+          "matches": 33,
+          "exact_matches": 6
+        },
+        "research_available=False": {
+          "matches": 78,
+          "exact_matches": 14
+        },
+        "home_form=True": {
+          "matches": 76,
+          "exact_matches": 14
+        },
+        "away_form=True": {
+          "matches": 72,
+          "exact_matches": 12
+        },
+        "standings=True": {
+          "matches": 77,
+          "exact_matches": 14
+        },
+        "away_form=False": {
+          "matches": 6,
+          "exact_matches": 2
+        },
+        "official_xi=True": {
+          "matches": 45,
+          "exact_matches": 8
+        },
+        "home_form=False": {
+          "matches": 2,
+          "exact_matches": 0
+        },
+        "standings=False": {
+          "matches": 1,
+          "exact_matches": 0
+        }
+      },
+      "declared_factor_associations": {
+        "Groq Qwen 3.8 27B:form": {
+          "used": 65,
+          "exact": 4,
+          "outcome_correct": 40,
+          "goal_error": 147
+        },
+        "Groq Qwen 3.8 27B:rest": {
+          "used": 65,
+          "exact": 4,
+          "outcome_correct": 40,
+          "goal_error": 147
+        },
+        "Cloudflare Clef-omni:form": {
+          "used": 65,
+          "exact": 4,
+          "outcome_correct": 34,
+          "goal_error": 155
+        },
+        "Groq Qwen 3.8 27B:standings": {
+          "used": 64,
+          "exact": 4,
+          "outcome_correct": 40,
+          "goal_error": 145
+        },
+        "Groq GPT-OSS 120B:form": {
+          "used": 62,
+          "exact": 5,
+          "outcome_correct": 37,
+          "goal_error": 149
+        },
+        "Groq GPT-OSS 120B:rest": {
+          "used": 61,
+          "exact": 5,
+          "outcome_correct": 36,
+          "goal_error": 147
+        },
+        "Groq GPT-OSS 120B:standings": {
+          "used": 61,
+          "exact": 5,
+          "outcome_correct": 36,
+          "goal_error": 147
+        },
+        "Cohere Command A+:form": {
+          "used": 56,
+          "exact": 2,
+          "outcome_correct": 35,
+          "goal_error": 124
+        },
+        "Groq Qwen 3.8 27B:official_xi": {
+          "used": 40,
+          "exact": 2,
+          "outcome_correct": 23,
+          "goal_error": 91
+        },
+        "Groq GPT-OSS 120B:official_xi": {
+          "used": 37,
+          "exact": 3,
+          "outcome_correct": 22,
+          "goal_error": 89
+        }
+      },
+      "warning": "Örneklem küçük olabilir. Korelasyon neden değildir; geçmiş sonuçları kopyalama."
+    },
+    "input_hash": "09f966581022608a09d4c3f17324a9927da2702a1b1026258fbeff9ba97047e8",
+    "inputs_frozen": true,
+    "model_versions": {
+      "GEMINI_MODEL": "gemini-3.5-flash-lite",
+      "MISTRAL_MODEL": "mistral-small-latest",
+      "GROQ_QWEN_MODEL": "qwen/qwen3.8-27b",
+      "GROQ_120B_MODEL": "openai/gpt-oss-120b",
+      "COHERE_MODEL": "command-a-plus-05-2026"
+    },
+    "prompt_version": 4,
+    "total_ai": 5,
+    "prediction_complete": true,
+    "consensus_min_successful": 3,
+    "prediction_kind": "AI",
+    "consensus": {
+      "min_successful": 3,
+      "successful_ai": 5,
+      "total_ai": 5,
+      "outcome": "HOME",
+      "outcome_votes": 3,
+      "outcome_share": 60,
+      "score": null,
+      "score_votes": 0,
+      "score_share": 0,
+      "winner_consensus": true,
+      "score_consensus": false,
+      "consensus_mode": "OUTCOME_COMMON_SCORE_SPLIT",
+      "top_outcome": "HOME",
+      "top_outcome_votes": 3,
+      "top_score": "2-1",
+      "top_score_votes": 2,
+      "average_subjective_confidence": 20,
+      "all_outcomes": {
+        "HOME": 3,
+        "AWAY": 1,
+        "DRAW": 1
+      },
+      "all_scores": {
+        "2-1": 2,
+        "1-2": 1,
+        "1-0": 1,
+        "1-1": 1
+      },
+      "reasons_by_outcome": {
+        "HOME": [
+          "Ev sahibi Viking FK iç sahada daha üretken.",
+          "Feyenoord son dönemde deplasmanda zorlanıyor.",
+          "İki takımın genel gol yeme eğilimleri yüksek.",
+          "Ev sahibi puan tablosunda hafif üstün konumda.",
+          "Viking son 5 maçında evinde 7 gol attı ve ortalama 3.5 gol üretti."
+        ],
+        "AWAY": [
+          "Viking'in deplasman performansı çok zayıf (3 maçta 3 yenilgi, 0.67 gol ort.)",
+          "Feyenoord'un genel formu kötü olsa da (5 maçta 1 puan) teknik kapasitesi Viking'ten yüksek",
+          "Viking evinde gol atabiliyor (3.5 ort.) ancak savunması kırılgan (2.0 gol yeme ort.)",
+          "Feyenoord'un deplasman savunması çok kötü (3.0 gol yeme ort.) bu da karşılıklı gollere işaret ediyor"
+        ],
+        "DRAW": [
+          "Cloudflare Clef-omni structured pre-match decision"
+        ]
+      },
+      "disagreement": true,
+      "failed_ai": []
+    },
+    "prediction_created_at": "2026-12-08T17:16:35.798814+00:00",
+    "experimental_predictions": {
+      "schema_version": 1,
+      "classification": "PROSPECTIVE",
+      "methods": {
+        "al_score_average_v1": {
+          "match_id": "575414",
+          "method": "al_score_average_v1",
+          "version": 1,
+          "classification": "PROSPECTIVE",
+          "predicted_score": "1-1",
+          "predicted_outcome": "DRAW",
+          "valid_ai_count": 5,
+          "models_used": [
+            {
+              "model": "Gemini 3.5 Flash-Lite",
+              "model_id": "gemini-3.5-flash-lite"
+            },
+            {
+              "model": "Groq Qwen 3.8 27B",
+              "model_id": "qwen/qwen3.8-27b"
+            },
+            {
+              "model": "Cohere Command A+",
+              "model_id": "command-a-plus-05-2026"
+            },
+            {
+              "model": "Groq GPT-OSS 120B",
+              "model_id": "openai/gpt-oss-120b"
+            },
+            {
+              "model": "Cloudflare Clef-omni",
+              "model_id": "@cf/cloudflare/clef-omni"
+            }
+          ],
+          "created_at": "2026-12-08T17:16:35.798814+00:00",
+          "failure_reason": null,
+          "source_votes_sha256": "7538ddb4b6eed8b6a6f203f851b49e7ef301db05bc78032493eff5a383129ee2"
+        },
+        "al_most_frequent_score_v1": {
+          "match_id": "575414",
+          "method": "al_most_frequent_score_v1",
+          "version": 1,
+          "classification": "PROSPECTIVE",
+          "predicted_score": "2-1",
+          "predicted_outcome": "HOME",
+          "valid_ai_count": 5,
+          "models_used": [
+            {
+              "model": "Gemini 3.5 Flash-Lite",
+              "model_id": "gemini-3.5-flash-lite"
+            },
+            {
+              "model": "Groq Qwen 3.8 27B",
+              "model_id": "qwen/qwen3.8-27b"
+            },
+            {
+              "model": "Cohere Command A+",
+              "model_id": "command-a-plus-05-2026"
+            },
+            {
+              "model": "Groq GPT-OSS 120B",
+              "model_id": "openai/gpt-oss-120b"
+            },
+            {
+              "model": "Cloudflare Clef-omni",
+              "model_id": "@cf/cloudflare/clef-omni"
+            }
+          ],
+          "created_at": "2026-12-08T17:16:35.798814+00:00",
+          "failure_reason": null,
+          "source_votes_sha256": "7538ddb4b6eed8b6a6f203f851b49e7ef301db05bc78032493eff5a383129ee2"
+        }
+      }
+    },
+    "minutes_before_match": 28.4,
+    "prediction_mode": "OUTCOME_COMMON_SCORE_SPLIT",
+    "published_consensus": {
+      "min_successful": 3,
+      "successful_ai": 5,
+      "total_ai": 5,
+      "outcome": "HOME",
+      "outcome_votes": 3,
+      "outcome_share": 60,
+      "score": null,
+      "score_votes": 0,
+      "score_share": 0,
+      "winner_consensus": true,
+      "score_consensus": false,
+      "consensus_mode": "OUTCOME_COMMON_SCORE_SPLIT",
+      "top_outcome": "HOME",
+      "top_outcome_votes": 3,
+      "top_score": "2-1",
+      "top_score_votes": 2,
+      "average_subjective_confidence": 20,
+      "all_outcomes": {
+        "HOME": 3,
+        "AWAY": 1,
+        "DRAW": 1
+      },
+      "all_scores": {
+        "2-1": 2,
+        "1-2": 1,
+        "1-0": 1,
+        "1-1": 1
+      },
+      "reasons_by_outcome": {
+        "HOME": [
+          "Ev sahibi Viking FK iç sahada daha üretken.",
+          "Feyenoord son dönemde deplasmanda zorlanıyor.",
+          "İki takımın genel gol yeme eğilimleri yüksek.",
+          "Ev sahibi puan tablosunda hafif üstün konumda.",
+          "Viking son 5 maçında evinde 7 gol attı ve ortalama 3.5 gol üretti."
+        ],
+        "AWAY": [
+          "Viking'in deplasman performansı çok zayıf (3 maçta 3 yenilgi, 0.67 gol ort.)",
+          "Feyenoord'un genel formu kötü olsa da (5 maçta 1 puan) teknik kapasitesi Viking'ten yüksek",
+          "Viking evinde gol atabiliyor (3.5 ort.) ancak savunması kırılgan (2.0 gol yeme ort.)",
+          "Feyenoord'un deplasman savunması çok kötü (3.0 gol yeme ort.) bu da karşılıklı gollere işaret ediyor"
+        ],
+        "DRAW": [
+          "Cloudflare Clef-omni structured pre-match decision"
+        ]
+      },
+      "disagreement": true,
+      "failed_ai": []
+    },
+    "message_format_version": 4,
+    "prediction_table": {
+      "mode": "OUTCOME_COMMON_SCORE_SPLIT",
+      "summary_headers": [
+        "⚽ Maç",
+        "🕒 Saat",
+        "📋 Durum",
+        "🤖 Başarılı Tahmin Üreten AL",
+        "🏆 Ortak tahmin",
+        "🎯 Ortak skor"
+      ],
+      "summary": [
+        "Viking FK – Feyenoord Rotterdam",
+        "20:45 TSİ",
+        "⚠️ Kadro eksik",
+        "5/5",
+        "Viking FK · 3/5",
+        "Yok"
+      ],
+      "headers": [
+        "🤖 AI Modelleri",
+        "🎯 Skor",
+        "Oy"
+      ],
+      "rows": [
+        [
+          "Gem 3.5L, Cohere",
+          "2–1",
+          "2/5"
+        ],
+        [
+          "Qwen",
+          "1–2",
+          "1/5"
+        ],
+        [
+          "GPT-OSS",
+          "1–0",
+          "1/5"
+        ],
+        [
+          "Clef",
+          "1–1",
+          "1/5"
+        ]
+      ],
+      "note": ""
+    },
+    "prediction_text": "⚽ Maç | 🕒 Saat | 📋 Durum | 🤖 Başarılı Tahmin Üreten AL | 🏆 Ortak tahmin | 🎯 Ortak skor\nViking FK – Feyenoord Rotterdam | 20:45 TSİ | ⚠️ Kadro eksik | 5/5 | Viking FK · 3/5 | Yok\n\n🤖 AI Modelleri | 🎯 Skor | Oy\nGem 3.5L, Cohere | 2–1 | 2/5\nQwen | 1–2 | 1/5\nGPT-OSS | 1–0 | 1/5\nClef | 1–1 | 1/5",
+    "prediction_ready": true,
+    "consensus_status": "FINAL",
+    "image_required": true,
+    "photo_delivery": {
+      "status": "SENDING",
+      "mode": "group",
+      "attempted_at": "2026-12-08T17:16:37.473395+00:00",
+      "first_attempt_at": "2026-12-08T17:16:37.473382+00:00",
+      "attempt_count": 1,
+      "group_key": "2026-12-08T17:45",
+      "group_size": 1
+    }
   }
 }
