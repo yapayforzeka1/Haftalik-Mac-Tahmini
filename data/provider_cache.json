@@ -1,6 +1,6 @@
 {
   "dd6ff7728762bbe657e40b58720464c11c0adb0393f7ca7fbe786b98b2dbba20": {
-    "at": 1796756152.4668388,
+    "at": 1796756451.2164476,
     "data": {
       "filters": {
         "season": 2026
@@ -5986,7 +5986,7 @@
           "matchday": 6,
           "stage": "LEAGUE_STAGE",
           "group": null,
-          "lastUpdated": "2026-12-08T18:54:34Z",
+          "lastUpdated": "2026-12-08T18:59:54Z",
           "homeTeam": {
             "id": 94,
             "name": "Villarreal CF",
@@ -6052,7 +6052,7 @@
           "matchday": 6,
           "stage": "LEAGUE_STAGE",
           "group": null,
-          "lastUpdated": "2026-12-08T18:54:35Z",
+          "lastUpdated": "2026-12-08T18:59:22Z",
           "homeTeam": {
             "id": 5720,
             "name": "Viking FK",
@@ -23816,6 +23816,426 @@
               "nationality": "Germany"
             }
           ]
+        }
+      ]
+    }
+  },
+  "9a34ec1eca70b8a1cf8a75121c4005dc08a9b31aa5936c4746de4daef8f3254a": {
+    "at": 1796756457.3008137,
+    "data": {
+      "area": {
+        "id": 2077,
+        "name": "Europe",
+        "code": "EUR",
+        "flag": "https://crests.football-data.org/EUR.svg"
+      },
+      "competition": {
+        "id": 2001,
+        "name": "UEFA Champions League",
+        "code": "CL",
+        "type": "CUP",
+        "emblem": "https://crests.football-data.org/CL.png"
+      },
+      "season": {
+        "id": 2557,
+        "startDate": "2026-09-08",
+        "endDate": "2027-01-27",
+        "currentMatchday": 6,
+        "winner": null
+      },
+      "id": 575415,
+      "utcDate": "2026-12-08T20:00:00Z",
+      "status": "TIMED",
+      "venue": null,
+      "matchday": 6,
+      "stage": "LEAGUE_STAGE",
+      "group": null,
+      "lastUpdated": "2026-12-08T00:20:29Z",
+      "homeTeam": {
+        "id": 81,
+        "name": "FC Barcelona",
+        "shortName": "Barça",
+        "tla": "FCB",
+        "crest": "https://crests.football-data.org/81.png"
+      },
+      "awayTeam": {
+        "id": 65,
+        "name": "Manchester City FC",
+        "shortName": "Man City",
+        "tla": "MCI",
+        "crest": "https://crests.football-data.org/65.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
+      "referees": [
+        {
+          "id": 9374,
+          "name": "Clément Turpin",
+          "type": "REFEREE",
+          "nationality": "France"
+        }
+      ]
+    }
+  },
+  "bb043042ab5327fec36b8e850249093b3294597322ff300d9e17928272c1f9dd": {
+    "at": 1796756463.4928093,
+    "data": {
+      "area": {
+        "id": 2077,
+        "name": "Europe",
+        "code": "EUR",
+        "flag": "https://crests.football-data.org/EUR.svg"
+      },
+      "competition": {
+        "id": 2001,
+        "name": "UEFA Champions League",
+        "code": "CL",
+        "type": "CUP",
+        "emblem": "https://crests.football-data.org/CL.png"
+      },
+      "season": {
+        "id": 2557,
+        "startDate": "2026-09-08",
+        "endDate": "2027-01-27",
+        "currentMatchday": 6,
+        "winner": null
+      },
+      "id": 575416,
+      "utcDate": "2026-12-08T20:00:00Z",
+      "status": "TIMED",
+      "venue": null,
+      "matchday": 6,
+      "stage": "LEAGUE_STAGE",
+      "group": null,
+      "lastUpdated": "2026-12-08T00:20:29Z",
+      "homeTeam": {
+        "id": 58,
+        "name": "Aston Villa FC",
+        "shortName": "Aston Villa",
+        "tla": "AVL",
+        "crest": "https://crests.football-data.org/58.png"
+      },
+      "awayTeam": {
+        "id": 524,
+        "name": "Paris Saint-Germain FC",
+        "shortName": "PSG",
+        "tla": "PSG",
+        "crest": "https://crests.football-data.org/524.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
+      "referees": [
+        {
+          "id": 206208,
+          "name": "Alejandro Hernández Hernández",
+          "type": "REFEREE",
+          "nationality": "Spain"
+        }
+      ]
+    }
+  },
+  "0a36cd3e70ba509f57bb28614dc2e4c7c4bce6040ac8cf6c1fcc977e9fb569f9": {
+    "at": 1796756469.8871133,
+    "data": {
+      "area": {
+        "id": 2077,
+        "name": "Europe",
+        "code": "EUR",
+        "flag": "https://crests.football-data.org/EUR.svg"
+      },
+      "competition": {
+        "id": 2001,
+        "name": "UEFA Champions League",
+        "code": "CL",
+        "type": "CUP",
+        "emblem": "https://crests.football-data.org/CL.png"
+      },
+      "season": {
+        "id": 2557,
+        "startDate": "2026-09-08",
+        "endDate": "2027-01-27",
+        "currentMatchday": 6,
+        "winner": null
+      },
+      "id": 575417,
+      "utcDate": "2026-12-08T20:00:00Z",
+      "status": "TIMED",
+      "venue": null,
+      "matchday": 6,
+      "stage": "LEAGUE_STAGE",
+      "group": null,
+      "lastUpdated": "2026-12-08T00:20:29Z",
+      "homeTeam": {
+        "id": 5,
+        "name": "FC Bayern München",
+        "shortName": "Bayern",
+        "tla": "FCB",
+        "crest": "https://crests.football-data.org/5.png"
+      },
+      "awayTeam": {
+        "id": 930,
+        "name": "SK Slavia Praha",
+        "shortName": "Slavia Praha",
+        "tla": "SLP",
+        "crest": "https://crests.football-data.org/930.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
+      "referees": [
+        {
+          "id": 216862,
+          "name": "Goga Kikacheishvili",
+          "type": "REFEREE",
+          "nationality": "Georgia"
+        }
+      ]
+    }
+  },
+  "90c21d54eb9c9b1aab316c7ac6586d7621b4a612a3b046a0ccf2611da6ea00ab": {
+    "at": 1796756475.9027894,
+    "data": {
+      "area": {
+        "id": 2077,
+        "name": "Europe",
+        "code": "EUR",
+        "flag": "https://crests.football-data.org/EUR.svg"
+      },
+      "competition": {
+        "id": 2001,
+        "name": "UEFA Champions League",
+        "code": "CL",
+        "type": "CUP",
+        "emblem": "https://crests.football-data.org/CL.png"
+      },
+      "season": {
+        "id": 2557,
+        "startDate": "2026-09-08",
+        "endDate": "2027-01-27",
+        "currentMatchday": 6,
+        "winner": null
+      },
+      "id": 575418,
+      "utcDate": "2026-12-08T20:00:00Z",
+      "status": "TIMED",
+      "venue": null,
+      "matchday": 6,
+      "stage": "LEAGUE_STAGE",
+      "group": null,
+      "lastUpdated": "2026-12-08T00:20:29Z",
+      "homeTeam": {
+        "id": 113,
+        "name": "SSC Napoli",
+        "shortName": "Napoli",
+        "tla": "NAP",
+        "crest": "https://crests.football-data.org/113.png"
+      },
+      "awayTeam": {
+        "id": 851,
+        "name": "Club Brugge KV",
+        "shortName": "Club Brugge",
+        "tla": "BRU",
+        "crest": "https://crests.football-data.org/851.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
+      "referees": [
+        {
+          "id": 43878,
+          "name": "Felix Zwayer",
+          "type": "REFEREE",
+          "nationality": "Germany"
+        }
+      ]
+    }
+  },
+  "6fead49a0b8853ffe30bfeb20065c1c5dbd0b62498010d23e7e53de069c02027": {
+    "at": 1796756482.0948858,
+    "data": {
+      "area": {
+        "id": 2077,
+        "name": "Europe",
+        "code": "EUR",
+        "flag": "https://crests.football-data.org/EUR.svg"
+      },
+      "competition": {
+        "id": 2001,
+        "name": "UEFA Champions League",
+        "code": "CL",
+        "type": "CUP",
+        "emblem": "https://crests.football-data.org/CL.png"
+      },
+      "season": {
+        "id": 2557,
+        "startDate": "2026-09-08",
+        "endDate": "2027-01-27",
+        "currentMatchday": 6,
+        "winner": null
+      },
+      "id": 575419,
+      "utcDate": "2026-12-08T20:00:00Z",
+      "status": "TIMED",
+      "venue": null,
+      "matchday": 6,
+      "stage": "LEAGUE_STAGE",
+      "group": null,
+      "lastUpdated": "2026-12-08T00:20:29Z",
+      "homeTeam": {
+        "id": 100,
+        "name": "AS Roma",
+        "shortName": "Roma",
+        "tla": "ROM",
+        "crest": "https://crests.football-data.org/100.png"
+      },
+      "awayTeam": {
+        "id": 498,
+        "name": "Sporting Clube de Portugal",
+        "shortName": "Sporting CP",
+        "tla": "SPO",
+        "crest": "https://crests.football-data.org/498.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
+      "referees": [
+        {
+          "id": 37278,
+          "name": "István Kovács",
+          "type": "REFEREE",
+          "nationality": "Romania"
+        }
+      ]
+    }
+  },
+  "f9611d7743457be9cb0001c3dd8b9171c19bc420a0868ecac848d5dfb549dd15": {
+    "at": 1796756488.2611053,
+    "data": {
+      "area": {
+        "id": 2077,
+        "name": "Europe",
+        "code": "EUR",
+        "flag": "https://crests.football-data.org/EUR.svg"
+      },
+      "competition": {
+        "id": 2001,
+        "name": "UEFA Champions League",
+        "code": "CL",
+        "type": "CUP",
+        "emblem": "https://crests.football-data.org/CL.png"
+      },
+      "season": {
+        "id": 2557,
+        "startDate": "2026-09-08",
+        "endDate": "2027-01-27",
+        "currentMatchday": 6,
+        "winner": null
+      },
+      "id": 575420,
+      "utcDate": "2026-12-08T20:00:00Z",
+      "status": "TIMED",
+      "venue": null,
+      "matchday": 6,
+      "stage": "LEAGUE_STAGE",
+      "group": null,
+      "lastUpdated": "2026-12-08T00:20:29Z",
+      "homeTeam": {
+        "id": 66,
+        "name": "Manchester United FC",
+        "shortName": "Man United",
+        "tla": "MUN",
+        "crest": "https://crests.football-data.org/66.png"
+      },
+      "awayTeam": {
+        "id": 721,
+        "name": "RB Leipzig",
+        "shortName": "RB Leipzig",
+        "tla": "RBL",
+        "crest": "https://crests.football-data.org/721.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
+      "referees": [
+        {
+          "id": 11029,
+          "name": "Davide Massa",
+          "type": "REFEREE",
+          "nationality": "Italy"
         }
       ]
     }

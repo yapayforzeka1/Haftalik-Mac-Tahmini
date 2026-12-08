@@ -89995,11 +89995,14 @@
         }
       },
       "official_xi": {
-        "status": "NOT_ANNOUNCED"
+        "status": "NOT_ANNOUNCED",
+        "home": [],
+        "away": []
       }
     },
     "context_prepared_at": "2026-12-08T18:31:15.502886+00:00",
-    "context_ready": true
+    "context_ready": true,
+    "xi_checked_at": "2026-12-08T19:00:51.335260+00:00"
   },
   "575416": {
     "schema_version": 3,
@@ -90216,11 +90219,14 @@
         }
       },
       "official_xi": {
-        "status": "NOT_ANNOUNCED"
+        "status": "NOT_ANNOUNCED",
+        "home": [],
+        "away": []
       }
     },
     "context_prepared_at": "2026-12-08T18:31:28.006370+00:00",
-    "context_ready": true
+    "context_ready": true,
+    "xi_checked_at": "2026-12-08T19:00:58.057502+00:00"
   },
   "575417": {
     "schema_version": 3,
@@ -90437,11 +90443,14 @@
         }
       },
       "official_xi": {
-        "status": "NOT_ANNOUNCED"
+        "status": "NOT_ANNOUNCED",
+        "home": [],
+        "away": []
       }
     },
     "context_prepared_at": "2026-12-08T18:31:40.373923+00:00",
-    "context_ready": true
+    "context_ready": true,
+    "xi_checked_at": "2026-12-08T19:01:04.045211+00:00"
   },
   "575418": {
     "schema_version": 3,
@@ -90648,11 +90657,14 @@
         }
       },
       "official_xi": {
-        "status": "NOT_ANNOUNCED"
+        "status": "NOT_ANNOUNCED",
+        "home": [],
+        "away": []
       }
     },
     "context_prepared_at": "2026-12-08T18:31:52.707697+00:00",
-    "context_ready": true
+    "context_ready": true,
+    "xi_checked_at": "2026-12-08T19:01:10.348612+00:00"
   },
   "575419": {
     "schema_version": 3,
@@ -90869,11 +90881,14 @@
         }
       },
       "official_xi": {
-        "status": "NOT_ANNOUNCED"
+        "status": "NOT_ANNOUNCED",
+        "home": [],
+        "away": []
       }
     },
     "context_prepared_at": "2026-12-08T18:32:05.145118+00:00",
-    "context_ready": true
+    "context_ready": true,
+    "xi_checked_at": "2026-12-08T19:01:16.393309+00:00"
   },
   "575420": {
     "schema_version": 3,
@@ -91090,10 +91105,13 @@
         }
       },
       "official_xi": {
-        "status": "NOT_ANNOUNCED"
+        "status": "NOT_ANNOUNCED",
+        "home": [],
+        "away": []
       }
     },
     "context_prepared_at": "2026-12-08T18:32:17.572882+00:00",
-    "context_ready": true
+    "context_ready": true,
+    "xi_checked_at": "2026-12-08T19:01:22.597340+00:00"
   }
 }
