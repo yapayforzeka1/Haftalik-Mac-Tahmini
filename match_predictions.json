@@ -89779,5 +89779,1321 @@
       "group_size": 1,
       "message_id": 155
     }
+  },
+  "575415": {
+    "schema_version": 3,
+    "season": "2026",
+    "stage": "LEAGUE_STAGE",
+    "matchday": 6,
+    "match_id": "575415",
+    "home_team": "FC Barcelona",
+    "away_team": "Manchester City FC",
+    "home_crest": "https://crests.football-data.org/81.png",
+    "away_crest": "https://crests.football-data.org/65.png",
+    "match_utc": "2026-12-08T20:00:00+00:00",
+    "match_time": "08.12.2026 23:00",
+    "created_at": "2026-12-08T18:30:57.017779+00:00",
+    "score_scope": "REGULAR_90",
+    "learning_policy": "balanced_v1",
+    "policy_revision": 0,
+    "ai_votes": [],
+    "pool_round": 0,
+    "final_sent": false,
+    "result_sent": false,
+    "test_mode": false,
+    "context_prefetch_attempt_at": "2026-12-08T18:30:57.017786+00:00",
+    "context": {
+      "season": {
+        "id": 2557,
+        "startDate": "2026-09-08",
+        "endDate": "2027-01-27",
+        "currentMatchday": 6,
+        "winner": null
+      },
+      "stage": "LEAGUE_STAGE",
+      "matchday": 6,
+      "match_utc": "2026-12-08T20:00:00Z",
+      "score_scope": "REGULAR_90",
+      "home": {
+        "team_id": 81,
+        "last_5": {
+          "matches": [
+            {
+              "date": "2026-12-05T20:00:00Z",
+              "competition": "Primera Division",
+              "opponent": "RC Celta de Vigo",
+              "venue": "HOME",
+              "goals_for": 4,
+              "goals_against": 1,
+              "result": "W",
+              "points": 3
+            },
+            {
+              "date": "2026-12-02T20:30:00Z",
+              "competition": "Primera Division",
+              "opponent": "Club Atlético de Madrid",
+              "venue": "HOME",
+              "goals_for": 2,
+              "goals_against": 1,
+              "result": "W",
+              "points": 3
+            },
+            {
+              "date": "2026-11-29T15:15:00Z",
+              "competition": "Primera Division",
+              "opponent": "RC Deportivo La Coruña",
+              "venue": "AWAY",
+              "goals_for": 5,
+              "goals_against": 1,
+              "result": "W",
+              "points": 3
+            },
+            {
+              "date": "2026-11-25T17:45:00Z",
+              "competition": "UEFA Champions League",
+              "opponent": "Sabah FK",
+              "venue": "AWAY",
+              "goals_for": 4,
+              "goals_against": 1,
+              "result": "W",
+              "points": 3
+            },
+            {
+              "date": "2026-11-22T13:00:00Z",
+              "competition": "Primera Division",
+              "opponent": "Villarreal CF",
+              "venue": "HOME",
+              "goals_for": 3,
+              "goals_against": 2,
+              "result": "W",
+              "points": 3
+            }
+          ],
+          "last_5": "W-W-W-W-W",
+          "points_last_5": 15,
+          "goals_for_last_5": 18,
+          "goals_against_last_5": 6,
+          "avg_goals_for": 3.6,
+          "avg_goals_against": 1.2,
+          "home_split_last_5": {
+            "matches": 3,
+            "record": "3W-0D-0L",
+            "goals_for": 9,
+            "goals_against": 4,
+            "avg_goals_for": 3.0,
+            "avg_goals_against": 1.33
+          },
+          "away_split_last_5": {
+            "matches": 2,
+            "record": "2W-0D-0L",
+            "goals_for": 9,
+            "goals_against": 2,
+            "avg_goals_for": 4.5,
+            "avg_goals_against": 1.0
+          },
+          "match_history_coverage": "UNVERIFIED",
+          "rest_days_before_match": null,
+          "matches_last_14_days": null,
+          "matches_last_21_days": null
+        },
+        "standings": {
+          "position": 4,
+          "points": 12,
+          "playedGames": 5,
+          "goalsFor": 18,
+          "goalsAgainst": 7
+        }
+      },
+      "away": {
+        "team_id": 65,
+        "last_5": {
+          "matches": [
+            {
+              "date": "2026-12-05T20:00:00Z",
+              "competition": "Premier League",
+              "opponent": "Brentford FC",
+              "venue": "AWAY",
+              "goals_for": 1,
+              "goals_against": 1,
+              "result": "D",
+              "points": 1
+            },
+            {
+              "date": "2026-12-02T19:30:00Z",
+              "competition": "Premier League",
+              "opponent": "Leeds United FC",
+              "venue": "HOME",
+              "goals_for": 2,
+              "goals_against": 0,
+              "result": "W",
+              "points": 3
+            },
+            {
+              "date": "2026-11-29T16:30:00Z",
+              "competition": "Premier League",
+              "opponent": "Arsenal FC",
+              "venue": "AWAY",
+              "goals_for": 2,
+              "goals_against": 2,
+              "result": "D",
+              "points": 1
+            },
+            {
+              "date": "2026-11-24T20:00:00Z",
+              "competition": "UEFA Champions League",
+              "opponent": "SSC Napoli",
+              "venue": "HOME",
+              "goals_for": 2,
+              "goals_against": 2,
+              "result": "D",
+              "points": 1
+            },
+            {
+              "date": "2026-11-21T12:30:00Z",
+              "competition": "Premier League",
+              "opponent": "Fulham FC",
+              "venue": "HOME",
+              "goals_for": 1,
+              "goals_against": 1,
+              "result": "D",
+              "points": 1
+            }
+          ],
+          "last_5": "D-W-D-D-D",
+          "points_last_5": 7,
+          "goals_for_last_5": 8,
+          "goals_against_last_5": 6,
+          "avg_goals_for": 1.6,
+          "avg_goals_against": 1.2,
+          "home_split_last_5": {
+            "matches": 3,
+            "record": "1W-2D-0L",
+            "goals_for": 5,
+            "goals_against": 3,
+            "avg_goals_for": 1.67,
+            "avg_goals_against": 1.0
+          },
+          "away_split_last_5": {
+            "matches": 2,
+            "record": "0W-2D-0L",
+            "goals_for": 3,
+            "goals_against": 3,
+            "avg_goals_for": 1.5,
+            "avg_goals_against": 1.5
+          },
+          "match_history_coverage": "UNVERIFIED",
+          "rest_days_before_match": null,
+          "matches_last_14_days": null,
+          "matches_last_21_days": null
+        },
+        "standings": {
+          "position": 8,
+          "points": 10,
+          "playedGames": 5,
+          "goalsFor": 14,
+          "goalsAgainst": 9
+        }
+      },
+      "official_xi": {
+        "status": "NOT_ANNOUNCED"
+      }
+    },
+    "context_prepared_at": "2026-12-08T18:31:15.502886+00:00",
+    "context_ready": true
+  },
+  "575416": {
+    "schema_version": 3,
+    "season": "2026",
+    "stage": "LEAGUE_STAGE",
+    "matchday": 6,
+    "match_id": "575416",
+    "home_team": "Aston Villa FC",
+    "away_team": "Paris Saint-Germain FC",
+    "home_crest": "https://crests.football-data.org/58.png",
+    "away_crest": "https://crests.football-data.org/524.png",
+    "match_utc": "2026-12-08T20:00:00+00:00",
+    "match_time": "08.12.2026 23:00",
+    "created_at": "2026-12-08T18:31:15.592507+00:00",
+    "score_scope": "REGULAR_90",
+    "learning_policy": "balanced_v1",
+    "policy_revision": 0,
+    "ai_votes": [],
+    "pool_round": 0,
+    "final_sent": false,
+    "result_sent": false,
+    "test_mode": false,
+    "context_prefetch_attempt_at": "2026-12-08T18:31:15.592519+00:00",
+    "context": {
+      "season": {
+        "id": 2557,
+        "startDate": "2026-09-08",
+        "endDate": "2027-01-27",
+        "currentMatchday": 6,
+        "winner": null
+      },
+      "stage": "LEAGUE_STAGE",
+      "matchday": 6,
+      "match_utc": "2026-12-08T20:00:00Z",
+      "score_scope": "REGULAR_90",
+      "home": {
+        "team_id": 58,
+        "last_5": {
+          "matches": [
+            {
+              "date": "2026-12-05T15:00:00Z",
+              "competition": "Premier League",
+              "opponent": "Crystal Palace FC",
+              "venue": "HOME",
+              "goals_for": 3,
+              "goals_against": 3,
+              "result": "D",
+              "points": 1
+            },
+            {
+              "date": "2026-12-02T20:15:00Z",
+              "competition": "Premier League",
+              "opponent": "Everton FC",
+              "venue": "HOME",
+              "goals_for": 2,
+              "goals_against": 1,
+              "result": "W",
+              "points": 3
+            },
+            {
+              "date": "2026-11-28T17:30:00Z",
+              "competition": "Premier League",
+              "opponent": "Ipswich Town FC",
+              "venue": "AWAY",
+              "goals_for": 2,
+              "goals_against": 2,
+              "result": "D",
+              "points": 1
+            },
+            {
+              "date": "2026-11-24T17:45:00Z",
+              "competition": "UEFA Champions League",
+              "opponent": "Galatasaray SK",
+              "venue": "AWAY",
+              "goals_for": 0,
+              "goals_against": 1,
+              "result": "L",
+              "points": 0
+            },
+            {
+              "date": "2026-11-21T15:00:00Z",
+              "competition": "Premier League",
+              "opponent": "Sunderland AFC",
+              "venue": "HOME",
+              "goals_for": 0,
+              "goals_against": 0,
+              "result": "D",
+              "points": 1
+            }
+          ],
+          "last_5": "D-W-D-L-D",
+          "points_last_5": 6,
+          "goals_for_last_5": 7,
+          "goals_against_last_5": 7,
+          "avg_goals_for": 1.4,
+          "avg_goals_against": 1.4,
+          "home_split_last_5": {
+            "matches": 3,
+            "record": "1W-2D-0L",
+            "goals_for": 5,
+            "goals_against": 4,
+            "avg_goals_for": 1.67,
+            "avg_goals_against": 1.33
+          },
+          "away_split_last_5": {
+            "matches": 2,
+            "record": "0W-1D-1L",
+            "goals_for": 2,
+            "goals_against": 3,
+            "avg_goals_for": 1.0,
+            "avg_goals_against": 1.5
+          },
+          "match_history_coverage": "UNVERIFIED",
+          "rest_days_before_match": null,
+          "matches_last_14_days": null,
+          "matches_last_21_days": null
+        },
+        "standings": {
+          "position": 11,
+          "points": 9,
+          "playedGames": 5,
+          "goalsFor": 12,
+          "goalsAgainst": 7
+        }
+      },
+      "away": {
+        "team_id": 524,
+        "last_5": {
+          "matches": [
+            {
+              "date": "2026-12-04T19:45:00Z",
+              "competition": "Ligue 1",
+              "opponent": "Toulouse FC",
+              "venue": "AWAY",
+              "goals_for": 2,
+              "goals_against": 0,
+              "result": "W",
+              "points": 3
+            },
+            {
+              "date": "2026-11-28T19:45:00Z",
+              "competition": "Ligue 1",
+              "opponent": "FC Lorient",
+              "venue": "HOME",
+              "goals_for": 2,
+              "goals_against": 0,
+              "result": "W",
+              "points": 3
+            },
+            {
+              "date": "2026-11-25T20:00:00Z",
+              "competition": "UEFA Champions League",
+              "opponent": "AS Roma",
+              "venue": "HOME",
+              "goals_for": 2,
+              "goals_against": 2,
+              "result": "D",
+              "points": 1
+            },
+            {
+              "date": "2026-11-21T16:15:00Z",
+              "competition": "Ligue 1",
+              "opponent": "OGC Nice",
+              "venue": "AWAY",
+              "goals_for": 3,
+              "goals_against": 2,
+              "result": "W",
+              "points": 3
+            },
+            {
+              "date": "2026-11-07T20:05:00Z",
+              "competition": "Ligue 1",
+              "opponent": "ES Troyes AC",
+              "venue": "HOME",
+              "goals_for": 1,
+              "goals_against": 0,
+              "result": "W",
+              "points": 3
+            }
+          ],
+          "last_5": "W-W-D-W-W",
+          "points_last_5": 13,
+          "goals_for_last_5": 10,
+          "goals_against_last_5": 4,
+          "avg_goals_for": 2.0,
+          "avg_goals_against": 0.8,
+          "home_split_last_5": {
+            "matches": 3,
+            "record": "2W-1D-0L",
+            "goals_for": 5,
+            "goals_against": 2,
+            "avg_goals_for": 1.67,
+            "avg_goals_against": 0.67
+          },
+          "away_split_last_5": {
+            "matches": 2,
+            "record": "2W-0D-0L",
+            "goals_for": 5,
+            "goals_against": 2,
+            "avg_goals_for": 2.5,
+            "avg_goals_against": 1.0
+          },
+          "match_history_coverage": "UNVERIFIED",
+          "rest_days_before_match": null,
+          "matches_last_14_days": null,
+          "matches_last_21_days": null
+        },
+        "standings": {
+          "position": 2,
+          "points": 13,
+          "playedGames": 5,
+          "goalsFor": 22,
+          "goalsAgainst": 7
+        }
+      },
+      "official_xi": {
+        "status": "NOT_ANNOUNCED"
+      }
+    },
+    "context_prepared_at": "2026-12-08T18:31:28.006370+00:00",
+    "context_ready": true
+  },
+  "575417": {
+    "schema_version": 3,
+    "season": "2026",
+    "stage": "LEAGUE_STAGE",
+    "matchday": 6,
+    "match_id": "575417",
+    "home_team": "FC Bayern München",
+    "away_team": "SK Slavia Praha",
+    "home_crest": "https://crests.football-data.org/5.png",
+    "away_crest": "https://crests.football-data.org/930.png",
+    "match_utc": "2026-12-08T20:00:00+00:00",
+    "match_time": "08.12.2026 23:00",
+    "created_at": "2026-12-08T18:31:28.089117+00:00",
+    "score_scope": "REGULAR_90",
+    "learning_policy": "balanced_v1",
+    "policy_revision": 0,
+    "ai_votes": [],
+    "pool_round": 0,
+    "final_sent": false,
+    "result_sent": false,
+    "test_mode": false,
+    "context_prefetch_attempt_at": "2026-12-08T18:31:28.089134+00:00",
+    "context": {
+      "season": {
+        "id": 2557,
+        "startDate": "2026-09-08",
+        "endDate": "2027-01-27",
+        "currentMatchday": 6,
+        "winner": null
+      },
+      "stage": "LEAGUE_STAGE",
+      "matchday": 6,
+      "match_utc": "2026-12-08T20:00:00Z",
+      "score_scope": "REGULAR_90",
+      "home": {
+        "team_id": 5,
+        "last_5": {
+          "matches": [
+            {
+              "date": "2026-12-04T19:30:00Z",
+              "competition": "Bundesliga",
+              "opponent": "SC Paderborn 07",
+              "venue": "HOME",
+              "goals_for": 1,
+              "goals_against": 0,
+              "result": "W",
+              "points": 3
+            },
+            {
+              "date": "2026-11-28T14:30:00Z",
+              "competition": "Bundesliga",
+              "opponent": "Hamburger SV",
+              "venue": "AWAY",
+              "goals_for": 0,
+              "goals_against": 0,
+              "result": "D",
+              "points": 1
+            },
+            {
+              "date": "2026-11-25T20:00:00Z",
+              "competition": "UEFA Champions League",
+              "opponent": "Lille OSC",
+              "venue": "AWAY",
+              "goals_for": 1,
+              "goals_against": 2,
+              "result": "L",
+              "points": 0
+            },
+            {
+              "date": "2026-11-20T19:30:00Z",
+              "competition": "Bundesliga",
+              "opponent": "1. FC Köln",
+              "venue": "HOME",
+              "goals_for": 1,
+              "goals_against": 1,
+              "result": "D",
+              "points": 1
+            },
+            {
+              "date": "2026-11-07T14:30:00Z",
+              "competition": "Bundesliga",
+              "opponent": "1. FSV Mainz 05",
+              "venue": "AWAY",
+              "goals_for": 2,
+              "goals_against": 1,
+              "result": "W",
+              "points": 3
+            }
+          ],
+          "last_5": "W-D-L-D-W",
+          "points_last_5": 8,
+          "goals_for_last_5": 5,
+          "goals_against_last_5": 4,
+          "avg_goals_for": 1.0,
+          "avg_goals_against": 0.8,
+          "home_split_last_5": {
+            "matches": 2,
+            "record": "1W-1D-0L",
+            "goals_for": 2,
+            "goals_against": 1,
+            "avg_goals_for": 1.0,
+            "avg_goals_against": 0.5
+          },
+          "away_split_last_5": {
+            "matches": 3,
+            "record": "1W-1D-1L",
+            "goals_for": 3,
+            "goals_against": 3,
+            "avg_goals_for": 1.0,
+            "avg_goals_against": 1.0
+          },
+          "match_history_coverage": "UNVERIFIED",
+          "rest_days_before_match": null,
+          "matches_last_14_days": null,
+          "matches_last_21_days": null
+        },
+        "standings": {
+          "position": 16,
+          "points": 8,
+          "playedGames": 5,
+          "goalsFor": 13,
+          "goalsAgainst": 7
+        }
+      },
+      "away": {
+        "team_id": 930,
+        "last_5": {
+          "matches": [
+            {
+              "date": "2026-11-25T17:45:00Z",
+              "competition": "UEFA Champions League",
+              "opponent": "Villarreal CF",
+              "venue": "HOME",
+              "goals_for": 0,
+              "goals_against": 1,
+              "result": "L",
+              "points": 0
+            },
+            {
+              "date": "2026-11-04T20:00:00Z",
+              "competition": "UEFA Champions League",
+              "opponent": "Arsenal FC",
+              "venue": "HOME",
+              "goals_for": 1,
+              "goals_against": 2,
+              "result": "L",
+              "points": 0
+            },
+            {
+              "date": "2026-10-20T16:45:00Z",
+              "competition": "UEFA Champions League",
+              "opponent": "Fenerbahçe SK",
+              "venue": "AWAY",
+              "goals_for": 2,
+              "goals_against": 2,
+              "result": "D",
+              "points": 1
+            },
+            {
+              "date": "2026-10-13T16:45:00Z",
+              "competition": "UEFA Champions League",
+              "opponent": "Sabah FK",
+              "venue": "AWAY",
+              "goals_for": 0,
+              "goals_against": 2,
+              "result": "L",
+              "points": 0
+            },
+            {
+              "date": "2026-09-10T19:00:00Z",
+              "competition": "UEFA Champions League",
+              "opponent": "Racing Club de Lens",
+              "venue": "HOME",
+              "goals_for": 2,
+              "goals_against": 3,
+              "result": "L",
+              "points": 0
+            }
+          ],
+          "last_5": "L-L-D-L-L",
+          "points_last_5": 1,
+          "goals_for_last_5": 5,
+          "goals_against_last_5": 10,
+          "avg_goals_for": 1.0,
+          "avg_goals_against": 2.0,
+          "home_split_last_5": {
+            "matches": 3,
+            "record": "0W-0D-3L",
+            "goals_for": 3,
+            "goals_against": 6,
+            "avg_goals_for": 1.0,
+            "avg_goals_against": 2.0
+          },
+          "away_split_last_5": {
+            "matches": 2,
+            "record": "0W-1D-1L",
+            "goals_for": 2,
+            "goals_against": 4,
+            "avg_goals_for": 1.0,
+            "avg_goals_against": 2.0
+          },
+          "match_history_coverage": "UNVERIFIED",
+          "rest_days_before_match": null,
+          "matches_last_14_days": null,
+          "matches_last_21_days": null
+        },
+        "standings": {
+          "position": 35,
+          "points": 1,
+          "playedGames": 5,
+          "goalsFor": 5,
+          "goalsAgainst": 10
+        }
+      },
+      "official_xi": {
+        "status": "NOT_ANNOUNCED"
+      }
+    },
+    "context_prepared_at": "2026-12-08T18:31:40.373923+00:00",
+    "context_ready": true
+  },
+  "575418": {
+    "schema_version": 3,
+    "season": "2026",
+    "stage": "LEAGUE_STAGE",
+    "matchday": 6,
+    "match_id": "575418",
+    "home_team": "SSC Napoli",
+    "away_team": "Club Brugge KV",
+    "home_crest": "https://crests.football-data.org/113.png",
+    "away_crest": "https://crests.football-data.org/851.png",
+    "match_utc": "2026-12-08T20:00:00+00:00",
+    "match_time": "08.12.2026 23:00",
+    "created_at": "2026-12-08T18:31:40.457998+00:00",
+    "score_scope": "REGULAR_90",
+    "learning_policy": "balanced_v1",
+    "policy_revision": 0,
+    "ai_votes": [],
+    "pool_round": 0,
+    "final_sent": false,
+    "result_sent": false,
+    "test_mode": false,
+    "context_prefetch_attempt_at": "2026-12-08T18:31:40.458009+00:00",
+    "context": {
+      "season": {
+        "id": 2557,
+        "startDate": "2026-09-08",
+        "endDate": "2027-01-27",
+        "currentMatchday": 6,
+        "winner": null
+      },
+      "stage": "LEAGUE_STAGE",
+      "matchday": 6,
+      "match_utc": "2026-12-08T20:00:00Z",
+      "score_scope": "REGULAR_90",
+      "home": {
+        "team_id": 113,
+        "last_5": {
+          "matches": [
+            {
+              "date": "2026-12-05T19:45:00Z",
+              "competition": "Serie A",
+              "opponent": "US Lecce",
+              "venue": "HOME",
+              "goals_for": 0,
+              "goals_against": 1,
+              "result": "L",
+              "points": 0
+            },
+            {
+              "date": "2026-11-29T14:00:00Z",
+              "competition": "Serie A",
+              "opponent": "US Sassuolo Calcio",
+              "venue": "AWAY",
+              "goals_for": 0,
+              "goals_against": 0,
+              "result": "D",
+              "points": 1
+            },
+            {
+              "date": "2026-11-24T20:00:00Z",
+              "competition": "UEFA Champions League",
+              "opponent": "Manchester City FC",
+              "venue": "AWAY",
+              "goals_for": 2,
+              "goals_against": 2,
+              "result": "D",
+              "points": 1
+            },
+            {
+              "date": "2026-11-21T19:45:00Z",
+              "competition": "Serie A",
+              "opponent": "Torino FC",
+              "venue": "HOME",
+              "goals_for": 1,
+              "goals_against": 0,
+              "result": "W",
+              "points": 3
+            },
+            {
+              "date": "2026-11-08T11:30:00Z",
+              "competition": "Serie A",
+              "opponent": "SS Lazio",
+              "venue": "HOME",
+              "goals_for": 1,
+              "goals_against": 1,
+              "result": "D",
+              "points": 1
+            }
+          ],
+          "last_5": "L-D-D-W-D",
+          "points_last_5": 6,
+          "goals_for_last_5": 4,
+          "goals_against_last_5": 4,
+          "avg_goals_for": 0.8,
+          "avg_goals_against": 0.8,
+          "home_split_last_5": {
+            "matches": 3,
+            "record": "1W-1D-1L",
+            "goals_for": 2,
+            "goals_against": 2,
+            "avg_goals_for": 0.67,
+            "avg_goals_against": 0.67
+          },
+          "away_split_last_5": {
+            "matches": 2,
+            "record": "0W-2D-0L",
+            "goals_for": 2,
+            "goals_against": 2,
+            "avg_goals_for": 1.0,
+            "avg_goals_against": 1.0
+          },
+          "match_history_coverage": "UNVERIFIED",
+          "rest_days_before_match": null,
+          "matches_last_14_days": null,
+          "matches_last_21_days": null
+        },
+        "standings": {
+          "position": 28,
+          "points": 4,
+          "playedGames": 5,
+          "goalsFor": 8,
+          "goalsAgainst": 13
+        }
+      },
+      "away": {
+        "team_id": 851,
+        "last_5": {
+          "matches": [
+            {
+              "date": "2026-11-25T20:00:00Z",
+              "competition": "UEFA Champions League",
+              "opponent": "Liverpool FC",
+              "venue": "HOME",
+              "goals_for": 0,
+              "goals_against": 3,
+              "result": "L",
+              "points": 0
+            },
+            {
+              "date": "2026-11-04T20:00:00Z",
+              "competition": "UEFA Champions League",
+              "opponent": "PSV",
+              "venue": "AWAY",
+              "goals_for": 2,
+              "goals_against": 1,
+              "result": "W",
+              "points": 3
+            },
+            {
+              "date": "2026-10-21T19:00:00Z",
+              "competition": "UEFA Champions League",
+              "opponent": "Racing Club de Lens",
+              "venue": "HOME",
+              "goals_for": 3,
+              "goals_against": 0,
+              "result": "W",
+              "points": 3
+            },
+            {
+              "date": "2026-10-13T19:00:00Z",
+              "competition": "UEFA Champions League",
+              "opponent": "FC Internazionale Milano",
+              "venue": "AWAY",
+              "goals_for": 4,
+              "goals_against": 3,
+              "result": "W",
+              "points": 3
+            }
+          ],
+          "last_5": "L-W-W-W",
+          "points_last_5": 9,
+          "goals_for_last_5": 9,
+          "goals_against_last_5": 7,
+          "avg_goals_for": 2.25,
+          "avg_goals_against": 1.75,
+          "home_split_last_5": {
+            "matches": 2,
+            "record": "1W-0D-1L",
+            "goals_for": 3,
+            "goals_against": 3,
+            "avg_goals_for": 1.5,
+            "avg_goals_against": 1.5
+          },
+          "away_split_last_5": {
+            "matches": 2,
+            "record": "2W-0D-0L",
+            "goals_for": 6,
+            "goals_against": 4,
+            "avg_goals_for": 3.0,
+            "avg_goals_against": 2.0
+          },
+          "match_history_coverage": "UNVERIFIED",
+          "rest_days_before_match": null,
+          "matches_last_14_days": null,
+          "matches_last_21_days": null
+        },
+        "standings": {
+          "position": 13,
+          "points": 9,
+          "playedGames": 5,
+          "goalsFor": 11,
+          "goalsAgainst": 10
+        }
+      },
+      "official_xi": {
+        "status": "NOT_ANNOUNCED"
+      }
+    },
+    "context_prepared_at": "2026-12-08T18:31:52.707697+00:00",
+    "context_ready": true
+  },
+  "575419": {
+    "schema_version": 3,
+    "season": "2026",
+    "stage": "LEAGUE_STAGE",
+    "matchday": 6,
+    "match_id": "575419",
+    "home_team": "AS Roma",
+    "away_team": "Sporting Clube de Portugal",
+    "home_crest": "https://crests.football-data.org/100.png",
+    "away_crest": "https://crests.football-data.org/498.png",
+    "match_utc": "2026-12-08T20:00:00+00:00",
+    "match_time": "08.12.2026 23:00",
+    "created_at": "2026-12-08T18:31:52.791304+00:00",
+    "score_scope": "REGULAR_90",
+    "learning_policy": "balanced_v1",
+    "policy_revision": 0,
+    "ai_votes": [],
+    "pool_round": 0,
+    "final_sent": false,
+    "result_sent": false,
+    "test_mode": false,
+    "context_prefetch_attempt_at": "2026-12-08T18:31:52.791316+00:00",
+    "context": {
+      "season": {
+        "id": 2557,
+        "startDate": "2026-09-08",
+        "endDate": "2027-01-27",
+        "currentMatchday": 6,
+        "winner": null
+      },
+      "stage": "LEAGUE_STAGE",
+      "matchday": 6,
+      "match_utc": "2026-12-08T20:00:00Z",
+      "score_scope": "REGULAR_90",
+      "home": {
+        "team_id": 100,
+        "last_5": {
+          "matches": [
+            {
+              "date": "2026-12-04T19:45:00Z",
+              "competition": "Serie A",
+              "opponent": "Bologna FC 1909",
+              "venue": "AWAY",
+              "goals_for": 0,
+              "goals_against": 1,
+              "result": "L",
+              "points": 0
+            },
+            {
+              "date": "2026-11-29T17:00:00Z",
+              "competition": "Serie A",
+              "opponent": "AC Monza",
+              "venue": "HOME",
+              "goals_for": 4,
+              "goals_against": 0,
+              "result": "W",
+              "points": 3
+            },
+            {
+              "date": "2026-11-25T20:00:00Z",
+              "competition": "UEFA Champions League",
+              "opponent": "Paris Saint-Germain FC",
+              "venue": "AWAY",
+              "goals_for": 2,
+              "goals_against": 2,
+              "result": "D",
+              "points": 1
+            },
+            {
+              "date": "2026-11-21T17:00:00Z",
+              "competition": "Serie A",
+              "opponent": "Parma Calcio 1913",
+              "venue": "AWAY",
+              "goals_for": 5,
+              "goals_against": 1,
+              "result": "W",
+              "points": 3
+            },
+            {
+              "date": "2026-11-07T19:45:00Z",
+              "competition": "Serie A",
+              "opponent": "US Sassuolo Calcio",
+              "venue": "HOME",
+              "goals_for": 3,
+              "goals_against": 0,
+              "result": "W",
+              "points": 3
+            }
+          ],
+          "last_5": "L-W-D-W-W",
+          "points_last_5": 10,
+          "goals_for_last_5": 14,
+          "goals_against_last_5": 4,
+          "avg_goals_for": 2.8,
+          "avg_goals_against": 0.8,
+          "home_split_last_5": {
+            "matches": 2,
+            "record": "2W-0D-0L",
+            "goals_for": 7,
+            "goals_against": 0,
+            "avg_goals_for": 3.5,
+            "avg_goals_against": 0.0
+          },
+          "away_split_last_5": {
+            "matches": 3,
+            "record": "1W-1D-1L",
+            "goals_for": 7,
+            "goals_against": 4,
+            "avg_goals_for": 2.33,
+            "avg_goals_against": 1.33
+          },
+          "match_history_coverage": "UNVERIFIED",
+          "rest_days_before_match": null,
+          "matches_last_14_days": null,
+          "matches_last_21_days": null
+        },
+        "standings": {
+          "position": 26,
+          "points": 5,
+          "playedGames": 5,
+          "goalsFor": 12,
+          "goalsAgainst": 10
+        }
+      },
+      "away": {
+        "team_id": 498,
+        "last_5": {
+          "matches": [
+            {
+              "date": "2026-12-04T20:15:00Z",
+              "competition": "Primeira Liga",
+              "opponent": "CS Marítimo",
+              "venue": "HOME",
+              "goals_for": 3,
+              "goals_against": 2,
+              "result": "W",
+              "points": 3
+            },
+            {
+              "date": "2026-11-29T20:30:00Z",
+              "competition": "Primeira Liga",
+              "opponent": "FC Porto",
+              "venue": "AWAY",
+              "goals_for": 0,
+              "goals_against": 2,
+              "result": "L",
+              "points": 0
+            },
+            {
+              "date": "2026-11-25T20:00:00Z",
+              "competition": "UEFA Champions League",
+              "opponent": "Manchester United FC",
+              "venue": "HOME",
+              "goals_for": 2,
+              "goals_against": 2,
+              "result": "D",
+              "points": 1
+            },
+            {
+              "date": "2026-11-07T20:30:00Z",
+              "competition": "Primeira Liga",
+              "opponent": "Moreirense FC",
+              "venue": "HOME",
+              "goals_for": 1,
+              "goals_against": 0,
+              "result": "W",
+              "points": 3
+            },
+            {
+              "date": "2026-11-03T17:45:00Z",
+              "competition": "UEFA Champions League",
+              "opponent": "FK Shakhtar Donetsk",
+              "venue": "AWAY",
+              "goals_for": 1,
+              "goals_against": 0,
+              "result": "W",
+              "points": 3
+            }
+          ],
+          "last_5": "W-L-D-W-W",
+          "points_last_5": 10,
+          "goals_for_last_5": 7,
+          "goals_against_last_5": 6,
+          "avg_goals_for": 1.4,
+          "avg_goals_against": 1.2,
+          "home_split_last_5": {
+            "matches": 3,
+            "record": "2W-1D-0L",
+            "goals_for": 6,
+            "goals_against": 4,
+            "avg_goals_for": 2.0,
+            "avg_goals_against": 1.33
+          },
+          "away_split_last_5": {
+            "matches": 2,
+            "record": "1W-0D-1L",
+            "goals_for": 1,
+            "goals_against": 2,
+            "avg_goals_for": 0.5,
+            "avg_goals_against": 1.0
+          },
+          "match_history_coverage": "UNVERIFIED",
+          "rest_days_before_match": null,
+          "matches_last_14_days": null,
+          "matches_last_21_days": null
+        },
+        "standings": {
+          "position": 9,
+          "points": 10,
+          "playedGames": 5,
+          "goalsFor": 10,
+          "goalsAgainst": 6
+        }
+      },
+      "official_xi": {
+        "status": "NOT_ANNOUNCED"
+      }
+    },
+    "context_prepared_at": "2026-12-08T18:32:05.145118+00:00",
+    "context_ready": true
+  },
+  "575420": {
+    "schema_version": 3,
+    "season": "2026",
+    "stage": "LEAGUE_STAGE",
+    "matchday": 6,
+    "match_id": "575420",
+    "home_team": "Manchester United FC",
+    "away_team": "RB Leipzig",
+    "home_crest": "https://crests.football-data.org/66.png",
+    "away_crest": "https://crests.football-data.org/721.png",
+    "match_utc": "2026-12-08T20:00:00+00:00",
+    "match_time": "08.12.2026 23:00",
+    "created_at": "2026-12-08T18:32:05.228859+00:00",
+    "score_scope": "REGULAR_90",
+    "learning_policy": "balanced_v1",
+    "policy_revision": 0,
+    "ai_votes": [],
+    "pool_round": 0,
+    "final_sent": false,
+    "result_sent": false,
+    "test_mode": false,
+    "context_prefetch_attempt_at": "2026-12-08T18:32:05.228873+00:00",
+    "context": {
+      "season": {
+        "id": 2557,
+        "startDate": "2026-09-08",
+        "endDate": "2027-01-27",
+        "currentMatchday": 6,
+        "winner": null
+      },
+      "stage": "LEAGUE_STAGE",
+      "matchday": 6,
+      "match_utc": "2026-12-08T20:00:00Z",
+      "score_scope": "REGULAR_90",
+      "home": {
+        "team_id": 66,
+        "last_5": {
+          "matches": [
+            {
+              "date": "2026-12-05T16:35:00Z",
+              "competition": "Premier League",
+              "opponent": "Coventry City FC",
+              "venue": "HOME",
+              "goals_for": 3,
+              "goals_against": 1,
+              "result": "W",
+              "points": 3
+            },
+            {
+              "date": "2026-12-02T20:15:00Z",
+              "competition": "Premier League",
+              "opponent": "Newcastle United FC",
+              "venue": "AWAY",
+              "goals_for": 1,
+              "goals_against": 2,
+              "result": "L",
+              "points": 0
+            },
+            {
+              "date": "2026-11-28T15:00:00Z",
+              "competition": "Premier League",
+              "opponent": "Brentford FC",
+              "venue": "HOME",
+              "goals_for": 0,
+              "goals_against": 4,
+              "result": "L",
+              "points": 0
+            },
+            {
+              "date": "2026-11-25T20:00:00Z",
+              "competition": "UEFA Champions League",
+              "opponent": "Sporting Clube de Portugal",
+              "venue": "AWAY",
+              "goals_for": 2,
+              "goals_against": 2,
+              "result": "D",
+              "points": 1
+            },
+            {
+              "date": "2026-11-22T16:30:00Z",
+              "competition": "Premier League",
+              "opponent": "Liverpool FC",
+              "venue": "AWAY",
+              "goals_for": 0,
+              "goals_against": 4,
+              "result": "L",
+              "points": 0
+            }
+          ],
+          "last_5": "W-L-L-D-L",
+          "points_last_5": 4,
+          "goals_for_last_5": 6,
+          "goals_against_last_5": 13,
+          "avg_goals_for": 1.2,
+          "avg_goals_against": 2.6,
+          "home_split_last_5": {
+            "matches": 2,
+            "record": "1W-0D-1L",
+            "goals_for": 3,
+            "goals_against": 5,
+            "avg_goals_for": 1.5,
+            "avg_goals_against": 2.5
+          },
+          "away_split_last_5": {
+            "matches": 3,
+            "record": "0W-1D-2L",
+            "goals_for": 3,
+            "goals_against": 8,
+            "avg_goals_for": 1.0,
+            "avg_goals_against": 2.67
+          },
+          "match_history_coverage": "UNVERIFIED",
+          "rest_days_before_match": null,
+          "matches_last_14_days": null,
+          "matches_last_21_days": null
+        },
+        "standings": {
+          "position": 20,
+          "points": 7,
+          "playedGames": 5,
+          "goalsFor": 10,
+          "goalsAgainst": 10
+        }
+      },
+      "away": {
+        "team_id": 721,
+        "last_5": {
+          "matches": [
+            {
+              "date": "2026-12-05T14:30:00Z",
+              "competition": "Bundesliga",
+              "opponent": "1. FSV Mainz 05",
+              "venue": "HOME",
+              "goals_for": 1,
+              "goals_against": 3,
+              "result": "L",
+              "points": 0
+            },
+            {
+              "date": "2026-11-29T14:30:00Z",
+              "competition": "Bundesliga",
+              "opponent": "SC Freiburg",
+              "venue": "AWAY",
+              "goals_for": 2,
+              "goals_against": 2,
+              "result": "D",
+              "points": 1
+            },
+            {
+              "date": "2026-11-24T20:00:00Z",
+              "competition": "UEFA Champions League",
+              "opponent": "Racing Club de Lens",
+              "venue": "HOME",
+              "goals_for": 3,
+              "goals_against": 1,
+              "result": "W",
+              "points": 3
+            },
+            {
+              "date": "2026-11-21T14:30:00Z",
+              "competition": "Bundesliga",
+              "opponent": "1. FC Union Berlin",
+              "venue": "AWAY",
+              "goals_for": 5,
+              "goals_against": 1,
+              "result": "W",
+              "points": 3
+            },
+            {
+              "date": "2026-11-07T14:30:00Z",
+              "competition": "Bundesliga",
+              "opponent": "FC Augsburg",
+              "venue": "HOME",
+              "goals_for": 5,
+              "goals_against": 2,
+              "result": "W",
+              "points": 3
+            }
+          ],
+          "last_5": "L-D-W-W-W",
+          "points_last_5": 10,
+          "goals_for_last_5": 16,
+          "goals_against_last_5": 9,
+          "avg_goals_for": 3.2,
+          "avg_goals_against": 1.8,
+          "home_split_last_5": {
+            "matches": 3,
+            "record": "2W-0D-1L",
+            "goals_for": 9,
+            "goals_against": 6,
+            "avg_goals_for": 3.0,
+            "avg_goals_against": 2.0
+          },
+          "away_split_last_5": {
+            "matches": 2,
+            "record": "1W-1D-0L",
+            "goals_for": 7,
+            "goals_against": 3,
+            "avg_goals_for": 3.5,
+            "avg_goals_against": 1.5
+          },
+          "match_history_coverage": "UNVERIFIED",
+          "rest_days_before_match": null,
+          "matches_last_14_days": null,
+          "matches_last_21_days": null
+        },
+        "standings": {
+          "position": 25,
+          "points": 6,
+          "playedGames": 5,
+          "goalsFor": 8,
+          "goalsAgainst": 12
+        }
+      },
+      "official_xi": {
+        "status": "NOT_ANNOUNCED"
+      }
+    },
+    "context_prepared_at": "2026-12-08T18:32:17.572882+00:00",
+    "context_ready": true
   }
 }
