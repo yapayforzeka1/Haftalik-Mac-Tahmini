@@ -89981,7 +89981,7 @@
       }
     ],
     "pool_round": 1,
-    "final_sent": false,
+    "final_sent": true,
     "result_sent": false,
     "test_mode": false,
     "context_prefetch_attempt_at": "2026-12-08T18:30:57.017786+00:00",
@@ -90692,13 +90692,69 @@
     "consensus_status": "FINAL",
     "image_required": true,
     "photo_delivery": {
-      "status": "SENDING",
+      "status": "SENT",
       "mode": "group",
       "attempted_at": "2026-12-08T19:33:23.813607+00:00",
       "first_attempt_at": "2026-12-08T19:33:23.813592+00:00",
       "attempt_count": 1,
       "group_key": "2026-12-08T20:00",
-      "group_size": 5
+      "group_size": 5,
+      "finished_at": "2026-12-08T19:33:27.040623+00:00",
+      "message_id": 158
+    },
+    "photo_sent": true,
+    "delivered_consensus": {
+      "min_successful": 3,
+      "successful_ai": 5,
+      "total_ai": 5,
+      "outcome": "HOME",
+      "outcome_votes": 5,
+      "outcome_share": 100,
+      "score": "3-1",
+      "score_votes": 3,
+      "score_share": 60,
+      "winner_consensus": true,
+      "score_consensus": true,
+      "consensus_mode": "NORMAL",
+      "top_outcome": "HOME",
+      "top_outcome_votes": 5,
+      "top_score": "3-1",
+      "top_score_votes": 3,
+      "average_subjective_confidence": 42,
+      "all_outcomes": {
+        "HOME": 5
+      },
+      "all_scores": {
+        "2-1": 2,
+        "3-1": 3
+      },
+      "reasons_by_outcome": {
+        "HOME": [
+          "Barcelona son beş maçını kazanarak çok formda.",
+          "Barcelona ev sahibi avantajına ve yüksek skor üretimine sahip.",
+          "Manchester City deplasmanda son maçlarda beraberliklere ağırlık verdi.",
+          "Şampiyonlar Ligi puan durumunda Barcelona dördüncü sırada yer alıyor.",
+          "Barcelona son 5 maçta 18 gol atıp sadece 6 gol yedi, formu çok yüksek."
+        ]
+      },
+      "disagreement": false,
+      "failed_ai": []
+    },
+    "delivered_models": [
+      "Gemini 3.5 Flash-Lite",
+      "Groq Qwen 3.8 27B",
+      "Cohere Command A+",
+      "Groq GPT-OSS 120B",
+      "Cloudflare Clef-omni"
+    ],
+    "published_successful_ai": 5,
+    "published_prediction_complete": true,
+    "prediction_receipt": {
+      "complete": true,
+      "transport": "photo",
+      "group_key": "2026-12-08T20:00",
+      "group_size": 5,
+      "message_id": 158
     }
   },
   "575416": {
@@ -90902,7 +90958,7 @@
       }
     ],
     "pool_round": 1,
-    "final_sent": false,
+    "final_sent": true,
     "result_sent": false,
     "test_mode": false,
     "context_prefetch_attempt_at": "2026-12-08T18:31:15.592519+00:00",
@@ -91613,13 +91669,69 @@
     "consensus_status": "FINAL",
     "image_required": true,
     "photo_delivery": {
-      "status": "SENDING",
+      "status": "SENT",
       "mode": "group",
       "attempted_at": "2026-12-08T19:33:23.813617+00:00",
       "first_attempt_at": "2026-12-08T19:33:23.813615+00:00",
       "attempt_count": 1,
       "group_key": "2026-12-08T20:00",
-      "group_size": 5
+      "group_size": 5,
+      "finished_at": "2026-12-08T19:33:27.040687+00:00",
+      "message_id": 158
+    },
+    "photo_sent": true,
+    "delivered_consensus": {
+      "min_successful": 3,
+      "successful_ai": 5,
+      "total_ai": 5,
+      "outcome": "AWAY",
+      "outcome_votes": 5,
+      "outcome_share": 100,
+      "score": "1-2",
+      "score_votes": 4,
+      "score_share": 80,
+      "winner_consensus": true,
+      "score_consensus": true,
+      "consensus_mode": "NORMAL",
+      "top_outcome": "AWAY",
+      "top_outcome_votes": 5,
+      "top_score": "1-2",
+      "top_score_votes": 4,
+      "average_subjective_confidence": 57,
+      "all_outcomes": {
+        "AWAY": 5
+      },
+      "all_scores": {
+        "1-2": 4,
+        "0-2": 1
+      },
+      "reasons_by_outcome": {
+        "AWAY": [
+          "Paris Saint-Germain formda ve Şampiyonlar Ligi'nde üst sıralarda.",
+          "Aston Villa son maçlarda beraberliklere ağırlık verdi.",
+          "PSG deplasman maçlarında istikrarlı gol üretiyor.",
+          "Puan durumu ve genel form deplasman ekibini öne çıkarıyor.",
+          "PSG son 5 maçta 10 gol atıp sadece 4 yedi, Villa ise 7-7 dengede."
+        ]
+      },
+      "disagreement": false,
+      "failed_ai": []
+    },
+    "delivered_models": [
+      "Gemini 3.5 Flash-Lite",
+      "Groq Qwen 3.8 27B",
+      "Cohere Command A+",
+      "Groq GPT-OSS 120B",
+      "Cloudflare Clef-omni"
+    ],
+    "published_successful_ai": 5,
+    "published_prediction_complete": true,
+    "prediction_receipt": {
+      "complete": true,
+      "transport": "photo",
+      "group_key": "2026-12-08T20:00",
+      "group_size": 5,
+      "message_id": 158
     }
   },
   "575417": {
@@ -91823,7 +91935,7 @@
       }
     ],
     "pool_round": 1,
-    "final_sent": false,
+    "final_sent": true,
     "result_sent": false,
     "test_mode": false,
     "context_prefetch_attempt_at": "2026-12-08T18:31:28.089134+00:00",
@@ -92554,13 +92666,70 @@
     "consensus_status": "FINAL",
     "image_required": true,
     "photo_delivery": {
-      "status": "SENDING",
+      "status": "SENT",
       "mode": "group",
       "attempted_at": "2026-12-08T19:33:23.813623+00:00",
       "first_attempt_at": "2026-12-08T19:33:23.813621+00:00",
       "attempt_count": 1,
       "group_key": "2026-12-08T20:00",
-      "group_size": 5
+      "group_size": 5,
+      "finished_at": "2026-12-08T19:33:27.040717+00:00",
+      "message_id": 158
+    },
+    "photo_sent": true,
+    "delivered_consensus": {
+      "min_successful": 3,
+      "successful_ai": 5,
+      "total_ai": 5,
+      "outcome": "HOME",
+      "outcome_votes": 5,
+      "outcome_share": 100,
+      "score": null,
+      "score_votes": 0,
+      "score_share": 0,
+      "winner_consensus": true,
+      "score_consensus": false,
+      "consensus_mode": "OUTCOME_COMMON_SCORE_SPLIT",
+      "top_outcome": "HOME",
+      "top_outcome_votes": 5,
+      "top_score": "2-0",
+      "top_score_votes": 2,
+      "average_subjective_confidence": 45,
+      "all_outcomes": {
+        "HOME": 5
+      },
+      "all_scores": {
+        "2-0": 2,
+        "2-1": 2,
+        "3-1": 1
+      },
+      "reasons_by_outcome": {
+        "HOME": [
+          "Bayern Münih ev sahibi avantajına sahip",
+          "Slavia Prag deplasmanda zorlanıyor",
+          "Bayern üstün puan durumuna sahip",
+          "Skor ve form farkı belirleyici",
+          "Bayern'in evindeki gol üretimi ve genel takım gücü rakipten belirgin şekilde üstün."
+        ]
+      },
+      "disagreement": false,
+      "failed_ai": []
+    },
+    "delivered_models": [
+      "Gemini 3.5 Flash-Lite",
+      "Groq Qwen 3.8 27B",
+      "Cohere Command A+",
+      "Groq GPT-OSS 120B",
+      "Cloudflare Clef-omni"
+    ],
+    "published_successful_ai": 5,
+    "published_prediction_complete": true,
+    "prediction_receipt": {
+      "complete": true,
+      "transport": "photo",
+      "group_key": "2026-12-08T20:00",
+      "group_size": 5,
+      "message_id": 158
     }
   },
   "575418": {
@@ -94093,7 +94262,7 @@
       }
     ],
     "pool_round": 1,
-    "final_sent": false,
+    "final_sent": true,
     "result_sent": false,
     "test_mode": false,
     "context_prefetch_attempt_at": "2026-12-08T18:31:52.791316+00:00",
@@ -94806,13 +94975,70 @@
     "consensus_status": "FINAL",
     "image_required": true,
     "photo_delivery": {
-      "status": "SENDING",
+      "status": "SENT",
       "mode": "group",
       "attempted_at": "2026-12-08T19:33:23.813626+00:00",
       "first_attempt_at": "2026-12-08T19:33:23.813625+00:00",
       "attempt_count": 1,
       "group_key": "2026-12-08T20:00",
-      "group_size": 5
+      "group_size": 5,
+      "finished_at": "2026-12-08T19:33:27.040743+00:00",
+      "message_id": 158
+    },
+    "photo_sent": true,
+    "delivered_consensus": {
+      "min_successful": 3,
+      "successful_ai": 5,
+      "total_ai": 5,
+      "outcome": "HOME",
+      "outcome_votes": 5,
+      "outcome_share": 100,
+      "score": "2-1",
+      "score_votes": 3,
+      "score_share": 60,
+      "winner_consensus": true,
+      "score_consensus": true,
+      "consensus_mode": "NORMAL",
+      "top_outcome": "HOME",
+      "top_outcome_votes": 5,
+      "top_score": "2-1",
+      "top_score_votes": 3,
+      "average_subjective_confidence": 39,
+      "all_outcomes": {
+        "HOME": 5
+      },
+      "all_scores": {
+        "2-1": 3,
+        "2-0": 1,
+        "3-1": 1
+      },
+      "reasons_by_outcome": {
+        "HOME": [
+          "Roma evinde yüksek gol ortalamasına sahip.",
+          "Sporting deplasmanda zorlandığı maçlar oynadı.",
+          "Roma Şampiyonlar Ligi'nde puanı artırmak zorunda.",
+          "İki takımın son maç formları yakın ancak Roma iç sahada etkili.",
+          "Roma evinde son 2 maçta 7 gol atıp 0 gol yedi, ev avantajı güçlü."
+        ]
+      },
+      "disagreement": false,
+      "failed_ai": []
+    },
+    "delivered_models": [
+      "Gemini 3.5 Flash-Lite",
+      "Groq Qwen 3.8 27B",
+      "Cohere Command A+",
+      "Groq GPT-OSS 120B",
+      "Cloudflare Clef-omni"
+    ],
+    "published_successful_ai": 5,
+    "published_prediction_complete": true,
+    "prediction_receipt": {
+      "complete": true,
+      "transport": "photo",
+      "group_key": "2026-12-08T20:00",
+      "group_size": 5,
+      "message_id": 158
     }
   },
   "575420": {
@@ -95016,7 +95242,7 @@
       }
     ],
     "pool_round": 1,
-    "final_sent": false,
+    "final_sent": true,
     "result_sent": false,
     "test_mode": false,
     "context_prefetch_attempt_at": "2026-12-08T18:32:05.228873+00:00",
@@ -95729,13 +95955,70 @@
     "consensus_status": "FINAL",
     "image_required": true,
     "photo_delivery": {
-      "status": "SENDING",
+      "status": "SENT",
       "mode": "group",
       "attempted_at": "2026-12-08T19:33:23.813630+00:00",
       "first_attempt_at": "2026-12-08T19:33:23.813629+00:00",
       "attempt_count": 1,
       "group_key": "2026-12-08T20:00",
-      "group_size": 5
+      "group_size": 5,
+      "finished_at": "2026-12-08T19:33:27.040767+00:00",
+      "message_id": 158
+    },
+    "photo_sent": true,
+    "delivered_consensus": {
+      "min_successful": 3,
+      "successful_ai": 5,
+      "total_ai": 5,
+      "outcome": "AWAY",
+      "outcome_votes": 5,
+      "outcome_share": 100,
+      "score": "1-2",
+      "score_votes": 3,
+      "score_share": 60,
+      "winner_consensus": true,
+      "score_consensus": true,
+      "consensus_mode": "NORMAL",
+      "top_outcome": "AWAY",
+      "top_outcome_votes": 5,
+      "top_score": "1-2",
+      "top_score_votes": 3,
+      "average_subjective_confidence": 53,
+      "all_outcomes": {
+        "AWAY": 5
+      },
+      "all_scores": {
+        "1-2": 3,
+        "1-3": 1,
+        "0-2": 1
+      },
+      "reasons_by_outcome": {
+        "AWAY": [
+          "Manchester United son 5 maçında 13 gol yiyerek savunma zaafları yaşadı.",
+          "RB Leipzig son dönemde hücumda yüksek skor üretebiliyor.",
+          "Puan durumunda iki takım da yakın konumda ve galibiyete ihtiyacı var.",
+          "Deplasman ekibinin son maçlardaki gol eğilimi galibiyete daha yakın.",
+          "RB Leipzig son 5 maçta maç başına 3.2 gol atarak yüksek ofansif verimlilik gösteriyor."
+        ]
+      },
+      "disagreement": false,
+      "failed_ai": []
+    },
+    "delivered_models": [
+      "Gemini 3.5 Flash-Lite",
+      "Groq Qwen 3.8 27B",
+      "Cohere Command A+",
+      "Groq GPT-OSS 120B",
+      "Cloudflare Clef-omni"
+    ],
+    "published_successful_ai": 5,
+    "published_prediction_complete": true,
+    "prediction_receipt": {
+      "complete": true,
+      "transport": "photo",
+      "group_key": "2026-12-08T20:00",
+      "group_size": 5,
+      "message_id": 158
     }
   }
 }
