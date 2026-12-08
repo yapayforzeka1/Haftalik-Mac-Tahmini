@@ -1,6 +1,6 @@
 {
   "dd6ff7728762bbe657e40b58720464c11c0adb0393f7ca7fbe786b98b2dbba20": {
-    "at": 1796757050.1085103,
+    "at": 1796757346.6358979,
     "data": {
       "filters": {
         "season": 2026
@@ -5986,7 +5986,7 @@
           "matchday": 6,
           "stage": "LEAGUE_STAGE",
           "group": null,
-          "lastUpdated": "2026-12-08T19:10:34Z",
+          "lastUpdated": "2026-12-08T19:14:51Z",
           "homeTeam": {
             "id": 94,
             "name": "Villarreal CF",
@@ -6002,11 +6002,11 @@
             "crest": "https://crests.football-data.org/10233.png"
           },
           "score": {
-            "winner": "HOME_TEAM",
+            "winner": "DRAW",
             "duration": "REGULAR",
             "fullTime": {
               "home": 2,
-              "away": 1
+              "away": 2
             },
             "halfTime": {
               "home": 2,
@@ -6052,7 +6052,7 @@
           "matchday": 6,
           "stage": "LEAGUE_STAGE",
           "group": null,
-          "lastUpdated": "2026-12-08T19:10:03Z",
+          "lastUpdated": "2026-12-08T19:14:50Z",
           "homeTeam": {
             "id": 5720,
             "name": "Viking FK",
@@ -23821,7 +23821,7 @@
     }
   },
   "9a34ec1eca70b8a1cf8a75121c4005dc08a9b31aa5936c4746de4daef8f3254a": {
-    "at": 1796757056.228101,
+    "at": 1796757352.6347764,
     "data": {
       "area": {
         "id": 2077,
@@ -23891,7 +23891,7 @@
     }
   },
   "bb043042ab5327fec36b8e850249093b3294597322ff300d9e17928272c1f9dd": {
-    "at": 1796757062.588814,
+    "at": 1796757359.0415523,
     "data": {
       "area": {
         "id": 2077,
@@ -23961,7 +23961,7 @@
     }
   },
   "0a36cd3e70ba509f57bb28614dc2e4c7c4bce6040ac8cf6c1fcc977e9fb569f9": {
-    "at": 1796757068.615972,
+    "at": 1796757365.0622287,
     "data": {
       "area": {
         "id": 2077,
@@ -24031,7 +24031,7 @@
     }
   },
   "90c21d54eb9c9b1aab316c7ac6586d7621b4a612a3b046a0ccf2611da6ea00ab": {
-    "at": 1796757074.7628784,
+    "at": 1796757371.4491959,
     "data": {
       "area": {
         "id": 2077,
@@ -24101,7 +24101,7 @@
     }
   },
   "6fead49a0b8853ffe30bfeb20065c1c5dbd0b62498010d23e7e53de069c02027": {
-    "at": 1796757080.9510007,
+    "at": 1796757377.6221855,
     "data": {
       "area": {
         "id": 2077,
@@ -24171,7 +24171,7 @@
     }
   },
   "f9611d7743457be9cb0001c3dd8b9171c19bc420a0868ecac848d5dfb549dd15": {
-    "at": 1796757087.176201,
+    "at": 1796757383.8614519,
     "data": {
       "area": {
         "id": 2077,
