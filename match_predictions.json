@@ -87796,7 +87796,10 @@
         "error_detail": null,
         "request_attempts": null,
         "elapsed_seconds": null,
-        "queue_wait_seconds": null
+        "queue_wait_seconds": null,
+        "points": 6,
+        "outcome_correct": true,
+        "exact_score_correct": false
       },
       {
         "model": "Groq Qwen 3.8 27B",
@@ -87833,7 +87836,10 @@
         "error_detail": null,
         "request_attempts": 1,
         "elapsed_seconds": 1.712,
-        "queue_wait_seconds": 0.0
+        "queue_wait_seconds": 0.0,
+        "points": 4,
+        "outcome_correct": true,
+        "exact_score_correct": false
       },
       {
         "model": "Cohere Command A+",
@@ -87869,7 +87875,10 @@
         "error_detail": null,
         "request_attempts": 1,
         "elapsed_seconds": 21.485,
-        "queue_wait_seconds": null
+        "queue_wait_seconds": null,
+        "points": 6,
+        "outcome_correct": true,
+        "exact_score_correct": false
       },
       {
         "model": "Groq GPT-OSS 120B",
@@ -87907,7 +87916,10 @@
         "error_detail": null,
         "request_attempts": 1,
         "elapsed_seconds": 1.71,
-        "queue_wait_seconds": 1.71
+        "queue_wait_seconds": 1.71,
+        "points": 6,
+        "outcome_correct": true,
+        "exact_score_correct": false
       },
       {
         "model": "Cloudflare Clef-omni",
@@ -87940,7 +87952,10 @@
         "error_detail": null,
         "request_attempts": null,
         "elapsed_seconds": null,
-        "queue_wait_seconds": null
+        "queue_wait_seconds": null,
+        "points": 4,
+        "outcome_correct": true,
+        "exact_score_correct": false
       }
     ],
     "pool_round": 1,
@@ -88739,6 +88754,133 @@
       "group_key": "2026-12-08T17:45",
       "group_size": 1,
       "message_id": 156
+    },
+    "actual": {
+      "home": 4,
+      "away": 2,
+      "status": "FINISHED",
+      "scope": "REGULAR_90",
+      "updated_at": "2026-12-08T19:50:48.622330+00:00"
+    },
+    "consensus_points": 4,
+    "consensus_winner_applicable": true,
+    "consensus_score_applicable": false,
+    "consensus_outcome_correct": true,
+    "consensus_exact_score_correct": false,
+    "outcome_correct": true,
+    "exact_score_correct": false,
+    "grading_version": "4:kicktipp-8-6-4-0:REGULAR",
+    "post_match_analysis": {
+      "version": "4:kicktipp-8-6-4-0:REGULAR",
+      "features": {
+        "official_xi": false,
+        "research_available": false,
+        "home_form": true,
+        "away_form": true,
+        "standings": true
+      },
+      "models": [
+        {
+          "model": "Gemini 3.5 Flash-Lite",
+          "available": true,
+          "points": 6,
+          "exact": false,
+          "outcome_correct": true,
+          "goal_error": 2,
+          "home_bias": -1,
+          "away_bias": -1,
+          "factors_used": [
+            "form",
+            "standings",
+            "research"
+          ],
+          "pre_match_reasons": [
+            "Villarreal son dönemde formda ve iç sahada etkili bir performans sergiliyor.",
+            "Sabah FK Şampiyonlar Ligi grup aşamasında deplasmanda savunma zaafları yaşadı.",
+            "İspanyol temsilcisi kadro kalitesi ve genel oyun gücüyle rakibinin üstünde yer alıyor.",
+            "Konuk ekibin deplasmandaki yüksek gol yeme ortalaması ev sahibinin skor bulmasını kolaylaştıracaktır."
+          ]
+        },
+        {
+          "model": "Groq Qwen 3.8 27B",
+          "available": true,
+          "points": 4,
+          "exact": false,
+          "outcome_correct": true,
+          "goal_error": 3,
+          "home_bias": -2,
+          "away_bias": -1,
+          "factors_used": [
+            "form",
+            "standings"
+          ],
+          "pre_match_reasons": [
+            "Villarreal evinde son 2 maçta 5 gol atıp sadece 1 gol yedi.",
+            "Sabah FK deplasman formu çok zayıf; son 2 deplasman maçında 8 gol yedi.",
+            "Villarreal'in genel gol üretimi (maç başı 2.0) rakibin savunma zafiyetini (maç başı 2.8 gol yeme) karşılıyor.",
+            "Sabah FK'nın Barcelona ve Man Utd gibi devlere karşı aldığı ağır yenilgiler, takımın Avrupa seviyesindeki savunma kırılganlığını gösteriyor."
+          ]
+        },
+        {
+          "model": "Cohere Command A+",
+          "available": true,
+          "points": 6,
+          "exact": false,
+          "outcome_correct": true,
+          "goal_error": 4,
+          "home_bias": -2,
+          "away_bias": -2,
+          "factors_used": [
+            "form",
+            "standings"
+          ],
+          "pre_match_reasons": [
+            "Villarreal evde güçlü skorlama, Sabah deplasmanda zayıf savunma gösterdi",
+            "Villarreal maç başına 2,5 gol attı, Sabah deplasmanda maç başına 4 gol yedi",
+            "Puan durumu Villarreal'in Sabah'ın önünde olduğunu gösteriyor, kalite farkı"
+          ]
+        },
+        {
+          "model": "Groq GPT-OSS 120B",
+          "available": true,
+          "points": 6,
+          "exact": false,
+          "outcome_correct": true,
+          "goal_error": 4,
+          "home_bias": -2,
+          "away_bias": -2,
+          "factors_used": [
+            "form",
+            "standings"
+          ],
+          "pre_match_reasons": [
+            "Villarreal son 5 maçta 2.00 ort. gol",
+            "Sabah son 5 maçta 2.80 ort. gol yedi",
+            "Ev sahibi savunma 0.5 gol yedi",
+            "Deplasman evinde 0 galibiyet",
+            ""
+          ]
+        },
+        {
+          "model": "Cloudflare Clef-omni",
+          "available": true,
+          "points": 4,
+          "exact": false,
+          "outcome_correct": true,
+          "goal_error": 1,
+          "home_bias": 0,
+          "away_bias": -1,
+          "factors_used": [
+            "form"
+          ],
+          "pre_match_reasons": [
+            "Cloudflare Clef-omni structured pre-match decision"
+          ]
+        }
+      ],
+      "policy": "balanced_v1",
+      "evidence_hash": "6ff1e95bb0769671209944da3a60ff3e09643c9cb20ebae84c5eab432b12c309",
+      "interpretation": "Birlikte görülme ölçümüdür; veri etkisinin nedensel kanıtı değildir."
     }
   },
   "575414": {
@@ -88794,7 +88936,10 @@
         "error_detail": null,
         "request_attempts": null,
         "elapsed_seconds": null,
-        "queue_wait_seconds": null
+        "queue_wait_seconds": null,
+        "points": 0,
+        "outcome_correct": false,
+        "exact_score_correct": false
       },
       {
         "model": "Groq Qwen 3.8 27B",
@@ -88832,7 +88977,10 @@
         "error_detail": null,
         "request_attempts": 1,
         "elapsed_seconds": 1.241,
-        "queue_wait_seconds": 0.0
+        "queue_wait_seconds": 0.0,
+        "points": 0,
+        "outcome_correct": false,
+        "exact_score_correct": false
       },
       {
         "model": "Cohere Command A+",
@@ -88868,7 +89016,10 @@
         "error_detail": null,
         "request_attempts": 1,
         "elapsed_seconds": 8.489,
-        "queue_wait_seconds": null
+        "queue_wait_seconds": null,
+        "points": 0,
+        "outcome_correct": false,
+        "exact_score_correct": false
       },
       {
         "model": "Groq GPT-OSS 120B",
@@ -88905,7 +89056,10 @@
         "error_detail": null,
         "request_attempts": 1,
         "elapsed_seconds": 1.131,
-        "queue_wait_seconds": 1.24
+        "queue_wait_seconds": 1.24,
+        "points": 0,
+        "outcome_correct": false,
+        "exact_score_correct": false
       },
       {
         "model": "Cloudflare Clef-omni",
@@ -88938,7 +89092,10 @@
         "error_detail": null,
         "request_attempts": null,
         "elapsed_seconds": null,
-        "queue_wait_seconds": null
+        "queue_wait_seconds": null,
+        "points": 6,
+        "outcome_correct": true,
+        "exact_score_correct": false
       }
     ],
     "pool_round": 1,
@@ -89778,6 +89935,133 @@
       "group_key": "2026-12-08T17:45",
       "group_size": 1,
       "message_id": 155
+    },
+    "actual": {
+      "home": 3,
+      "away": 3,
+      "status": "FINISHED",
+      "scope": "REGULAR_90",
+      "updated_at": "2026-12-08T19:50:48.622680+00:00"
+    },
+    "consensus_points": 0,
+    "consensus_winner_applicable": true,
+    "consensus_score_applicable": false,
+    "consensus_outcome_correct": false,
+    "consensus_exact_score_correct": false,
+    "outcome_correct": false,
+    "exact_score_correct": false,
+    "grading_version": "4:kicktipp-8-6-4-0:REGULAR",
+    "post_match_analysis": {
+      "version": "4:kicktipp-8-6-4-0:REGULAR",
+      "features": {
+        "official_xi": false,
+        "research_available": false,
+        "home_form": true,
+        "away_form": true,
+        "standings": true
+      },
+      "models": [
+        {
+          "model": "Gemini 3.5 Flash-Lite",
+          "available": true,
+          "points": 0,
+          "exact": false,
+          "outcome_correct": false,
+          "goal_error": 3,
+          "home_bias": -1,
+          "away_bias": -2,
+          "factors_used": [
+            "form",
+            "standings",
+            "research"
+          ],
+          "pre_match_reasons": [
+            "Ev sahibi Viking FK iç sahada daha üretken.",
+            "Feyenoord son dönemde deplasmanda zorlanıyor.",
+            "İki takımın genel gol yeme eğilimleri yüksek.",
+            "Ev sahibi puan tablosunda hafif üstün konumda."
+          ]
+        },
+        {
+          "model": "Groq Qwen 3.8 27B",
+          "available": true,
+          "points": 0,
+          "exact": false,
+          "outcome_correct": false,
+          "goal_error": 3,
+          "home_bias": -2,
+          "away_bias": -1,
+          "factors_used": [
+            "form",
+            "standings",
+            "research"
+          ],
+          "pre_match_reasons": [
+            "Viking'in deplasman performansı çok zayıf (3 maçta 3 yenilgi, 0.67 gol ort.)",
+            "Feyenoord'un genel formu kötü olsa da (5 maçta 1 puan) teknik kapasitesi Viking'ten yüksek",
+            "Viking evinde gol atabiliyor (3.5 ort.) ancak savunması kırılgan (2.0 gol yeme ort.)",
+            "Feyenoord'un deplasman savunması çok kötü (3.0 gol yeme ort.) bu da karşılıklı gollere işaret ediyor"
+          ]
+        },
+        {
+          "model": "Cohere Command A+",
+          "available": true,
+          "points": 0,
+          "exact": false,
+          "outcome_correct": false,
+          "goal_error": 3,
+          "home_bias": -1,
+          "away_bias": -2,
+          "factors_used": [
+            "form"
+          ],
+          "pre_match_reasons": [
+            "Viking son 5 maçında evinde 7 gol attı ve ortalama 3.5 gol üretti.",
+            "Feyenoord deplasmanında son 5 maçta sadece 3 gol attı ve ortalama 1.5 gol üretti.",
+            "Her iki takımın savunma performansı zayıf, Feyenoord 2 deplasman maçında 6 gol yedi.",
+            "Ev sahibi avantajı ve form eğilimleri 2-1 sonucunu destekliyor."
+          ]
+        },
+        {
+          "model": "Groq GPT-OSS 120B",
+          "available": true,
+          "points": 0,
+          "exact": false,
+          "outcome_correct": false,
+          "goal_error": 5,
+          "home_bias": -2,
+          "away_bias": -3,
+          "factors_used": [
+            "form",
+            "standings"
+          ],
+          "pre_match_reasons": [
+            "Ev sahibi son 2 ev maçında savunma güçlü",
+            "Deplasman son 5 maçta gol üretiminde zayıf",
+            "Ev sahibi ortalama gol yeme 2.0, deplasman 2.2",
+            "Her iki takım da düşük puanlı, ev sahibi avantajlı"
+          ]
+        },
+        {
+          "model": "Cloudflare Clef-omni",
+          "available": true,
+          "points": 6,
+          "exact": false,
+          "outcome_correct": true,
+          "goal_error": 4,
+          "home_bias": -2,
+          "away_bias": -2,
+          "factors_used": [
+            "form"
+          ],
+          "pre_match_reasons": [
+            "Cloudflare Clef-omni structured pre-match decision"
+          ]
+        }
+      ],
+      "policy": "balanced_v1",
+      "evidence_hash": "77dcde74f55c95135cb15600a69d53c364cf0951f8ddb95eda046b0ae6866e26",
+      "interpretation": "Birlikte görülme ölçümüdür; veri etkisinin nedensel kanıtı değildir."
     }
   },
   "575415": {
