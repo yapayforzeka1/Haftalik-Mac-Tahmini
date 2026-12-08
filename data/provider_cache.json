@@ -1,6 +1,6 @@
 {
   "dd6ff7728762bbe657e40b58720464c11c0adb0393f7ca7fbe786b98b2dbba20": {
-    "at": 1796752850.7867332,
+    "at": 1796753148.0153234,
     "data": {
       "filters": {
         "season": 2026
@@ -5986,7 +5986,7 @@
           "matchday": 6,
           "stage": "LEAGUE_STAGE",
           "group": null,
-          "lastUpdated": "2026-12-08T17:59:06Z",
+          "lastUpdated": "2026-12-08T18:05:31Z",
           "homeTeam": {
             "id": 94,
             "name": "Villarreal CF",
@@ -6002,10 +6002,10 @@
             "crest": "https://crests.football-data.org/10233.png"
           },
           "score": {
-            "winner": "DRAW",
+            "winner": "HOME_TEAM",
             "duration": "REGULAR",
             "fullTime": {
-              "home": 0,
+              "home": 2,
               "away": 0
             },
             "halfTime": {
@@ -6052,7 +6052,7 @@
           "matchday": 6,
           "stage": "LEAGUE_STAGE",
           "group": null,
-          "lastUpdated": "2026-12-08T17:59:06Z",
+          "lastUpdated": "2026-12-08T18:05:30Z",
           "homeTeam": {
             "id": 5720,
             "name": "Viking FK",
@@ -6068,10 +6068,10 @@
             "crest": "https://crests.football-data.org/675.png"
           },
           "score": {
-            "winner": "DRAW",
+            "winner": "HOME_TEAM",
             "duration": "REGULAR",
             "fullTime": {
-              "home": 0,
+              "home": 1,
               "away": 0
             },
             "halfTime": {
@@ -6148,7 +6148,14 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": []
+          "referees": [
+            {
+              "id": 9374,
+              "name": "Clément Turpin",
+              "type": "REFEREE",
+              "nationality": "France"
+            }
+          ]
         },
         {
           "area": {
@@ -6207,7 +6214,14 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": []
+          "referees": [
+            {
+              "id": 206208,
+              "name": "Alejandro Hernández Hernández",
+              "type": "REFEREE",
+              "nationality": "Spain"
+            }
+          ]
         },
         {
           "area": {
@@ -6266,7 +6280,14 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": []
+          "referees": [
+            {
+              "id": 216862,
+              "name": "Goga Kikacheishvili",
+              "type": "REFEREE",
+              "nationality": "Georgia"
+            }
+          ]
         },
         {
           "area": {
@@ -6325,7 +6346,14 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": []
+          "referees": [
+            {
+              "id": 43878,
+              "name": "Felix Zwayer",
+              "type": "REFEREE",
+              "nationality": "Germany"
+            }
+          ]
         },
         {
           "area": {
@@ -6384,7 +6412,14 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": []
+          "referees": [
+            {
+              "id": 37278,
+              "name": "István Kovács",
+              "type": "REFEREE",
+              "nationality": "Romania"
+            }
+          ]
         },
         {
           "area": {
@@ -6443,7 +6478,14 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": []
+          "referees": [
+            {
+              "id": 11029,
+              "name": "Davide Massa",
+              "type": "REFEREE",
+              "nationality": "Italy"
+            }
+          ]
         },
         {
           "area": {
@@ -6502,7 +6544,14 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": []
+          "referees": [
+            {
+              "id": 31823,
+              "name": "Sandro Schärer",
+              "type": "REFEREE",
+              "nationality": "Switzerland"
+            }
+          ]
         },
         {
           "area": {
