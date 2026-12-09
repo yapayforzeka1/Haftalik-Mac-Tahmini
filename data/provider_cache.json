@@ -1,6 +1,6 @@
 {
   "dd6ff7728762bbe657e40b58720464c11c0adb0393f7ca7fbe786b98b2dbba20": {
-    "at": 1796850965.4825807,
+    "at": 1796851259.182299,
     "data": {
       "filters": {
         "season": 2026
@@ -6712,7 +6712,7 @@
           "matchday": 6,
           "stage": "LEAGUE_STAGE",
           "group": null,
-          "lastUpdated": "2026-12-09T21:14:51Z",
+          "lastUpdated": "2026-12-09T21:19:07Z",
           "homeTeam": {
             "id": 57,
             "name": "Arsenal FC",
@@ -6778,7 +6778,7 @@
           "matchday": 6,
           "stage": "LEAGUE_STAGE",
           "group": null,
-          "lastUpdated": "2026-12-09T21:14:50Z",
+          "lastUpdated": "2026-12-09T21:19:06Z",
           "homeTeam": {
             "id": 4,
             "name": "Borussia Dortmund",
@@ -6844,7 +6844,7 @@
           "matchday": 6,
           "stage": "LEAGUE_STAGE",
           "group": null,
-          "lastUpdated": "2026-12-09T21:14:51Z",
+          "lastUpdated": "2026-12-09T21:19:07Z",
           "homeTeam": {
             "id": 674,
             "name": "PSV",
@@ -6910,7 +6910,7 @@
           "matchday": 6,
           "stage": "LEAGUE_STAGE",
           "group": null,
-          "lastUpdated": "2026-12-09T21:14:18Z",
+          "lastUpdated": "2026-12-09T21:19:39Z",
           "homeTeam": {
             "id": 64,
             "name": "Liverpool FC",
@@ -6976,7 +6976,7 @@
           "matchday": 6,
           "stage": "LEAGUE_STAGE",
           "group": null,
-          "lastUpdated": "2026-12-09T21:14:51Z",
+          "lastUpdated": "2026-12-09T21:19:07Z",
           "homeTeam": {
             "id": 546,
             "name": "Racing Club de Lens",
@@ -7042,7 +7042,7 @@
           "matchday": 6,
           "stage": "LEAGUE_STAGE",
           "group": null,
-          "lastUpdated": "2026-12-09T21:14:18Z",
+          "lastUpdated": "2026-12-09T21:19:39Z",
           "homeTeam": {
             "id": 2016,
             "name": "LASK Linz",
@@ -7108,7 +7108,7 @@
           "matchday": 6,
           "stage": "LEAGUE_STAGE",
           "group": null,
-          "lastUpdated": "2026-12-09T21:14:19Z",
+          "lastUpdated": "2026-12-09T21:19:39Z",
           "homeTeam": {
             "id": 10,
             "name": "VfB Stuttgart",
