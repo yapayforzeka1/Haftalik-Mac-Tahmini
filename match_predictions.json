@@ -99493,8 +99493,193 @@
     "score_scope": "REGULAR_90",
     "learning_policy": "balanced_v1",
     "policy_revision": 0,
-    "ai_votes": [],
-    "pool_round": 0,
+    "ai_votes": [
+      {
+        "model": "Gemini 3.5 Flash-Lite",
+        "success": true,
+        "result": {
+          "home_team": "Arsenal FC",
+          "away_team": "Real Madrid CF",
+          "outcome": "AWAY",
+          "score": "1-2",
+          "confidence": 0,
+          "reasons": [
+            "Real Madrid deplasmanda yüksek gol formuna sahip.",
+            "Arsenal son maçlarında sürekli beraberlik alıyor.",
+            "Kylian Mbappé ve Jude Bellingham ilk 11'de büyük koz.",
+            "Puan durumunda Real Madrid ikinci sırada yer alıyor."
+          ],
+          "short_reason": "Real Madrid deplasmanda formda.",
+          "score_candidates": [
+            "1-2",
+            "1-1",
+            "0-2"
+          ],
+          "change_vs_previous": "İlk analiz",
+          "factors_used": [
+            "form",
+            "standings",
+            "official_xi",
+            "research"
+          ],
+          "model_id": "gemini-3.5-flash-lite"
+        },
+        "error": null,
+        "retry_after": null,
+        "error_stage": null,
+        "http_status": null,
+        "error_detail": null,
+        "request_attempts": null,
+        "elapsed_seconds": null,
+        "queue_wait_seconds": null
+      },
+      {
+        "model": "Groq Qwen 3.8 27B",
+        "success": true,
+        "result": {
+          "home_team": "Arsenal FC",
+          "away_team": "Real Madrid CF",
+          "outcome": "AWAY",
+          "score": "1-2",
+          "confidence": 65,
+          "reasons": [
+            "Real Madrid'in son 5 maçta 13 gol atıp sadece 5 yemesi, Arsenal'in 7-7 dengesine göre belirgin bir hücum üstünlüğü gösteriyor.",
+            "Resmi kadrolarda Mbappé, Bellingham ve Valverde gibi dünya çapında hücum silahları varken, Arsenal'in son 5 maçta galibiyet alamaması (5 beraberlik) ofansif tıkanıklığına işaret ediyor.",
+            "Real Madrid'in deplasman performansı (son 2 maçta 5 gol, 1 yenen gol) ve Şampiyonlar Ligi sıralamasındaki 2. sıra konumu, Arsenal'in 7. sıra ve düşük puan ortalamasından daha güçlü bir sinyal veriyor.",
+            "Arsenal'in evinde son 2 maçta gol yemeden kazanamaması (2 beraberlik) ve Real Madrid'in PSV'ye karşı 5-1'lik dominant galibiyeti, deplasman takımının skor üretme kapasitesini destekliyor."
+          ],
+          "short_reason": "Real Madrid'in form ve kadro üstünlüğü",
+          "score_candidates": [
+            "1-2",
+            "0-2",
+            "1-1"
+          ],
+          "change_vs_previous": "yok",
+          "factors_used": [
+            "form",
+            "official_xi",
+            "standings"
+          ],
+          "model_id": "qwen/qwen3.8-27b"
+        },
+        "error": null,
+        "retry_after": null,
+        "error_stage": null,
+        "http_status": null,
+        "error_detail": null,
+        "request_attempts": 1,
+        "elapsed_seconds": 2.853,
+        "queue_wait_seconds": 0.0
+      },
+      {
+        "model": "Cohere Command A+",
+        "success": true,
+        "result": {
+          "home_team": "Arsenal FC",
+          "away_team": "Real Madrid CF",
+          "outcome": "DRAW",
+          "score": "2-2",
+          "confidence": 65,
+          "reasons": [
+            "Real Madrid’in hücumu maç başına 2.6 gol ortalamasına sahip; Arsenal savunması son 5 maçta 1.4 gol yedi, bu da birkaç gol beklenebileceğini gösteriyor.",
+            "Arsenal’ın son beş maçı berabere bitti; bu da onların ev sahibi olarak zorlu bir rakip karşısında yenilmez olduğunu gösteriyor.",
+            "Her iki takım da son maçlarda gol atma yeteneği gösterdi; bu da yüksek skorlu bir beraberliği destekliyor."
+          ],
+          "short_reason": "Real üstün, ancak Arsenal berabere kalır",
+          "score_candidates": [
+            "2-2",
+            "1-2",
+            "1-1"
+          ],
+          "change_vs_previous": "None",
+          "factors_used": [
+            "form",
+            "official_xi"
+          ],
+          "model_id": "command-a-plus-05-2026"
+        },
+        "error": null,
+        "retry_after": null,
+        "error_stage": null,
+        "http_status": null,
+        "error_detail": null,
+        "request_attempts": 1,
+        "elapsed_seconds": 9.446,
+        "queue_wait_seconds": null
+      },
+      {
+        "model": "Groq GPT-OSS 120B",
+        "success": true,
+        "result": {
+          "home_team": "Arsenal FC",
+          "away_team": "Real Madrid CF",
+          "outcome": "AWAY",
+          "score": "0-2",
+          "confidence": 68,
+          "reasons": [
+            "Arsenal son 5 maçta gol üretmedi",
+            "Real son 5 maçta 2.6 ortalama gol attı",
+            "Real'in savunması Arsenal'e göre daha zayıf",
+            "Real şampiyonluk yarışında daha motive"
+          ],
+          "short_reason": "Real'in hücum gücü üstün",
+          "score_candidates": [
+            "0-2",
+            "1-2",
+            "0-3"
+          ],
+          "change_vs_previous": "yok",
+          "factors_used": [
+            "form",
+            "standings",
+            "official_xi"
+          ],
+          "model_id": "openai/gpt-oss-120b"
+        },
+        "error": null,
+        "retry_after": null,
+        "error_stage": null,
+        "http_status": null,
+        "error_detail": null,
+        "request_attempts": 1,
+        "elapsed_seconds": 1.156,
+        "queue_wait_seconds": 2.853
+      },
+      {
+        "model": "Cloudflare Clef-omni",
+        "success": true,
+        "result": {
+          "home_team": "Arsenal FC",
+          "away_team": "Real Madrid CF",
+          "outcome": "AWAY",
+          "score": "1-3",
+          "confidence": 64,
+          "reasons": [
+            "Cloudflare Clef-omni structured pre-match decision"
+          ],
+          "short_reason": "Clef-omni maç öncesi verileri değerlendirdi.",
+          "score_candidates": [
+            "1-3",
+            "0-2",
+            "1-2"
+          ],
+          "change_vs_previous": "",
+          "factors_used": [
+            "form"
+          ],
+          "model_id": "@cf/cloudflare/clef-omni"
+        },
+        "error": null,
+        "retry_after": null,
+        "error_stage": null,
+        "http_status": null,
+        "error_detail": null,
+        "request_attempts": null,
+        "elapsed_seconds": null,
+        "queue_wait_seconds": null
+      }
+    ],
+    "pool_round": 1,
     "final_sent": false,
     "result_sent": false,
     "test_mode": false,
@@ -99692,14 +99877,886 @@
         }
       },
       "official_xi": {
-        "status": "NOT_ANNOUNCED",
+        "status": "ANNOUNCED",
+        "home": [
+          {
+            "id": "196176",
+            "name": "David Raya",
+            "number": "1",
+            "pos": "G",
+            "grid": "1"
+          },
+          {
+            "id": "282716",
+            "name": "Jurriën Timber",
+            "number": "12",
+            "pos": "D",
+            "grid": "2"
+          },
+          {
+            "id": "292062",
+            "name": "Piero Hincapié",
+            "number": "5",
+            "pos": "D",
+            "grid": "3"
+          },
+          {
+            "id": "236322",
+            "name": "Gabriel Magalhães",
+            "number": "6",
+            "pos": "D",
+            "grid": "6"
+          },
+          {
+            "id": "231859",
+            "name": "Ezri Konsa",
+            "number": "15",
+            "pos": "D",
+            "grid": "5"
+          },
+          {
+            "id": "203669",
+            "name": "Martin Ødegaard",
+            "number": "8",
+            "pos": "M",
+            "grid": "10"
+          },
+          {
+            "id": "303793",
+            "name": "Christos Tzolis",
+            "number": "17",
+            "pos": "M",
+            "grid": "11"
+          },
+          {
+            "id": "238262",
+            "name": "Declan Rice",
+            "number": "41",
+            "pos": "M",
+            "grid": "8"
+          },
+          {
+            "id": "352758",
+            "name": "Myles Lewis-Skelly",
+            "number": "49",
+            "pos": "M",
+            "grid": "4"
+          },
+          {
+            "id": "293236",
+            "name": "Noni Madueke",
+            "number": "20",
+            "pos": "M",
+            "grid": "7"
+          },
+          {
+            "id": "258906",
+            "name": "Viktor Gyökeres",
+            "number": "14",
+            "pos": "F",
+            "grid": "9"
+          }
+        ],
+        "away": [
+          {
+            "id": "134283",
+            "name": "Thibaut Courtois",
+            "number": "1",
+            "pos": "G",
+            "grid": "1"
+          },
+          {
+            "id": "356000",
+            "name": "Dean Huijsen",
+            "number": "4",
+            "pos": "D",
+            "grid": "6"
+          },
+          {
+            "id": "235818",
+            "name": "Federico Valverde",
+            "number": "8",
+            "pos": "D",
+            "grid": "2"
+          },
+          {
+            "id": "259910",
+            "name": "Marc Cucurella",
+            "number": "17",
+            "pos": "D",
+            "grid": "3"
+          },
+          {
+            "id": "251634",
+            "name": "Ibrahima Konaté",
+            "number": "16",
+            "pos": "D",
+            "grid": "5"
+          },
+          {
+            "id": "402479",
+            "name": "Yan Diomande",
+            "number": "25",
+            "pos": "M",
+            "grid": "11"
+          },
+          {
+            "id": "285150",
+            "name": "Eduardo Camavinga",
+            "number": "6",
+            "pos": "M",
+            "grid": "4"
+          },
+          {
+            "id": "265919",
+            "name": "Aurélien Tchouaméni",
+            "number": "14",
+            "pos": "M",
+            "grid": "8"
+          },
+          {
+            "id": "291281",
+            "name": "Jude Bellingham",
+            "number": "5",
+            "pos": "M",
+            "grid": "10"
+          },
+          {
+            "id": "310452",
+            "name": "Arda Güler",
+            "number": "15",
+            "pos": "M",
+            "grid": "7"
+          },
+          {
+            "id": "231388",
+            "name": "Kylian Mbappé",
+            "number": "10",
+            "pos": "F",
+            "grid": "9"
+          }
+        ],
+        "home_source": "ESPN",
+        "away_source": "ESPN",
+        "checked_at": "2026-12-09T19:06:01.111341+00:00",
+        "source": "ESPN"
+      },
+      "predicted_xi": {
+        "status": "PREDICTED",
         "home": [],
         "away": []
+      },
+      "lineup_availability": {
+        "home": "OFFICIAL",
+        "away": "OFFICIAL"
       }
     },
     "context_prepared_at": "2026-12-09T18:31:11.218106+00:00",
     "context_ready": true,
-    "xi_checked_at": "2026-12-09T19:00:53.732004+00:00"
+    "xi_checked_at": "2026-12-09T19:05:53.756418+00:00",
+    "research": {
+      "status": "STRUCTURED_ONLY",
+      "summary": "Yalnızca football-data.org API'den alınmış tamamlanan maç sonuçları ve kayıtlı puan durumuna dayalı yapılandırılmış karşılaştırma. Sakatlık/ceza, oyuncu uygunluğu ve güncel haberler doğrulanmış DEĞİL. Ev sahibi: son 5 maçta 7-7 gol dengesi. Deplasman: son 5 maçta 13-5 gol dengesi.",
+      "home": {
+        "form": "Son 5 doğrulanmış maç: D-D-D-D-D.",
+        "goals_trend": "Son 5 maç: 7 gol attı, 7 gol yedi; maç başına 1.40 attı / 1.40 yedi.",
+        "recent_fixtures": [
+          "2026-12-06 Tottenham Hotspur FC: 1-1 (AWAY)",
+          "2026-12-02 Brentford FC: 1-1 (AWAY)",
+          "2026-11-29 Manchester City FC: 2-2 (HOME)",
+          "2026-11-24 Borussia Dortmund: 1-1 (HOME)",
+          "2026-11-21 Newcastle United FC: 2-2 (AWAY)"
+        ],
+        "home_away": "Son 2 ilgili saha maçı: 0W-2D-0L; 3 gol attı, 3 gol yedi."
+      },
+      "away": {
+        "form": "Son 5 doğrulanmış maç: D-W-L-W-W.",
+        "goals_trend": "Son 5 maç: 13 gol attı, 5 gol yedi; maç başına 2.60 attı / 1.00 yedi.",
+        "recent_fixtures": [
+          "2026-12-06 Athletic Club: 1-1 (AWAY)",
+          "2026-12-02 Real Sociedad de Fútbol: 4-0 (AWAY)",
+          "2026-11-28 Deportivo Alavés: 1-2 (HOME)",
+          "2026-11-24 PSV: 5-1 (HOME)",
+          "2026-11-21 RC Celta de Vigo: 2-1 (HOME)"
+        ],
+        "home_away": "Son 2 ilgili saha maçı: 1W-1D-0L; 5 gol attı, 1 gol yedi."
+      },
+      "comparison": "",
+      "league_context": {
+        "home": {
+          "scope": "Champions League standings",
+          "position": 7,
+          "points": 11,
+          "played": 5
+        },
+        "away": {
+          "scope": "Champions League standings",
+          "position": 2,
+          "points": 15,
+          "played": 5
+        }
+      },
+      "opponent_quality": {},
+      "fixture_congestion": {
+        "home": "Maç geçmişinin tüm turnuvaları kapsadığı doğrulanmadı; dinlenme süresi ve maç yoğunluğu bilinmiyor.",
+        "away": "Maç geçmişinin tüm turnuvaları kapsadığı doğrulanmadı; dinlenme süresi ve maç yoğunluğu bilinmiyor."
+      },
+      "motivation": {},
+      "rotation_risk": {},
+      "official_squad": {},
+      "official_xi": {
+        "status": "ANNOUNCED",
+        "home": [
+          {
+            "id": "196176",
+            "name": "David Raya",
+            "number": "1",
+            "pos": "G",
+            "grid": "1"
+          },
+          {
+            "id": "282716",
+            "name": "Jurriën Timber",
+            "number": "12",
+            "pos": "D",
+            "grid": "2"
+          },
+          {
+            "id": "292062",
+            "name": "Piero Hincapié",
+            "number": "5",
+            "pos": "D",
+            "grid": "3"
+          },
+          {
+            "id": "236322",
+            "name": "Gabriel Magalhães",
+            "number": "6",
+            "pos": "D",
+            "grid": "6"
+          },
+          {
+            "id": "231859",
+            "name": "Ezri Konsa",
+            "number": "15",
+            "pos": "D",
+            "grid": "5"
+          },
+          {
+            "id": "203669",
+            "name": "Martin Ødegaard",
+            "number": "8",
+            "pos": "M",
+            "grid": "10"
+          },
+          {
+            "id": "303793",
+            "name": "Christos Tzolis",
+            "number": "17",
+            "pos": "M",
+            "grid": "11"
+          },
+          {
+            "id": "238262",
+            "name": "Declan Rice",
+            "number": "41",
+            "pos": "M",
+            "grid": "8"
+          },
+          {
+            "id": "352758",
+            "name": "Myles Lewis-Skelly",
+            "number": "49",
+            "pos": "M",
+            "grid": "4"
+          },
+          {
+            "id": "293236",
+            "name": "Noni Madueke",
+            "number": "20",
+            "pos": "M",
+            "grid": "7"
+          },
+          {
+            "id": "258906",
+            "name": "Viktor Gyökeres",
+            "number": "14",
+            "pos": "F",
+            "grid": "9"
+          }
+        ],
+        "away": [
+          {
+            "id": "134283",
+            "name": "Thibaut Courtois",
+            "number": "1",
+            "pos": "G",
+            "grid": "1"
+          },
+          {
+            "id": "356000",
+            "name": "Dean Huijsen",
+            "number": "4",
+            "pos": "D",
+            "grid": "6"
+          },
+          {
+            "id": "235818",
+            "name": "Federico Valverde",
+            "number": "8",
+            "pos": "D",
+            "grid": "2"
+          },
+          {
+            "id": "259910",
+            "name": "Marc Cucurella",
+            "number": "17",
+            "pos": "D",
+            "grid": "3"
+          },
+          {
+            "id": "251634",
+            "name": "Ibrahima Konaté",
+            "number": "16",
+            "pos": "D",
+            "grid": "5"
+          },
+          {
+            "id": "402479",
+            "name": "Yan Diomande",
+            "number": "25",
+            "pos": "M",
+            "grid": "11"
+          },
+          {
+            "id": "285150",
+            "name": "Eduardo Camavinga",
+            "number": "6",
+            "pos": "M",
+            "grid": "4"
+          },
+          {
+            "id": "265919",
+            "name": "Aurélien Tchouaméni",
+            "number": "14",
+            "pos": "M",
+            "grid": "8"
+          },
+          {
+            "id": "291281",
+            "name": "Jude Bellingham",
+            "number": "5",
+            "pos": "M",
+            "grid": "10"
+          },
+          {
+            "id": "310452",
+            "name": "Arda Güler",
+            "number": "15",
+            "pos": "M",
+            "grid": "7"
+          },
+          {
+            "id": "231388",
+            "name": "Kylian Mbappé",
+            "number": "10",
+            "pos": "F",
+            "grid": "9"
+          }
+        ],
+        "home_source": "ESPN",
+        "away_source": "ESPN",
+        "checked_at": "2026-12-09T19:06:01.111341+00:00",
+        "source": "ESPN"
+      },
+      "news": [],
+      "conflicts": [
+        "Harici güncel haberler doğrulanamadı."
+      ],
+      "sources": [
+        "football-data.org API: tamamlanan maç sonuçları ve turnuva puan durumu"
+      ],
+      "research_confidence": "LOW",
+      "researched_at": "2026-12-09T19:06:13.251809+00:00",
+      "source_kind": "FOOTBALL_DATA_API",
+      "provider_warning": "STRUCTURED_RESEARCH_ONLY",
+      "verified_at": "2026-12-09T19:06:13.251811+00:00",
+      "source_refs": [
+        {
+          "team_id": 57,
+          "endpoint": "/v4/teams/57/matches",
+          "source": "football-data.org"
+        },
+        {
+          "team_id": 86,
+          "endpoint": "/v4/teams/86/matches",
+          "source": "football-data.org"
+        }
+      ],
+      "predicted_xi": {
+        "status": "PREDICTED",
+        "home": [],
+        "away": []
+      },
+      "score_drivers": [
+        "Ev sahibi: son 5 maçta 7-7 gol dengesi.",
+        "Deplasman: son 5 maçta 13-5 gol dengesi."
+      ]
+    },
+    "history": {
+      "policy": "balanced_v1",
+      "instruction": "Tam skor önceliklidir. Verileri dengeli tart; eksik veriyi uydurma.",
+      "historical_matches": 86,
+      "models": {
+        "Gemini 3.6 Flash": {
+          "opportunities": 62,
+          "available": 25,
+          "points": 90,
+          "exact": 3,
+          "outcome": 21,
+          "goal_error": 57,
+          "coverage_pct": 40.3,
+          "exact_pct": 12.0,
+          "outcome_pct": 84.0,
+          "avg_points": 3.6,
+          "mean_goal_error": 2.28
+        },
+        "Mistral Small Latest": {
+          "opportunities": 13,
+          "available": 0,
+          "points": 0,
+          "exact": 0,
+          "outcome": 0,
+          "goal_error": 0,
+          "coverage_pct": 0.0,
+          "exact_pct": null,
+          "outcome_pct": null,
+          "avg_points": null,
+          "mean_goal_error": null
+        },
+        "Groq Qwen 3.6 27B": {
+          "opportunities": 13,
+          "available": 13,
+          "points": 33,
+          "exact": 3,
+          "outcome": 9,
+          "goal_error": 20,
+          "coverage_pct": 100.0,
+          "exact_pct": 23.1,
+          "outcome_pct": 69.2,
+          "avg_points": 2.54,
+          "mean_goal_error": 1.54
+        },
+        "Cohere Command A+": {
+          "opportunities": 86,
+          "available": 76,
+          "points": 191,
+          "exact": 5,
+          "outcome": 45,
+          "goal_error": 168,
+          "coverage_pct": 88.4,
+          "exact_pct": 6.6,
+          "outcome_pct": 59.2,
+          "avg_points": 2.51,
+          "mean_goal_error": 2.21
+        },
+        "Groq GPT-OSS 120B": {
+          "opportunities": 86,
+          "available": 83,
+          "points": 211,
+          "exact": 7,
+          "outcome": 49,
+          "goal_error": 192,
+          "coverage_pct": 96.5,
+          "exact_pct": 8.4,
+          "outcome_pct": 59.0,
+          "avg_points": 2.54,
+          "mean_goal_error": 2.31
+        },
+        "Groq Qwen 3.8 27B": {
+          "opportunities": 73,
+          "available": 73,
+          "points": 192,
+          "exact": 4,
+          "outcome": 42,
+          "goal_error": 167,
+          "coverage_pct": 100.0,
+          "exact_pct": 5.5,
+          "outcome_pct": 57.5,
+          "avg_points": 2.63,
+          "mean_goal_error": 2.29
+        },
+        "Cloudflare Clef-omni": {
+          "opportunities": 73,
+          "available": 73,
+          "points": 166,
+          "exact": 4,
+          "outcome": 37,
+          "goal_error": 174,
+          "coverage_pct": 100.0,
+          "exact_pct": 5.5,
+          "outcome_pct": 50.7,
+          "avg_points": 2.27,
+          "mean_goal_error": 2.38
+        },
+        "Gemini 3.5 Flash-Lite": {
+          "opportunities": 24,
+          "available": 19,
+          "points": 60,
+          "exact": 4,
+          "outcome": 10,
+          "goal_error": 30,
+          "coverage_pct": 79.2,
+          "exact_pct": 21.1,
+          "outcome_pct": 52.6,
+          "avg_points": 3.16,
+          "mean_goal_error": 1.58
+        }
+      },
+      "feature_associations": {
+        "official_xi=False": {
+          "matches": 40,
+          "exact_matches": 7
+        },
+        "research_available=False": {
+          "matches": 86,
+          "exact_matches": 16
+        },
+        "home_form=True": {
+          "matches": 84,
+          "exact_matches": 16
+        },
+        "away_form=True": {
+          "matches": 80,
+          "exact_matches": 14
+        },
+        "standings=True": {
+          "matches": 85,
+          "exact_matches": 16
+        },
+        "away_form=False": {
+          "matches": 6,
+          "exact_matches": 2
+        },
+        "official_xi=True": {
+          "matches": 46,
+          "exact_matches": 9
+        },
+        "home_form=False": {
+          "matches": 2,
+          "exact_matches": 0
+        },
+        "standings=False": {
+          "matches": 1,
+          "exact_matches": 0
+        }
+      },
+      "declared_factor_associations": {
+        "Groq Qwen 3.8 27B:form": {
+          "used": 73,
+          "exact": 4,
+          "outcome_correct": 42,
+          "goal_error": 167
+        },
+        "Cloudflare Clef-omni:form": {
+          "used": 73,
+          "exact": 4,
+          "outcome_correct": 37,
+          "goal_error": 174
+        },
+        "Groq Qwen 3.8 27B:standings": {
+          "used": 72,
+          "exact": 4,
+          "outcome_correct": 42,
+          "goal_error": 165
+        },
+        "Groq GPT-OSS 120B:form": {
+          "used": 70,
+          "exact": 5,
+          "outcome_correct": 39,
+          "goal_error": 171
+        },
+        "Groq GPT-OSS 120B:standings": {
+          "used": 69,
+          "exact": 5,
+          "outcome_correct": 38,
+          "goal_error": 169
+        },
+        "Groq Qwen 3.8 27B:rest": {
+          "used": 65,
+          "exact": 4,
+          "outcome_correct": 40,
+          "goal_error": 147
+        },
+        "Cohere Command A+:form": {
+          "used": 64,
+          "exact": 3,
+          "outcome_correct": 37,
+          "goal_error": 143
+        },
+        "Groq GPT-OSS 120B:rest": {
+          "used": 61,
+          "exact": 5,
+          "outcome_correct": 36,
+          "goal_error": 147
+        },
+        "Groq Qwen 3.8 27B:official_xi": {
+          "used": 41,
+          "exact": 2,
+          "outcome_correct": 23,
+          "goal_error": 93
+        },
+        "Cohere Command A+:standings": {
+          "used": 39,
+          "exact": 3,
+          "outcome_correct": 26,
+          "goal_error": 88
+        }
+      },
+      "warning": "Örneklem küçük olabilir. Korelasyon neden değildir; geçmiş sonuçları kopyalama."
+    },
+    "input_hash": "4980c12201aa0ed329929b9d16f429c878875cdd6a95046731fa6b658d382ae9",
+    "inputs_frozen": true,
+    "model_versions": {
+      "GEMINI_MODEL": "gemini-3.5-flash-lite",
+      "MISTRAL_MODEL": "mistral-small-latest",
+      "GROQ_QWEN_MODEL": "qwen/qwen3.8-27b",
+      "GROQ_120B_MODEL": "openai/gpt-oss-120b",
+      "COHERE_MODEL": "command-a-plus-05-2026"
+    },
+    "prompt_version": 4,
+    "total_ai": 5,
+    "prediction_complete": true,
+    "consensus_min_successful": 3,
+    "prediction_kind": "AI",
+    "consensus": {
+      "min_successful": 3,
+      "successful_ai": 5,
+      "total_ai": 5,
+      "outcome": "AWAY",
+      "outcome_votes": 4,
+      "outcome_share": 80,
+      "score": null,
+      "score_votes": 0,
+      "score_share": 0,
+      "winner_consensus": true,
+      "score_consensus": false,
+      "consensus_mode": "OUTCOME_COMMON_SCORE_SPLIT",
+      "top_outcome": "AWAY",
+      "top_outcome_votes": 4,
+      "top_score": "1-2",
+      "top_score_votes": 2,
+      "average_subjective_confidence": 52,
+      "all_outcomes": {
+        "AWAY": 4,
+        "DRAW": 1
+      },
+      "all_scores": {
+        "1-2": 2,
+        "2-2": 1,
+        "0-2": 1,
+        "1-3": 1
+      },
+      "reasons_by_outcome": {
+        "AWAY": [
+          "Real Madrid deplasmanda yüksek gol formuna sahip.",
+          "Arsenal son maçlarında sürekli beraberlik alıyor.",
+          "Kylian Mbappé ve Jude Bellingham ilk 11'de büyük koz.",
+          "Puan durumunda Real Madrid ikinci sırada yer alıyor.",
+          "Real Madrid'in son 5 maçta 13 gol atıp sadece 5 yemesi, Arsenal'in 7-7 dengesine göre belirgin bir hücum üstünlüğü gösteriyor."
+        ],
+        "DRAW": [
+          "Real Madrid’in hücumu maç başına 2.6 gol ortalamasına sahip; Arsenal savunması son 5 maçta 1.4 gol yedi, bu da birkaç gol beklenebileceğini gösteriyor.",
+          "Arsenal’ın son beş maçı berabere bitti; bu da onların ev sahibi olarak zorlu bir rakip karşısında yenilmez olduğunu gösteriyor.",
+          "Her iki takım da son maçlarda gol atma yeteneği gösterdi; bu da yüksek skorlu bir beraberliği destekliyor."
+        ]
+      },
+      "disagreement": true,
+      "failed_ai": []
+    },
+    "prediction_created_at": "2026-12-09T19:06:23.094961+00:00",
+    "experimental_predictions": {
+      "schema_version": 1,
+      "classification": "PROSPECTIVE",
+      "methods": {
+        "al_score_average_v1": {
+          "match_id": "575280",
+          "method": "al_score_average_v1",
+          "version": 1,
+          "classification": "PROSPECTIVE",
+          "predicted_score": "1-2",
+          "predicted_outcome": "AWAY",
+          "valid_ai_count": 5,
+          "models_used": [
+            {
+              "model": "Gemini 3.5 Flash-Lite",
+              "model_id": "gemini-3.5-flash-lite"
+            },
+            {
+              "model": "Groq Qwen 3.8 27B",
+              "model_id": "qwen/qwen3.8-27b"
+            },
+            {
+              "model": "Cohere Command A+",
+              "model_id": "command-a-plus-05-2026"
+            },
+            {
+              "model": "Groq GPT-OSS 120B",
+              "model_id": "openai/gpt-oss-120b"
+            },
+            {
+              "model": "Cloudflare Clef-omni",
+              "model_id": "@cf/cloudflare/clef-omni"
+            }
+          ],
+          "created_at": "2026-12-09T19:06:23.094961+00:00",
+          "failure_reason": null,
+          "source_votes_sha256": "3f6bbbbaa977593923eb6355450a19a550aa299d69a512cd3dedeec7783f866d"
+        },
+        "al_most_frequent_score_v1": {
+          "match_id": "575280",
+          "method": "al_most_frequent_score_v1",
+          "version": 1,
+          "classification": "PROSPECTIVE",
+          "predicted_score": "1-2",
+          "predicted_outcome": "AWAY",
+          "valid_ai_count": 5,
+          "models_used": [
+            {
+              "model": "Gemini 3.5 Flash-Lite",
+              "model_id": "gemini-3.5-flash-lite"
+            },
+            {
+              "model": "Groq Qwen 3.8 27B",
+              "model_id": "qwen/qwen3.8-27b"
+            },
+            {
+              "model": "Cohere Command A+",
+              "model_id": "command-a-plus-05-2026"
+            },
+            {
+              "model": "Groq GPT-OSS 120B",
+              "model_id": "openai/gpt-oss-120b"
+            },
+            {
+              "model": "Cloudflare Clef-omni",
+              "model_id": "@cf/cloudflare/clef-omni"
+            }
+          ],
+          "created_at": "2026-12-09T19:06:23.094961+00:00",
+          "failure_reason": null,
+          "source_votes_sha256": "3f6bbbbaa977593923eb6355450a19a550aa299d69a512cd3dedeec7783f866d"
+        }
+      }
+    },
+    "minutes_before_match": 53.6,
+    "prediction_mode": "OUTCOME_COMMON_SCORE_SPLIT",
+    "published_consensus": {
+      "min_successful": 3,
+      "successful_ai": 5,
+      "total_ai": 5,
+      "outcome": "AWAY",
+      "outcome_votes": 4,
+      "outcome_share": 80,
+      "score": null,
+      "score_votes": 0,
+      "score_share": 0,
+      "winner_consensus": true,
+      "score_consensus": false,
+      "consensus_mode": "OUTCOME_COMMON_SCORE_SPLIT",
+      "top_outcome": "AWAY",
+      "top_outcome_votes": 4,
+      "top_score": "1-2",
+      "top_score_votes": 2,
+      "average_subjective_confidence": 52,
+      "all_outcomes": {
+        "AWAY": 4,
+        "DRAW": 1
+      },
+      "all_scores": {
+        "1-2": 2,
+        "2-2": 1,
+        "0-2": 1,
+        "1-3": 1
+      },
+      "reasons_by_outcome": {
+        "AWAY": [
+          "Real Madrid deplasmanda yüksek gol formuna sahip.",
+          "Arsenal son maçlarında sürekli beraberlik alıyor.",
+          "Kylian Mbappé ve Jude Bellingham ilk 11'de büyük koz.",
+          "Puan durumunda Real Madrid ikinci sırada yer alıyor.",
+          "Real Madrid'in son 5 maçta 13 gol atıp sadece 5 yemesi, Arsenal'in 7-7 dengesine göre belirgin bir hücum üstünlüğü gösteriyor."
+        ],
+        "DRAW": [
+          "Real Madrid’in hücumu maç başına 2.6 gol ortalamasına sahip; Arsenal savunması son 5 maçta 1.4 gol yedi, bu da birkaç gol beklenebileceğini gösteriyor.",
+          "Arsenal’ın son beş maçı berabere bitti; bu da onların ev sahibi olarak zorlu bir rakip karşısında yenilmez olduğunu gösteriyor.",
+          "Her iki takım da son maçlarda gol atma yeteneği gösterdi; bu da yüksek skorlu bir beraberliği destekliyor."
+        ]
+      },
+      "disagreement": true,
+      "failed_ai": []
+    },
+    "message_format_version": 4,
+    "prediction_table": {
+      "mode": "OUTCOME_COMMON_SCORE_SPLIT",
+      "summary_headers": [
+        "⚽ Maç",
+        "🕒 Saat",
+        "📋 Durum",
+        "🤖 Başarılı Tahmin Üreten AL",
+        "🏆 Ortak tahmin",
+        "🎯 Ortak skor"
+      ],
+      "summary": [
+        "Arsenal FC – Real Madrid CF",
+        "23:00 TSİ",
+        "✅ Resmî 11",
+        "5/5",
+        "Real Madrid CF · 4/5",
+        "Yok"
+      ],
+      "headers": [
+        "🤖 AI Modelleri",
+        "🎯 Skor",
+        "Oy"
+      ],
+      "rows": [
+        [
+          "Gem 3.5L, Qwen",
+          "1–2",
+          "2/5"
+        ],
+        [
+          "Cohere",
+          "2–2",
+          "1/5"
+        ],
+        [
+          "GPT-OSS",
+          "0–2",
+          "1/5"
+        ],
+        [
+          "Clef",
+          "1–3",
+          "1/5"
+        ]
+      ],
+      "note": ""
+    },
+    "prediction_text": "⚽ Maç | 🕒 Saat | 📋 Durum | 🤖 Başarılı Tahmin Üreten AL | 🏆 Ortak tahmin | 🎯 Ortak skor\nArsenal FC – Real Madrid CF | 23:00 TSİ | ✅ Resmî 11 | 5/5 | Real Madrid CF · 4/5 | Yok\n\n🤖 AI Modelleri | 🎯 Skor | Oy\nGem 3.5L, Qwen | 1–2 | 2/5\nCohere | 2–2 | 1/5\nGPT-OSS | 0–2 | 1/5\nClef | 1–3 | 1/5",
+    "prediction_ready": true,
+    "consensus_status": "FINAL",
+    "image_required": true,
+    "photo_delivery": {
+      "status": "SENDING",
+      "mode": "group",
+      "attempted_at": "2026-12-09T19:07:36.766830+00:00",
+      "first_attempt_at": "2026-12-09T19:07:36.766735+00:00",
+      "attempt_count": 1,
+      "group_key": "2026-12-09T20:00",
+      "group_size": 2
+    }
   },
   "575286": {
     "schema_version": 3,
@@ -102347,8 +103404,193 @@
     "score_scope": "REGULAR_90",
     "learning_policy": "balanced_v1",
     "policy_revision": 0,
-    "ai_votes": [],
-    "pool_round": 0,
+    "ai_votes": [
+      {
+        "model": "Gemini 3.5 Flash-Lite",
+        "success": true,
+        "result": {
+          "home_team": "Liverpool FC",
+          "away_team": "FC Porto",
+          "outcome": "HOME",
+          "score": "2-1",
+          "confidence": 0,
+          "reasons": [
+            "Liverpool ev sahibi avantajına ve güçlü form grafiğine sahip",
+            "Porto deplasmanda skorer ancak savunması zorlanıyor",
+            "Puan durumunda Liverpool üst sıralarda yer alıyor",
+            "Açıklanan resmi kadrolar Liverpool'un kadro kalitesini gösteriyor"
+          ],
+          "short_reason": "Liverpool evinde skoru korumayı başarır.",
+          "score_candidates": [
+            "2-1",
+            "1-0",
+            "2-2"
+          ],
+          "change_vs_previous": "İlk tahmin",
+          "factors_used": [
+            "form",
+            "standings",
+            "official_xi",
+            "research"
+          ],
+          "model_id": "gemini-3.5-flash-lite"
+        },
+        "error": null,
+        "retry_after": null,
+        "error_stage": null,
+        "http_status": null,
+        "error_detail": null,
+        "request_attempts": null,
+        "elapsed_seconds": null,
+        "queue_wait_seconds": null
+      },
+      {
+        "model": "Groq Qwen 3.8 27B",
+        "success": true,
+        "result": {
+          "home_team": "Liverpool FC",
+          "away_team": "FC Porto",
+          "outcome": "HOME",
+          "score": "2-1",
+          "confidence": 65,
+          "reasons": [
+            "Liverpool evinde son 2 maçta 6 gol atıp sadece 1 yedi, Porto deplasmanda daha düşük gol ortalamasına sahip.",
+            "Porto'nun son 5 maçta 11 gol atması hücum gücünü gösterse de, Liverpool'un evdeki savunma istikrarı (0.5 gol yeme) üstünlük sağlar.",
+            "Liverpool'un Chelsea'ye 3-0 yenilmesi form düşüşü sinyali verse de, evindeki Manchester United ve Sunderland galibiyetleri anahtar performans göstergesidir.",
+            "Porto'nun deplasman gol ortalaması (1.67) Liverpool'un ev gol ortalamasından (3.0) belirgin şekilde düşük."
+          ],
+          "short_reason": "Liverpool evindeki yüksek gol ortalaması",
+          "score_candidates": [
+            "2-1",
+            "3-1",
+            "2-0"
+          ],
+          "change_vs_previous": "yok",
+          "factors_used": [
+            "form",
+            "official_xi",
+            "standings"
+          ],
+          "model_id": "qwen/qwen3.8-27b"
+        },
+        "error": null,
+        "retry_after": null,
+        "error_stage": null,
+        "http_status": null,
+        "error_detail": null,
+        "request_attempts": 3,
+        "elapsed_seconds": 69.492,
+        "queue_wait_seconds": 0.0
+      },
+      {
+        "model": "Cohere Command A+",
+        "success": true,
+        "result": {
+          "home_team": "Liverpool FC",
+          "away_team": "FC Porto",
+          "outcome": "HOME",
+          "score": "2-1",
+          "confidence": 70,
+          "reasons": [
+            "Liverpool son 5 maçta evde 3.0 gol ortalamasıyla güçlü hücum sergiliyor",
+            "Porto deplasmanında maç başına 1.67 gol atıyor, bir gol bulma ihtimali yüksek",
+            "Liverpool ev savunması son 5 maçta sadece 0.5 gol yiyor, Porto'nun bir gol atması bekleniyor",
+            "Porto savunma istikrarlı, fazla gol vermiyor, bu nedenle yüksek skor olası değil"
+          ],
+          "short_reason": "Liverpool evde daha güçlü, Porto gol bulur",
+          "score_candidates": [
+            "2-1",
+            "3-1",
+            "2-2"
+          ],
+          "change_vs_previous": "None",
+          "factors_used": [
+            "form"
+          ],
+          "model_id": "command-a-plus-05-2026"
+        },
+        "error": null,
+        "retry_after": null,
+        "error_stage": null,
+        "http_status": null,
+        "error_detail": null,
+        "request_attempts": 1,
+        "elapsed_seconds": 12.704,
+        "queue_wait_seconds": null
+      },
+      {
+        "model": "Groq GPT-OSS 120B",
+        "success": true,
+        "result": {
+          "home_team": "Liverpool FC",
+          "away_team": "FC Porto",
+          "outcome": "HOME",
+          "score": "2-1",
+          "confidence": 78,
+          "reasons": [
+            "Liverpool ev sahibi formu güçlü (3W-1D-1L)",
+            "Porto deplasman formu iyi ama düşük lig konumu",
+            "Her iki takım da son 5 maçta ortalama 2+ gol attı",
+            "Ev sahibi sahada gol üretimi yüksek, rakip savunma zayıf"
+          ],
+          "short_reason": "ev sahibi form üstünlüğü",
+          "score_candidates": [
+            "2-1",
+            "3-1",
+            "2-0"
+          ],
+          "change_vs_previous": "yok",
+          "factors_used": [
+            "form",
+            "standings",
+            "official_xi"
+          ],
+          "model_id": "openai/gpt-oss-120b"
+        },
+        "error": null,
+        "retry_after": null,
+        "error_stage": null,
+        "http_status": null,
+        "error_detail": null,
+        "request_attempts": 1,
+        "elapsed_seconds": 1.008,
+        "queue_wait_seconds": 69.491
+      },
+      {
+        "model": "Cloudflare Clef-omni",
+        "success": true,
+        "result": {
+          "home_team": "Liverpool FC",
+          "away_team": "FC Porto",
+          "outcome": "DRAW",
+          "score": "1-1",
+          "confidence": 38,
+          "reasons": [
+            "Cloudflare Clef-omni structured pre-match decision"
+          ],
+          "short_reason": "Clef-omni maç öncesi verileri değerlendirdi.",
+          "score_candidates": [
+            "1-1",
+            "2-2",
+            "0-0"
+          ],
+          "change_vs_previous": "",
+          "factors_used": [
+            "form"
+          ],
+          "model_id": "@cf/cloudflare/clef-omni"
+        },
+        "error": null,
+        "retry_after": null,
+        "error_stage": null,
+        "http_status": null,
+        "error_detail": null,
+        "request_attempts": null,
+        "elapsed_seconds": null,
+        "queue_wait_seconds": null
+      }
+    ],
+    "pool_round": 1,
     "final_sent": false,
     "result_sent": false,
     "test_mode": false,
@@ -102546,14 +103788,855 @@
         }
       },
       "official_xi": {
-        "status": "NOT_ANNOUNCED",
+        "status": "ANNOUNCED",
+        "home": [
+          {
+            "id": "196876",
+            "name": "Alisson Becker",
+            "number": "1",
+            "pos": "SUB",
+            "grid": "1"
+          },
+          {
+            "id": "270821",
+            "name": "Ronald Araujo",
+            "number": "33",
+            "pos": "SUB",
+            "grid": "2"
+          },
+          {
+            "id": "226177",
+            "name": "Kostas Tsimikas",
+            "number": "21",
+            "pos": "SUB",
+            "grid": "3"
+          },
+          {
+            "id": "356075",
+            "name": "Trey Nyoni",
+            "number": "42",
+            "pos": "SUB",
+            "grid": "8"
+          },
+          {
+            "id": "355980",
+            "name": "Jérémy Jacquet",
+            "number": "5",
+            "pos": "SUB",
+            "grid": "5"
+          },
+          {
+            "id": "303748",
+            "name": "Florian Wirtz",
+            "number": "7",
+            "pos": "SUB",
+            "grid": "10"
+          },
+          {
+            "id": "350661",
+            "name": "Lewis Koumas",
+            "number": "67",
+            "pos": "SUB",
+            "grid": "9"
+          },
+          {
+            "id": "328238",
+            "name": "Bradley Barcola",
+            "number": "29",
+            "pos": "SUB",
+            "grid": "11"
+          },
+          {
+            "id": "249299",
+            "name": "Alexis Mac Allister",
+            "number": "10",
+            "pos": "SUB",
+            "grid": "4"
+          },
+          {
+            "id": "379588",
+            "name": "Rio Ngumoha",
+            "number": "73",
+            "pos": "SUB",
+            "grid": "7"
+          },
+          {
+            "id": "102053",
+            "name": "Joe Gomez",
+            "number": "2",
+            "pos": "SUB",
+            "grid": "6"
+          }
+        ],
+        "away": [
+          {
+            "id": "238903",
+            "name": "Diogo Costa",
+            "number": "99",
+            "pos": "G",
+            "grid": "1"
+          },
+          {
+            "id": "221788",
+            "name": "Jan Bednarek",
+            "number": "5",
+            "pos": "D",
+            "grid": "5"
+          },
+          {
+            "id": "304965",
+            "name": "Jakub Kiwior",
+            "number": "4",
+            "pos": "D",
+            "grid": "6"
+          },
+          {
+            "id": "289513",
+            "name": "Zaidu Sanusi",
+            "number": "12",
+            "pos": "D",
+            "grid": "3"
+          },
+          {
+            "id": "346111",
+            "name": "Alberto Costa",
+            "number": "20",
+            "pos": "D",
+            "grid": "2"
+          },
+          {
+            "id": "223776",
+            "name": "Pablo Rosario",
+            "number": "13",
+            "pos": "M",
+            "grid": "4"
+          },
+          {
+            "id": "373520",
+            "name": "Victor Froholdt",
+            "number": "8",
+            "pos": "M",
+            "grid": "7"
+          },
+          {
+            "id": "307381",
+            "name": "Gabri Veiga",
+            "number": "10",
+            "pos": "M",
+            "grid": "8"
+          },
+          {
+            "id": "256909",
+            "name": "Pepê",
+            "number": "11",
+            "pos": "F",
+            "grid": "11"
+          },
+          {
+            "id": "364815",
+            "name": "Samu Aghehowa",
+            "number": "9",
+            "pos": "F",
+            "grid": "9"
+          },
+          {
+            "id": "376664",
+            "name": "William Gomes",
+            "number": "7",
+            "pos": "F",
+            "grid": "10"
+          }
+        ],
+        "home_source": "ESPN",
+        "away_source": "ESPN",
+        "checked_at": "2026-12-09T19:06:06.662061+00:00",
+        "source": "ESPN"
+      },
+      "predicted_xi": {
+        "status": "PREDICTED",
         "home": [],
         "away": []
+      },
+      "lineup_availability": {
+        "home": "OFFICIAL",
+        "away": "OFFICIAL"
       }
     },
     "context_prepared_at": "2026-12-09T18:31:48.669048+00:00",
     "context_ready": true,
-    "xi_checked_at": "2026-12-09T19:01:12.635409+00:00"
+    "xi_checked_at": "2026-12-09T19:06:01.180541+00:00",
+    "research": {
+      "status": "STRUCTURED_ONLY",
+      "summary": "Yalnızca football-data.org API'den alınmış tamamlanan maç sonuçları ve kayıtlı puan durumuna dayalı yapılandırılmış karşılaştırma. Sakatlık/ceza, oyuncu uygunluğu ve güncel haberler doğrulanmış DEĞİL. Ev sahibi: son 5 maçta 10-5 gol dengesi. Deplasman: son 5 maçta 11-4 gol dengesi.",
+      "home": {
+        "form": "Son 5 doğrulanmış maç: L-W-D-W-W.",
+        "goals_trend": "Son 5 maç: 10 gol attı, 5 gol yedi; maç başına 2.00 attı / 1.00 yedi.",
+        "recent_fixtures": [
+          "2026-12-05 Chelsea FC: 0-3 (AWAY)",
+          "2026-12-02 Sunderland AFC: 2-1 (HOME)",
+          "2026-11-29 Everton FC: 1-1 (AWAY)",
+          "2026-11-25 Club Brugge KV: 3-0 (AWAY)",
+          "2026-11-22 Manchester United FC: 4-0 (HOME)"
+        ],
+        "home_away": "Son 2 ilgili saha maçı: 2W-0D-0L; 6 gol attı, 1 gol yedi."
+      },
+      "away": {
+        "form": "Son 5 doğrulanmış maç: D-W-W-W-W.",
+        "goals_trend": "Son 5 maç: 11 gol attı, 4 gol yedi; maç başına 2.20 attı / 0.80 yedi.",
+        "recent_fixtures": [
+          "2026-12-05 CD Santa Clara: 2-2 (AWAY)",
+          "2026-11-29 Sporting Clube de Portugal: 2-0 (HOME)",
+          "2026-11-24 Feyenoord Rotterdam: 1-0 (AWAY)",
+          "2026-11-08 Vitória SC: 2-1 (AWAY)",
+          "2026-11-04 SSC Napoli: 4-1 (HOME)"
+        ],
+        "home_away": "Son 3 ilgili saha maçı: 2W-1D-0L; 5 gol attı, 3 gol yedi."
+      },
+      "comparison": "",
+      "league_context": {
+        "home": {
+          "scope": "Champions League standings",
+          "position": 6,
+          "points": 12,
+          "played": 5
+        },
+        "away": {
+          "scope": "Champions League standings",
+          "position": 28,
+          "points": 6,
+          "played": 5
+        }
+      },
+      "opponent_quality": {},
+      "fixture_congestion": {
+        "home": "Maç geçmişinin tüm turnuvaları kapsadığı doğrulanmadı; dinlenme süresi ve maç yoğunluğu bilinmiyor.",
+        "away": "Maç geçmişinin tüm turnuvaları kapsadığı doğrulanmadı; dinlenme süresi ve maç yoğunluğu bilinmiyor."
+      },
+      "motivation": {},
+      "rotation_risk": {},
+      "official_squad": {},
+      "official_xi": {
+        "status": "ANNOUNCED",
+        "home": [
+          {
+            "id": "196876",
+            "name": "Alisson Becker",
+            "number": "1",
+            "pos": "SUB",
+            "grid": "1"
+          },
+          {
+            "id": "270821",
+            "name": "Ronald Araujo",
+            "number": "33",
+            "pos": "SUB",
+            "grid": "2"
+          },
+          {
+            "id": "226177",
+            "name": "Kostas Tsimikas",
+            "number": "21",
+            "pos": "SUB",
+            "grid": "3"
+          },
+          {
+            "id": "356075",
+            "name": "Trey Nyoni",
+            "number": "42",
+            "pos": "SUB",
+            "grid": "8"
+          },
+          {
+            "id": "355980",
+            "name": "Jérémy Jacquet",
+            "number": "5",
+            "pos": "SUB",
+            "grid": "5"
+          },
+          {
+            "id": "303748",
+            "name": "Florian Wirtz",
+            "number": "7",
+            "pos": "SUB",
+            "grid": "10"
+          },
+          {
+            "id": "350661",
+            "name": "Lewis Koumas",
+            "number": "67",
+            "pos": "SUB",
+            "grid": "9"
+          },
+          {
+            "id": "328238",
+            "name": "Bradley Barcola",
+            "number": "29",
+            "pos": "SUB",
+            "grid": "11"
+          },
+          {
+            "id": "249299",
+            "name": "Alexis Mac Allister",
+            "number": "10",
+            "pos": "SUB",
+            "grid": "4"
+          },
+          {
+            "id": "379588",
+            "name": "Rio Ngumoha",
+            "number": "73",
+            "pos": "SUB",
+            "grid": "7"
+          },
+          {
+            "id": "102053",
+            "name": "Joe Gomez",
+            "number": "2",
+            "pos": "SUB",
+            "grid": "6"
+          }
+        ],
+        "away": [
+          {
+            "id": "238903",
+            "name": "Diogo Costa",
+            "number": "99",
+            "pos": "G",
+            "grid": "1"
+          },
+          {
+            "id": "221788",
+            "name": "Jan Bednarek",
+            "number": "5",
+            "pos": "D",
+            "grid": "5"
+          },
+          {
+            "id": "304965",
+            "name": "Jakub Kiwior",
+            "number": "4",
+            "pos": "D",
+            "grid": "6"
+          },
+          {
+            "id": "289513",
+            "name": "Zaidu Sanusi",
+            "number": "12",
+            "pos": "D",
+            "grid": "3"
+          },
+          {
+            "id": "346111",
+            "name": "Alberto Costa",
+            "number": "20",
+            "pos": "D",
+            "grid": "2"
+          },
+          {
+            "id": "223776",
+            "name": "Pablo Rosario",
+            "number": "13",
+            "pos": "M",
+            "grid": "4"
+          },
+          {
+            "id": "373520",
+            "name": "Victor Froholdt",
+            "number": "8",
+            "pos": "M",
+            "grid": "7"
+          },
+          {
+            "id": "307381",
+            "name": "Gabri Veiga",
+            "number": "10",
+            "pos": "M",
+            "grid": "8"
+          },
+          {
+            "id": "256909",
+            "name": "Pepê",
+            "number": "11",
+            "pos": "F",
+            "grid": "11"
+          },
+          {
+            "id": "364815",
+            "name": "Samu Aghehowa",
+            "number": "9",
+            "pos": "F",
+            "grid": "9"
+          },
+          {
+            "id": "376664",
+            "name": "William Gomes",
+            "number": "7",
+            "pos": "F",
+            "grid": "10"
+          }
+        ],
+        "home_source": "ESPN",
+        "away_source": "ESPN",
+        "checked_at": "2026-12-09T19:06:06.662061+00:00",
+        "source": "ESPN"
+      },
+      "news": [],
+      "conflicts": [
+        "Harici güncel haberler doğrulanamadı."
+      ],
+      "sources": [
+        "football-data.org API: tamamlanan maç sonuçları ve turnuva puan durumu"
+      ],
+      "research_confidence": "LOW",
+      "researched_at": "2026-12-09T19:06:23.232887+00:00",
+      "source_kind": "FOOTBALL_DATA_API",
+      "provider_warning": "STRUCTURED_RESEARCH_ONLY",
+      "verified_at": "2026-12-09T19:06:23.232890+00:00",
+      "source_refs": [
+        {
+          "team_id": 64,
+          "endpoint": "/v4/teams/64/matches",
+          "source": "football-data.org"
+        },
+        {
+          "team_id": 503,
+          "endpoint": "/v4/teams/503/matches",
+          "source": "football-data.org"
+        }
+      ],
+      "predicted_xi": {
+        "status": "PREDICTED",
+        "home": [],
+        "away": []
+      },
+      "score_drivers": [
+        "Ev sahibi: son 5 maçta 10-5 gol dengesi.",
+        "Deplasman: son 5 maçta 11-4 gol dengesi."
+      ]
+    },
+    "history": {
+      "policy": "balanced_v1",
+      "instruction": "Tam skor önceliklidir. Verileri dengeli tart; eksik veriyi uydurma.",
+      "historical_matches": 86,
+      "models": {
+        "Gemini 3.6 Flash": {
+          "opportunities": 62,
+          "available": 25,
+          "points": 90,
+          "exact": 3,
+          "outcome": 21,
+          "goal_error": 57,
+          "coverage_pct": 40.3,
+          "exact_pct": 12.0,
+          "outcome_pct": 84.0,
+          "avg_points": 3.6,
+          "mean_goal_error": 2.28
+        },
+        "Mistral Small Latest": {
+          "opportunities": 13,
+          "available": 0,
+          "points": 0,
+          "exact": 0,
+          "outcome": 0,
+          "goal_error": 0,
+          "coverage_pct": 0.0,
+          "exact_pct": null,
+          "outcome_pct": null,
+          "avg_points": null,
+          "mean_goal_error": null
+        },
+        "Groq Qwen 3.6 27B": {
+          "opportunities": 13,
+          "available": 13,
+          "points": 33,
+          "exact": 3,
+          "outcome": 9,
+          "goal_error": 20,
+          "coverage_pct": 100.0,
+          "exact_pct": 23.1,
+          "outcome_pct": 69.2,
+          "avg_points": 2.54,
+          "mean_goal_error": 1.54
+        },
+        "Cohere Command A+": {
+          "opportunities": 86,
+          "available": 76,
+          "points": 191,
+          "exact": 5,
+          "outcome": 45,
+          "goal_error": 168,
+          "coverage_pct": 88.4,
+          "exact_pct": 6.6,
+          "outcome_pct": 59.2,
+          "avg_points": 2.51,
+          "mean_goal_error": 2.21
+        },
+        "Groq GPT-OSS 120B": {
+          "opportunities": 86,
+          "available": 83,
+          "points": 211,
+          "exact": 7,
+          "outcome": 49,
+          "goal_error": 192,
+          "coverage_pct": 96.5,
+          "exact_pct": 8.4,
+          "outcome_pct": 59.0,
+          "avg_points": 2.54,
+          "mean_goal_error": 2.31
+        },
+        "Groq Qwen 3.8 27B": {
+          "opportunities": 73,
+          "available": 73,
+          "points": 192,
+          "exact": 4,
+          "outcome": 42,
+          "goal_error": 167,
+          "coverage_pct": 100.0,
+          "exact_pct": 5.5,
+          "outcome_pct": 57.5,
+          "avg_points": 2.63,
+          "mean_goal_error": 2.29
+        },
+        "Cloudflare Clef-omni": {
+          "opportunities": 73,
+          "available": 73,
+          "points": 166,
+          "exact": 4,
+          "outcome": 37,
+          "goal_error": 174,
+          "coverage_pct": 100.0,
+          "exact_pct": 5.5,
+          "outcome_pct": 50.7,
+          "avg_points": 2.27,
+          "mean_goal_error": 2.38
+        },
+        "Gemini 3.5 Flash-Lite": {
+          "opportunities": 24,
+          "available": 19,
+          "points": 60,
+          "exact": 4,
+          "outcome": 10,
+          "goal_error": 30,
+          "coverage_pct": 79.2,
+          "exact_pct": 21.1,
+          "outcome_pct": 52.6,
+          "avg_points": 3.16,
+          "mean_goal_error": 1.58
+        }
+      },
+      "feature_associations": {
+        "official_xi=False": {
+          "matches": 40,
+          "exact_matches": 7
+        },
+        "research_available=False": {
+          "matches": 86,
+          "exact_matches": 16
+        },
+        "home_form=True": {
+          "matches": 84,
+          "exact_matches": 16
+        },
+        "away_form=True": {
+          "matches": 80,
+          "exact_matches": 14
+        },
+        "standings=True": {
+          "matches": 85,
+          "exact_matches": 16
+        },
+        "away_form=False": {
+          "matches": 6,
+          "exact_matches": 2
+        },
+        "official_xi=True": {
+          "matches": 46,
+          "exact_matches": 9
+        },
+        "home_form=False": {
+          "matches": 2,
+          "exact_matches": 0
+        },
+        "standings=False": {
+          "matches": 1,
+          "exact_matches": 0
+        }
+      },
+      "declared_factor_associations": {
+        "Groq Qwen 3.8 27B:form": {
+          "used": 73,
+          "exact": 4,
+          "outcome_correct": 42,
+          "goal_error": 167
+        },
+        "Cloudflare Clef-omni:form": {
+          "used": 73,
+          "exact": 4,
+          "outcome_correct": 37,
+          "goal_error": 174
+        },
+        "Groq Qwen 3.8 27B:standings": {
+          "used": 72,
+          "exact": 4,
+          "outcome_correct": 42,
+          "goal_error": 165
+        },
+        "Groq GPT-OSS 120B:form": {
+          "used": 70,
+          "exact": 5,
+          "outcome_correct": 39,
+          "goal_error": 171
+        },
+        "Groq GPT-OSS 120B:standings": {
+          "used": 69,
+          "exact": 5,
+          "outcome_correct": 38,
+          "goal_error": 169
+        },
+        "Groq Qwen 3.8 27B:rest": {
+          "used": 65,
+          "exact": 4,
+          "outcome_correct": 40,
+          "goal_error": 147
+        },
+        "Cohere Command A+:form": {
+          "used": 64,
+          "exact": 3,
+          "outcome_correct": 37,
+          "goal_error": 143
+        },
+        "Groq GPT-OSS 120B:rest": {
+          "used": 61,
+          "exact": 5,
+          "outcome_correct": 36,
+          "goal_error": 147
+        },
+        "Groq Qwen 3.8 27B:official_xi": {
+          "used": 41,
+          "exact": 2,
+          "outcome_correct": 23,
+          "goal_error": 93
+        },
+        "Cohere Command A+:standings": {
+          "used": 39,
+          "exact": 3,
+          "outcome_correct": 26,
+          "goal_error": 88
+        }
+      },
+      "warning": "Örneklem küçük olabilir. Korelasyon neden değildir; geçmiş sonuçları kopyalama."
+    },
+    "input_hash": "fa386d09ec28fe080f8d44fa0e8b921c119765bc8adc0e6f1f1d0e4aa760a95f",
+    "inputs_frozen": true,
+    "model_versions": {
+      "GEMINI_MODEL": "gemini-3.5-flash-lite",
+      "MISTRAL_MODEL": "mistral-small-latest",
+      "GROQ_QWEN_MODEL": "qwen/qwen3.8-27b",
+      "GROQ_120B_MODEL": "openai/gpt-oss-120b",
+      "COHERE_MODEL": "command-a-plus-05-2026"
+    },
+    "prompt_version": 4,
+    "total_ai": 5,
+    "prediction_complete": true,
+    "consensus_min_successful": 3,
+    "prediction_kind": "AI",
+    "consensus": {
+      "min_successful": 3,
+      "successful_ai": 5,
+      "total_ai": 5,
+      "outcome": "HOME",
+      "outcome_votes": 4,
+      "outcome_share": 80,
+      "score": "2-1",
+      "score_votes": 4,
+      "score_share": 80,
+      "winner_consensus": true,
+      "score_consensus": true,
+      "consensus_mode": "NORMAL",
+      "top_outcome": "HOME",
+      "top_outcome_votes": 4,
+      "top_score": "2-1",
+      "top_score_votes": 4,
+      "average_subjective_confidence": 50,
+      "all_outcomes": {
+        "HOME": 4,
+        "DRAW": 1
+      },
+      "all_scores": {
+        "2-1": 4,
+        "1-1": 1
+      },
+      "reasons_by_outcome": {
+        "HOME": [
+          "Liverpool ev sahibi avantajına ve güçlü form grafiğine sahip",
+          "Porto deplasmanda skorer ancak savunması zorlanıyor",
+          "Puan durumunda Liverpool üst sıralarda yer alıyor",
+          "Açıklanan resmi kadrolar Liverpool'un kadro kalitesini gösteriyor",
+          "Liverpool evinde son 2 maçta 6 gol atıp sadece 1 yedi, Porto deplasmanda daha düşük gol ortalamasına sahip."
+        ],
+        "DRAW": [
+          "Cloudflare Clef-omni structured pre-match decision"
+        ]
+      },
+      "disagreement": true,
+      "failed_ai": []
+    },
+    "prediction_created_at": "2026-12-09T19:07:34.075588+00:00",
+    "experimental_predictions": {
+      "schema_version": 1,
+      "classification": "PROSPECTIVE",
+      "methods": {
+        "al_score_average_v1": {
+          "match_id": "575295",
+          "method": "al_score_average_v1",
+          "version": 1,
+          "classification": "PROSPECTIVE",
+          "predicted_score": "2-1",
+          "predicted_outcome": "HOME",
+          "valid_ai_count": 5,
+          "models_used": [
+            {
+              "model": "Gemini 3.5 Flash-Lite",
+              "model_id": "gemini-3.5-flash-lite"
+            },
+            {
+              "model": "Groq Qwen 3.8 27B",
+              "model_id": "qwen/qwen3.8-27b"
+            },
+            {
+              "model": "Cohere Command A+",
+              "model_id": "command-a-plus-05-2026"
+            },
+            {
+              "model": "Groq GPT-OSS 120B",
+              "model_id": "openai/gpt-oss-120b"
+            },
+            {
+              "model": "Cloudflare Clef-omni",
+              "model_id": "@cf/cloudflare/clef-omni"
+            }
+          ],
+          "created_at": "2026-12-09T19:07:34.075588+00:00",
+          "failure_reason": null,
+          "source_votes_sha256": "ceaa036a416fb0637a04412818fec00546bb794ca12f2445aa5dfca23667c3ad"
+        },
+        "al_most_frequent_score_v1": {
+          "match_id": "575295",
+          "method": "al_most_frequent_score_v1",
+          "version": 1,
+          "classification": "PROSPECTIVE",
+          "predicted_score": "2-1",
+          "predicted_outcome": "HOME",
+          "valid_ai_count": 5,
+          "models_used": [
+            {
+              "model": "Gemini 3.5 Flash-Lite",
+              "model_id": "gemini-3.5-flash-lite"
+            },
+            {
+              "model": "Groq Qwen 3.8 27B",
+              "model_id": "qwen/qwen3.8-27b"
+            },
+            {
+              "model": "Cohere Command A+",
+              "model_id": "command-a-plus-05-2026"
+            },
+            {
+              "model": "Groq GPT-OSS 120B",
+              "model_id": "openai/gpt-oss-120b"
+            },
+            {
+              "model": "Cloudflare Clef-omni",
+              "model_id": "@cf/cloudflare/clef-omni"
+            }
+          ],
+          "created_at": "2026-12-09T19:07:34.075588+00:00",
+          "failure_reason": null,
+          "source_votes_sha256": "ceaa036a416fb0637a04412818fec00546bb794ca12f2445aa5dfca23667c3ad"
+        }
+      }
+    },
+    "minutes_before_match": 52.4,
+    "prediction_mode": "NORMAL",
+    "published_consensus": {
+      "min_successful": 3,
+      "successful_ai": 5,
+      "total_ai": 5,
+      "outcome": "HOME",
+      "outcome_votes": 4,
+      "outcome_share": 80,
+      "score": "2-1",
+      "score_votes": 4,
+      "score_share": 80,
+      "winner_consensus": true,
+      "score_consensus": true,
+      "consensus_mode": "NORMAL",
+      "top_outcome": "HOME",
+      "top_outcome_votes": 4,
+      "top_score": "2-1",
+      "top_score_votes": 4,
+      "average_subjective_confidence": 50,
+      "all_outcomes": {
+        "HOME": 4,
+        "DRAW": 1
+      },
+      "all_scores": {
+        "2-1": 4,
+        "1-1": 1
+      },
+      "reasons_by_outcome": {
+        "HOME": [
+          "Liverpool ev sahibi avantajına ve güçlü form grafiğine sahip",
+          "Porto deplasmanda skorer ancak savunması zorlanıyor",
+          "Puan durumunda Liverpool üst sıralarda yer alıyor",
+          "Açıklanan resmi kadrolar Liverpool'un kadro kalitesini gösteriyor",
+          "Liverpool evinde son 2 maçta 6 gol atıp sadece 1 yedi, Porto deplasmanda daha düşük gol ortalamasına sahip."
+        ],
+        "DRAW": [
+          "Cloudflare Clef-omni structured pre-match decision"
+        ]
+      },
+      "disagreement": true,
+      "failed_ai": []
+    },
+    "message_format_version": 4,
+    "prediction_table": {
+      "mode": "NORMAL",
+      "summary_headers": [
+        "⚽ Maç",
+        "🕒 Saat",
+        "📋 Durum",
+        "🤖 Başarılı Tahmin Üreten AL",
+        "🏆 Ortak tahmin",
+        "🎯 Ortak skor",
+        "🤖 Skoru seçen AI’lar"
+      ],
+      "summary": [
+        "Liverpool FC – FC Porto",
+        "23:00 TSİ",
+        "✅ Resmî 11",
+        "5/5",
+        "Liverpool FC · 4/5",
+        "2–1 · 4/5",
+        "Gem 3.5L, Qwen, Cohere, GPT-OSS"
+      ],
+      "headers": [],
+      "rows": [],
+      "note": ""
+    },
+    "prediction_text": "⚽ Maç | 🕒 Saat | 📋 Durum | 🤖 Başarılı Tahmin Üreten AL | 🏆 Ortak tahmin | 🎯 Ortak skor | 🤖 Skoru seçen AI’lar\nLiverpool FC – FC Porto | 23:00 TSİ | ✅ Resmî 11 | 5/5 | Liverpool FC · 4/5 | 2–1 · 4/5 | Gem 3.5L, Qwen, Cohere, GPT-OSS",
+    "prediction_ready": true,
+    "consensus_status": "FINAL",
+    "image_required": true,
+    "photo_delivery": {
+      "status": "SENDING",
+      "mode": "group",
+      "attempted_at": "2026-12-09T19:07:36.766840+00:00",
+      "first_attempt_at": "2026-12-09T19:07:36.766839+00:00",
+      "attempt_count": 1,
+      "group_key": "2026-12-09T20:00",
+      "group_size": 2
+    }
   },
   "575315": {
     "schema_version": 3,
@@ -102777,7 +104860,7 @@
     },
     "context_prepared_at": "2026-12-09T18:32:01.051709+00:00",
     "context_ready": true,
-    "xi_checked_at": "2026-12-09T19:01:18.810474+00:00"
+    "xi_checked_at": "2026-12-09T19:06:06.732419+00:00"
   },
   "575322": {
     "schema_version": 3,
