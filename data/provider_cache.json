@@ -1,6 +1,6 @@
 {
   "dd6ff7728762bbe657e40b58720464c11c0adb0393f7ca7fbe786b98b2dbba20": {
-    "at": 1796838357.3066273,
+    "at": 1796838656.8157039,
     "data": {
       "filters": {
         "season": 2026
@@ -6576,11 +6576,11 @@
           },
           "id": 575422,
           "utcDate": "2026-12-09T17:45:00Z",
-          "status": "TIMED",
+          "status": "IN_PLAY",
           "matchday": 6,
           "stage": "LEAGUE_STAGE",
           "group": null,
-          "lastUpdated": "2026-12-09T01:32:00Z",
+          "lastUpdated": "2026-12-09T17:50:34Z",
           "homeTeam": {
             "id": 90,
             "name": "Real Betis Balompié",
@@ -6596,11 +6596,11 @@
             "crest": "https://crests.football-data.org/7397.png"
           },
           "score": {
-            "winner": null,
+            "winner": "DRAW",
             "duration": "REGULAR",
             "fullTime": {
-              "home": null,
-              "away": null
+              "home": 0,
+              "away": 0
             },
             "halfTime": {
               "home": null,
@@ -6642,11 +6642,11 @@
           },
           "id": 575423,
           "utcDate": "2026-12-09T17:45:00Z",
-          "status": "TIMED",
+          "status": "IN_PLAY",
           "matchday": 6,
           "stage": "LEAGUE_STAGE",
           "group": null,
-          "lastUpdated": "2026-12-09T01:32:00Z",
+          "lastUpdated": "2026-12-09T17:50:03Z",
           "homeTeam": {
             "id": 7509,
             "name": "ŠK Slovan Bratislava",
@@ -6662,11 +6662,11 @@
             "crest": "https://crests.football-data.org/1887.png"
           },
           "score": {
-            "winner": null,
+            "winner": "DRAW",
             "duration": "REGULAR",
             "fullTime": {
-              "home": null,
-              "away": null
+              "home": 0,
+              "away": 0
             },
             "halfTime": {
               "home": null,
