@@ -1,6 +1,6 @@
 {
   "dd6ff7728762bbe657e40b58720464c11c0adb0393f7ca7fbe786b98b2dbba20": {
-    "at": 1796839264.7237513,
+    "at": 1796839559.9437244,
     "data": {
       "filters": {
         "season": 2026
@@ -6580,7 +6580,7 @@
           "matchday": 6,
           "stage": "LEAGUE_STAGE",
           "group": null,
-          "lastUpdated": "2026-12-09T18:00:11Z",
+          "lastUpdated": "2026-12-09T18:04:26Z",
           "homeTeam": {
             "id": 90,
             "name": "Real Betis Balompié",
@@ -6646,7 +6646,7 @@
           "matchday": 6,
           "stage": "LEAGUE_STAGE",
           "group": null,
-          "lastUpdated": "2026-12-09T17:59:38Z",
+          "lastUpdated": "2026-12-09T18:04:26Z",
           "homeTeam": {
             "id": 7509,
             "name": "ŠK Slovan Bratislava",
@@ -6742,7 +6742,14 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": []
+          "referees": [
+            {
+              "id": 15824,
+              "name": "Sven Jablonski",
+              "type": "REFEREE",
+              "nationality": "Germany"
+            }
+          ]
         },
         {
           "area": {
@@ -6801,7 +6808,14 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": []
+          "referees": [
+            {
+              "id": 11605,
+              "name": "Michael Oliver",
+              "type": "REFEREE",
+              "nationality": "England"
+            }
+          ]
         },
         {
           "area": {
@@ -6860,7 +6874,14 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": []
+          "referees": [
+            {
+              "id": 214424,
+              "name": "Halil Meler",
+              "type": "REFEREE",
+              "nationality": "Turkey"
+            }
+          ]
         },
         {
           "area": {
@@ -6919,7 +6940,14 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": []
+          "referees": [
+            {
+              "id": 43858,
+              "name": "Serdar Gözübüyük",
+              "type": "REFEREE",
+              "nationality": "Netherlands"
+            }
+          ]
         },
         {
           "area": {
@@ -6978,7 +7006,14 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": []
+          "referees": [
+            {
+              "id": 43899,
+              "name": "Danny Makkelie",
+              "type": "REFEREE",
+              "nationality": "Netherlands"
+            }
+          ]
         },
         {
           "area": {
@@ -7037,7 +7072,14 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": []
+          "referees": [
+            {
+              "id": 38806,
+              "name": "João Pinheiro",
+              "type": "REFEREE",
+              "nationality": "Portugal"
+            }
+          ]
         },
         {
           "area": {
@@ -7096,7 +7138,14 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": []
+          "referees": [
+            {
+              "id": 43952,
+              "name": "Donatas Rumšas",
+              "type": "REFEREE",
+              "nationality": "Lithuania"
+            }
+          ]
         },
         {
           "area": {
