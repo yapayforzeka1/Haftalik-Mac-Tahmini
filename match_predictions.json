@@ -105058,7 +105058,7 @@
       }
     ],
     "pool_round": 1,
-    "final_sent": false,
+    "final_sent": true,
     "result_sent": false,
     "test_mode": false,
     "context_prefetch_attempt_at": "2026-12-09T18:31:48.754113+00:00",
@@ -105805,13 +105805,78 @@
     "consensus_status": "FINAL",
     "image_required": true,
     "photo_delivery": {
-      "status": "SENDING",
+      "status": "SENT",
       "mode": "group",
       "attempted_at": "2026-12-09T19:31:16.170756+00:00",
       "first_attempt_at": "2026-12-09T19:31:16.170744+00:00",
       "attempt_count": 1,
       "group_key": "2026-12-09T20:00",
-      "group_size": 1
+      "group_size": 1,
+      "finished_at": "2026-12-09T19:31:19.424750+00:00",
+      "message_id": 168
+    },
+    "photo_sent": true,
+    "delivered_consensus": {
+      "min_successful": 3,
+      "successful_ai": 5,
+      "total_ai": 5,
+      "outcome": "DRAW",
+      "outcome_votes": 3,
+      "outcome_share": 60,
+      "score": null,
+      "score_votes": 0,
+      "score_share": 0,
+      "winner_consensus": true,
+      "score_consensus": false,
+      "consensus_mode": "OUTCOME_COMMON_SCORE_SPLIT",
+      "top_outcome": "DRAW",
+      "top_outcome_votes": 3,
+      "top_score": "1-2",
+      "top_score_votes": 2,
+      "average_subjective_confidence": 45,
+      "all_outcomes": {
+        "AWAY": 2,
+        "DRAW": 3
+      },
+      "all_scores": {
+        "1-2": 2,
+        "1-1": 1,
+        "0-0": 2
+      },
+      "reasons_by_outcome": {
+        "AWAY": [
+          "Bodø/Glimt Şampiyonlar Ligi'nde daha istikrarlı bir performans sergiledi.",
+          "Lens kendi sahasında son dönemde savunma zaafları yaşadı.",
+          "Puan durumunda Bodø/Glimt rakibinin önünde yer alıyor.",
+          "İki takımın son maçlarındaki gol trendleri dengeli bir mücadeleye işaret ediyor.",
+          "Lens evinde son 3 maçta galibiyet alamadı ve sadece 2 gol atabildi."
+        ],
+        "DRAW": [
+          "Lens ev sahibi maç başına 0,67 gol ortalaması",
+          "Bodø deplasman maç başına 4,5 gol yeme ortalaması",
+          "Her iki takımın genel gol ortalaması maç başına 1,8'in altında",
+          "Puan durumu eşit güç gösteriyor, beraberlik olası",
+          "Her iki takım da son 5 maçta düşük gol ortalaması"
+        ]
+      },
+      "disagreement": true,
+      "failed_ai": []
+    },
+    "delivered_models": [
+      "Gemini 3.5 Flash-Lite",
+      "Groq Qwen 3.8 27B",
+      "Cohere Command A+",
+      "Groq GPT-OSS 120B",
+      "Cloudflare Clef-omni"
+    ],
+    "published_successful_ai": 5,
+    "published_prediction_complete": true,
+    "prediction_receipt": {
+      "complete": true,
+      "transport": "photo",
+      "group_key": "2026-12-09T20:00",
+      "group_size": 1,
+      "message_id": 168
     }
   },
   "575322": {
