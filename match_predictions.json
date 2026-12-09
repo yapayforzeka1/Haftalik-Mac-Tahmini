@@ -100921,12 +100921,12 @@
         "success": false,
         "result": null,
         "error": "RESPONSE_TRUNCATED",
-        "retry_after": "2026-12-09T19:07:11.458188+00:00",
+        "retry_after": "2026-12-09T19:16:36.787878+00:00",
         "error_stage": "REQUEST",
         "http_status": null,
         "error_detail": null,
         "request_attempts": 2,
-        "elapsed_seconds": 39.791,
+        "elapsed_seconds": 36.394,
         "queue_wait_seconds": null
       },
       {
@@ -104984,7 +104984,7 @@
     },
     "context_prepared_at": "2026-12-09T18:32:01.051709+00:00",
     "context_ready": true,
-    "xi_checked_at": "2026-12-09T19:06:06.732419+00:00"
+    "xi_checked_at": "2026-12-09T19:10:53.742173+00:00"
   },
   "575322": {
     "schema_version": 3,
