@@ -97393,7 +97393,7 @@
     },
     "context_prepared_at": "2026-12-09T16:16:21.593947+00:00",
     "context_ready": true,
-    "xi_checked_at": "2026-12-09T16:45:52.063001+00:00"
+    "xi_checked_at": "2026-12-09T16:50:55.285907+00:00"
   },
   "575423": {
     "schema_version": 3,
@@ -97411,8 +97411,192 @@
     "score_scope": "REGULAR_90",
     "learning_policy": "balanced_v1",
     "policy_revision": 0,
-    "ai_votes": [],
-    "pool_round": 0,
+    "ai_votes": [
+      {
+        "model": "Gemini 3.5 Flash-Lite",
+        "success": true,
+        "result": {
+          "home_team": "ŠK Slovan Bratislava",
+          "away_team": "FK Shakhtar Donetsk",
+          "outcome": "AWAY",
+          "score": "0-1",
+          "confidence": 55,
+          "reasons": [
+            "Slovan Bratislava Şampiyonlar Ligi'nde galibiyet alamadı.",
+            "Slovan Bratislava maçlarında gol atamadı.",
+            "Shakhtar Donetsk puan tablosunda daha avantajlı.",
+            "Shakhtar deplasmanda daha dirençli oynuyor."
+          ],
+          "short_reason": "Shakhtar deplasmanda galibiyete daha yakın.",
+          "score_candidates": [
+            "0-1",
+            "0-2",
+            "1-1"
+          ],
+          "change_vs_previous": "ilk analiz",
+          "factors_used": [
+            "form",
+            "standings",
+            "official_xi"
+          ],
+          "model_id": "gemini-3.5-flash-lite"
+        },
+        "error": null,
+        "retry_after": null,
+        "error_stage": null,
+        "http_status": null,
+        "error_detail": null,
+        "request_attempts": null,
+        "elapsed_seconds": null,
+        "queue_wait_seconds": null
+      },
+      {
+        "model": "Groq Qwen 3.8 27B",
+        "success": true,
+        "result": {
+          "home_team": "ŠK Slovan Bratislava",
+          "away_team": "FK Shakhtar Donetsk",
+          "outcome": "AWAY",
+          "score": "0-1",
+          "confidence": 65,
+          "reasons": [
+            "Slovan Bratislava son 4 maçta gol atamadı ve 13 gol yedi.",
+            "Shakhtar Donetsk, Slovan'a kıyasla daha dengeli bir gol istatistiğine sahip.",
+            "Shakhtar'ın deplasman performansı (1 beraberlik, 1 mağlubiyet) Slovan'ın evdeki çöküşünden daha iyi.",
+            "Resmi kadrolar, Shakhtar'ın daha derin ve deneyimli bir kadroya sahip olduğunu gösteriyor."
+          ],
+          "short_reason": "Shakhtar'ın daha iyi formu ve Slovan'ın gol yoksunluğu",
+          "score_candidates": [
+            "0-1",
+            "0-2",
+            "1-1"
+          ],
+          "change_vs_previous": "yok",
+          "factors_used": [
+            "form",
+            "standings",
+            "official_xi"
+          ],
+          "model_id": "qwen/qwen3.8-27b"
+        },
+        "error": null,
+        "retry_after": null,
+        "error_stage": null,
+        "http_status": null,
+        "error_detail": null,
+        "request_attempts": 1,
+        "elapsed_seconds": 2.165,
+        "queue_wait_seconds": 0.0
+      },
+      {
+        "model": "Cohere Command A+",
+        "success": true,
+        "result": {
+          "home_team": "ŠK Slovan Bratislava",
+          "away_team": "FK Shakhtar Donetsk",
+          "outcome": "AWAY",
+          "score": "0-1",
+          "confidence": 65,
+          "reasons": [
+            "Ev sahibi son dört maçta gol atamadı, hücum gücü olmadığını gösteriyor",
+            "Ev sahibi aynı dönemde 13 gol yedi, savunmasının zayıf olduğunu gösteriyor",
+            "Deplasman takımı maç başına 0.8 gol ortalamasıyla oynuyor ve zayıf savunmaya karşı gol bulabiliyor",
+            "Deplasman takımı son maçlarda galibiyet ve beraberlik aldı, bu avantajı kullanabilir"
+          ],
+          "short_reason": "Deplasman takımı galip gelecek",
+          "score_candidates": [
+            "0-1",
+            "0-2",
+            "1-2"
+          ],
+          "change_vs_previous": "None",
+          "factors_used": [
+            "form"
+          ],
+          "model_id": "command-a-plus-05-2026"
+        },
+        "error": null,
+        "retry_after": null,
+        "error_stage": null,
+        "http_status": null,
+        "error_detail": null,
+        "request_attempts": 1,
+        "elapsed_seconds": 7.629,
+        "queue_wait_seconds": null
+      },
+      {
+        "model": "Groq GPT-OSS 120B",
+        "success": true,
+        "result": {
+          "home_team": "ŠK Slovan Bratislava",
+          "away_team": "FK Shakhtar Donetsk",
+          "outcome": "AWAY",
+          "score": "0-1",
+          "confidence": 0,
+          "reasons": [
+            "Ev sahibi son 4 maçta gol atamadı",
+            "Deplasman son 5 maçta gol attı",
+            "Deplasman savunması daha az gol yedi",
+            "Şampiyonlar Ligi sıralaması farkı"
+          ],
+          "short_reason": "Deplasman formu daha iyi",
+          "score_candidates": [
+            "0-1",
+            "0-2",
+            "1-0"
+          ],
+          "change_vs_previous": "yok",
+          "factors_used": [
+            "form",
+            "standings",
+            "official_xi"
+          ],
+          "model_id": "openai/gpt-oss-120b"
+        },
+        "error": null,
+        "retry_after": null,
+        "error_stage": null,
+        "http_status": null,
+        "error_detail": null,
+        "request_attempts": 1,
+        "elapsed_seconds": 1.124,
+        "queue_wait_seconds": 2.165
+      },
+      {
+        "model": "Cloudflare Clef-omni",
+        "success": true,
+        "result": {
+          "home_team": "ŠK Slovan Bratislava",
+          "away_team": "FK Shakhtar Donetsk",
+          "outcome": "AWAY",
+          "score": "0-2",
+          "confidence": 77,
+          "reasons": [
+            "Cloudflare Clef-omni structured pre-match decision"
+          ],
+          "short_reason": "Clef-omni maç öncesi verileri değerlendirdi.",
+          "score_candidates": [
+            "0-2",
+            "0-3",
+            "0-1"
+          ],
+          "change_vs_previous": "",
+          "factors_used": [
+            "form"
+          ],
+          "model_id": "@cf/cloudflare/clef-omni"
+        },
+        "error": null,
+        "retry_after": null,
+        "error_stage": null,
+        "http_status": null,
+        "error_detail": null,
+        "request_attempts": null,
+        "elapsed_seconds": null,
+        "queue_wait_seconds": null
+      }
+    ],
+    "pool_round": 1,
     "final_sent": false,
     "result_sent": false,
     "test_mode": false,
@@ -97600,13 +97784,845 @@
         }
       },
       "official_xi": {
-        "status": "NOT_ANNOUNCED",
+        "status": "ANNOUNCED",
+        "home": [
+          {
+            "id": "140813",
+            "name": "Aleksander Popovic",
+            "number": "1",
+            "pos": "G",
+            "grid": "1"
+          },
+          {
+            "id": "340556",
+            "name": "Sandro Cruz",
+            "number": "57",
+            "pos": "D",
+            "grid": "3"
+          },
+          {
+            "id": "286533",
+            "name": "Daiki Matsuoka",
+            "number": "88",
+            "pos": "D",
+            "grid": "2"
+          },
+          {
+            "id": "238958",
+            "name": "Kenan Bajric",
+            "number": "12",
+            "pos": "D",
+            "grid": "5"
+          },
+          {
+            "id": "260751",
+            "name": "Svetozar Markovic",
+            "number": "15",
+            "pos": "D",
+            "grid": "6"
+          },
+          {
+            "id": "386509",
+            "name": "Rahim Ibrahim",
+            "number": "5",
+            "pos": "M",
+            "grid": "8"
+          },
+          {
+            "id": "340723",
+            "name": "Artur Gajdos",
+            "number": "8",
+            "pos": "M",
+            "grid": "7"
+          },
+          {
+            "id": "307484",
+            "name": "Peter Pokorny",
+            "number": "3",
+            "pos": "M",
+            "grid": "4"
+          },
+          {
+            "id": "310419",
+            "name": "Suleiman Camara",
+            "number": "21",
+            "pos": "F",
+            "grid": "10"
+          },
+          {
+            "id": "312584",
+            "name": "Adam Griger",
+            "number": "30",
+            "pos": "F",
+            "grid": "9"
+          },
+          {
+            "id": "360153",
+            "name": "Nino Marcelli",
+            "number": "10",
+            "pos": "F",
+            "grid": "11"
+          }
+        ],
+        "away": [
+          {
+            "id": "276081",
+            "name": "Dmytro Riznyk",
+            "number": "31",
+            "pos": "G",
+            "grid": "1"
+          },
+          {
+            "id": "313078",
+            "name": "Pedrinho",
+            "number": "13",
+            "pos": "D",
+            "grid": "3"
+          },
+          {
+            "id": "307928",
+            "name": "Vinícius Tobias",
+            "number": "17",
+            "pos": "D",
+            "grid": "2"
+          },
+          {
+            "id": "314433",
+            "name": "Alaa Ghram",
+            "number": "18",
+            "pos": "D",
+            "grid": "5"
+          },
+          {
+            "id": "226181",
+            "name": "Mykola Matviyenko",
+            "number": "22",
+            "pos": "D",
+            "grid": "6"
+          },
+          {
+            "id": "235680",
+            "name": "Yehor Nazaryna",
+            "number": "29",
+            "pos": "M",
+            "grid": "4"
+          },
+          {
+            "id": "359420",
+            "name": "Alisson Santana",
+            "number": "30",
+            "pos": "M",
+            "grid": "7"
+          },
+          {
+            "id": "314851",
+            "name": "Marlon Gomes",
+            "number": "6",
+            "pos": "M",
+            "grid": "10"
+          },
+          {
+            "id": "338311",
+            "name": "Oleh Ocheretko",
+            "number": "27",
+            "pos": "M",
+            "grid": "8"
+          },
+          {
+            "id": "382379",
+            "name": "Gleiker Mendoza",
+            "number": "77",
+            "pos": "M",
+            "grid": "11"
+          },
+          {
+            "id": "396504",
+            "name": "Luca Meirelles",
+            "number": "49",
+            "pos": "F",
+            "grid": "9"
+          }
+        ],
+        "home_source": "ESPN",
+        "away_source": "ESPN",
+        "checked_at": "2026-12-09T16:51:08.056154+00:00",
+        "source": "ESPN"
+      },
+      "predicted_xi": {
+        "status": "PREDICTED",
         "home": [],
         "away": []
+      },
+      "lineup_availability": {
+        "home": "OFFICIAL",
+        "away": "OFFICIAL"
       }
     },
     "context_prepared_at": "2026-12-09T16:16:34.056406+00:00",
     "context_ready": true,
-    "xi_checked_at": "2026-12-09T16:45:59.288014+00:00"
+    "xi_checked_at": "2026-12-09T16:51:02.294844+00:00",
+    "research": {
+      "status": "STRUCTURED_ONLY",
+      "summary": "Yalnızca football-data.org API'den alınmış tamamlanan maç sonuçları ve kayıtlı puan durumuna dayalı yapılandırılmış karşılaştırma. Sakatlık/ceza, oyuncu uygunluğu ve güncel haberler doğrulanmış DEĞİL. Ev sahibi: son 4 maçta 0-13 gol dengesi. Deplasman: son 5 maçta 4-5 gol dengesi.",
+      "home": {
+        "form": "Son 4 doğrulanmış maç: L-L-L-L.",
+        "goals_trend": "Son 4 maç: 0 gol attı, 13 gol yedi; maç başına 0.00 attı / 3.25 yedi.",
+        "recent_fixtures": [
+          "2026-11-24 Real Betis Balompié: 0-2 (HOME)",
+          "2026-11-03 LASK Linz: 0-4 (AWAY)",
+          "2026-10-20 AS Roma: 0-4 (AWAY)",
+          "2026-10-14 VfB Stuttgart: 0-3 (HOME)"
+        ],
+        "home_away": "Son 2 ilgili saha maçı: 0W-0D-2L; 0 gol attı, 5 gol yedi."
+      },
+      "away": {
+        "form": "Son 5 doğrulanmış maç: L-L-L-W-D.",
+        "goals_trend": "Son 5 maç: 4 gol attı, 5 gol yedi; maç başına 0.80 attı / 1.00 yedi.",
+        "recent_fixtures": [
+          "2026-11-25 Fenerbahçe SK: 0-1 (HOME)",
+          "2026-11-03 Sporting Clube de Portugal: 0-1 (HOME)",
+          "2026-10-21 FC Internazionale Milano: 0-1 (AWAY)",
+          "2026-10-14 PAE AEK: 3-1 (HOME)",
+          "2026-09-10 PSV: 1-1 (AWAY)"
+        ],
+        "home_away": "Son 2 ilgili saha maçı: 0W-1D-1L; 1 gol attı, 2 gol yedi."
+      },
+      "comparison": "",
+      "league_context": {
+        "home": {
+          "scope": "Champions League standings",
+          "position": 36,
+          "points": 0,
+          "played": 5
+        },
+        "away": {
+          "scope": "Champions League standings",
+          "position": 28,
+          "points": 4,
+          "played": 5
+        }
+      },
+      "opponent_quality": {},
+      "fixture_congestion": {
+        "home": "Maç geçmişinin tüm turnuvaları kapsadığı doğrulanmadı; dinlenme süresi ve maç yoğunluğu bilinmiyor.",
+        "away": "Maç geçmişinin tüm turnuvaları kapsadığı doğrulanmadı; dinlenme süresi ve maç yoğunluğu bilinmiyor."
+      },
+      "motivation": {},
+      "rotation_risk": {},
+      "official_squad": {},
+      "official_xi": {
+        "status": "ANNOUNCED",
+        "home": [
+          {
+            "id": "140813",
+            "name": "Aleksander Popovic",
+            "number": "1",
+            "pos": "G",
+            "grid": "1"
+          },
+          {
+            "id": "340556",
+            "name": "Sandro Cruz",
+            "number": "57",
+            "pos": "D",
+            "grid": "3"
+          },
+          {
+            "id": "286533",
+            "name": "Daiki Matsuoka",
+            "number": "88",
+            "pos": "D",
+            "grid": "2"
+          },
+          {
+            "id": "238958",
+            "name": "Kenan Bajric",
+            "number": "12",
+            "pos": "D",
+            "grid": "5"
+          },
+          {
+            "id": "260751",
+            "name": "Svetozar Markovic",
+            "number": "15",
+            "pos": "D",
+            "grid": "6"
+          },
+          {
+            "id": "386509",
+            "name": "Rahim Ibrahim",
+            "number": "5",
+            "pos": "M",
+            "grid": "8"
+          },
+          {
+            "id": "340723",
+            "name": "Artur Gajdos",
+            "number": "8",
+            "pos": "M",
+            "grid": "7"
+          },
+          {
+            "id": "307484",
+            "name": "Peter Pokorny",
+            "number": "3",
+            "pos": "M",
+            "grid": "4"
+          },
+          {
+            "id": "310419",
+            "name": "Suleiman Camara",
+            "number": "21",
+            "pos": "F",
+            "grid": "10"
+          },
+          {
+            "id": "312584",
+            "name": "Adam Griger",
+            "number": "30",
+            "pos": "F",
+            "grid": "9"
+          },
+          {
+            "id": "360153",
+            "name": "Nino Marcelli",
+            "number": "10",
+            "pos": "F",
+            "grid": "11"
+          }
+        ],
+        "away": [
+          {
+            "id": "276081",
+            "name": "Dmytro Riznyk",
+            "number": "31",
+            "pos": "G",
+            "grid": "1"
+          },
+          {
+            "id": "313078",
+            "name": "Pedrinho",
+            "number": "13",
+            "pos": "D",
+            "grid": "3"
+          },
+          {
+            "id": "307928",
+            "name": "Vinícius Tobias",
+            "number": "17",
+            "pos": "D",
+            "grid": "2"
+          },
+          {
+            "id": "314433",
+            "name": "Alaa Ghram",
+            "number": "18",
+            "pos": "D",
+            "grid": "5"
+          },
+          {
+            "id": "226181",
+            "name": "Mykola Matviyenko",
+            "number": "22",
+            "pos": "D",
+            "grid": "6"
+          },
+          {
+            "id": "235680",
+            "name": "Yehor Nazaryna",
+            "number": "29",
+            "pos": "M",
+            "grid": "4"
+          },
+          {
+            "id": "359420",
+            "name": "Alisson Santana",
+            "number": "30",
+            "pos": "M",
+            "grid": "7"
+          },
+          {
+            "id": "314851",
+            "name": "Marlon Gomes",
+            "number": "6",
+            "pos": "M",
+            "grid": "10"
+          },
+          {
+            "id": "338311",
+            "name": "Oleh Ocheretko",
+            "number": "27",
+            "pos": "M",
+            "grid": "8"
+          },
+          {
+            "id": "382379",
+            "name": "Gleiker Mendoza",
+            "number": "77",
+            "pos": "M",
+            "grid": "11"
+          },
+          {
+            "id": "396504",
+            "name": "Luca Meirelles",
+            "number": "49",
+            "pos": "F",
+            "grid": "9"
+          }
+        ],
+        "home_source": "ESPN",
+        "away_source": "ESPN",
+        "checked_at": "2026-12-09T16:51:08.056154+00:00",
+        "source": "ESPN"
+      },
+      "news": [],
+      "conflicts": [
+        "Harici güncel haberler doğrulanamadı."
+      ],
+      "sources": [
+        "football-data.org API: tamamlanan maç sonuçları ve turnuva puan durumu"
+      ],
+      "research_confidence": "LOW",
+      "researched_at": "2026-12-09T16:51:08.155498+00:00",
+      "source_kind": "FOOTBALL_DATA_API",
+      "provider_warning": "STRUCTURED_RESEARCH_ONLY",
+      "verified_at": "2026-12-09T16:51:08.155502+00:00",
+      "source_refs": [
+        {
+          "team_id": 7509,
+          "endpoint": "/v4/teams/7509/matches",
+          "source": "football-data.org"
+        },
+        {
+          "team_id": 1887,
+          "endpoint": "/v4/teams/1887/matches",
+          "source": "football-data.org"
+        }
+      ],
+      "predicted_xi": {
+        "status": "PREDICTED",
+        "home": [],
+        "away": []
+      },
+      "score_drivers": [
+        "Ev sahibi: son 4 maçta 0-13 gol dengesi.",
+        "Deplasman: son 5 maçta 4-5 gol dengesi."
+      ]
+    },
+    "history": {
+      "policy": "balanced_v1",
+      "instruction": "Tam skor önceliklidir. Verileri dengeli tart; eksik veriyi uydurma.",
+      "historical_matches": 86,
+      "models": {
+        "Gemini 3.6 Flash": {
+          "opportunities": 62,
+          "available": 25,
+          "points": 90,
+          "exact": 3,
+          "outcome": 21,
+          "goal_error": 57,
+          "coverage_pct": 40.3,
+          "exact_pct": 12.0,
+          "outcome_pct": 84.0,
+          "avg_points": 3.6,
+          "mean_goal_error": 2.28
+        },
+        "Mistral Small Latest": {
+          "opportunities": 13,
+          "available": 0,
+          "points": 0,
+          "exact": 0,
+          "outcome": 0,
+          "goal_error": 0,
+          "coverage_pct": 0.0,
+          "exact_pct": null,
+          "outcome_pct": null,
+          "avg_points": null,
+          "mean_goal_error": null
+        },
+        "Groq Qwen 3.6 27B": {
+          "opportunities": 13,
+          "available": 13,
+          "points": 33,
+          "exact": 3,
+          "outcome": 9,
+          "goal_error": 20,
+          "coverage_pct": 100.0,
+          "exact_pct": 23.1,
+          "outcome_pct": 69.2,
+          "avg_points": 2.54,
+          "mean_goal_error": 1.54
+        },
+        "Cohere Command A+": {
+          "opportunities": 86,
+          "available": 76,
+          "points": 191,
+          "exact": 5,
+          "outcome": 45,
+          "goal_error": 168,
+          "coverage_pct": 88.4,
+          "exact_pct": 6.6,
+          "outcome_pct": 59.2,
+          "avg_points": 2.51,
+          "mean_goal_error": 2.21
+        },
+        "Groq GPT-OSS 120B": {
+          "opportunities": 86,
+          "available": 83,
+          "points": 211,
+          "exact": 7,
+          "outcome": 49,
+          "goal_error": 192,
+          "coverage_pct": 96.5,
+          "exact_pct": 8.4,
+          "outcome_pct": 59.0,
+          "avg_points": 2.54,
+          "mean_goal_error": 2.31
+        },
+        "Groq Qwen 3.8 27B": {
+          "opportunities": 73,
+          "available": 73,
+          "points": 192,
+          "exact": 4,
+          "outcome": 42,
+          "goal_error": 167,
+          "coverage_pct": 100.0,
+          "exact_pct": 5.5,
+          "outcome_pct": 57.5,
+          "avg_points": 2.63,
+          "mean_goal_error": 2.29
+        },
+        "Cloudflare Clef-omni": {
+          "opportunities": 73,
+          "available": 73,
+          "points": 166,
+          "exact": 4,
+          "outcome": 37,
+          "goal_error": 174,
+          "coverage_pct": 100.0,
+          "exact_pct": 5.5,
+          "outcome_pct": 50.7,
+          "avg_points": 2.27,
+          "mean_goal_error": 2.38
+        },
+        "Gemini 3.5 Flash-Lite": {
+          "opportunities": 24,
+          "available": 19,
+          "points": 60,
+          "exact": 4,
+          "outcome": 10,
+          "goal_error": 30,
+          "coverage_pct": 79.2,
+          "exact_pct": 21.1,
+          "outcome_pct": 52.6,
+          "avg_points": 3.16,
+          "mean_goal_error": 1.58
+        }
+      },
+      "feature_associations": {
+        "official_xi=False": {
+          "matches": 40,
+          "exact_matches": 7
+        },
+        "research_available=False": {
+          "matches": 86,
+          "exact_matches": 16
+        },
+        "home_form=True": {
+          "matches": 84,
+          "exact_matches": 16
+        },
+        "away_form=True": {
+          "matches": 80,
+          "exact_matches": 14
+        },
+        "standings=True": {
+          "matches": 85,
+          "exact_matches": 16
+        },
+        "away_form=False": {
+          "matches": 6,
+          "exact_matches": 2
+        },
+        "official_xi=True": {
+          "matches": 46,
+          "exact_matches": 9
+        },
+        "home_form=False": {
+          "matches": 2,
+          "exact_matches": 0
+        },
+        "standings=False": {
+          "matches": 1,
+          "exact_matches": 0
+        }
+      },
+      "declared_factor_associations": {
+        "Groq Qwen 3.8 27B:form": {
+          "used": 73,
+          "exact": 4,
+          "outcome_correct": 42,
+          "goal_error": 167
+        },
+        "Cloudflare Clef-omni:form": {
+          "used": 73,
+          "exact": 4,
+          "outcome_correct": 37,
+          "goal_error": 174
+        },
+        "Groq Qwen 3.8 27B:standings": {
+          "used": 72,
+          "exact": 4,
+          "outcome_correct": 42,
+          "goal_error": 165
+        },
+        "Groq GPT-OSS 120B:form": {
+          "used": 70,
+          "exact": 5,
+          "outcome_correct": 39,
+          "goal_error": 171
+        },
+        "Groq GPT-OSS 120B:standings": {
+          "used": 69,
+          "exact": 5,
+          "outcome_correct": 38,
+          "goal_error": 169
+        },
+        "Groq Qwen 3.8 27B:rest": {
+          "used": 65,
+          "exact": 4,
+          "outcome_correct": 40,
+          "goal_error": 147
+        },
+        "Cohere Command A+:form": {
+          "used": 64,
+          "exact": 3,
+          "outcome_correct": 37,
+          "goal_error": 143
+        },
+        "Groq GPT-OSS 120B:rest": {
+          "used": 61,
+          "exact": 5,
+          "outcome_correct": 36,
+          "goal_error": 147
+        },
+        "Groq Qwen 3.8 27B:official_xi": {
+          "used": 41,
+          "exact": 2,
+          "outcome_correct": 23,
+          "goal_error": 93
+        },
+        "Cohere Command A+:standings": {
+          "used": 39,
+          "exact": 3,
+          "outcome_correct": 26,
+          "goal_error": 88
+        }
+      },
+      "warning": "Örneklem küçük olabilir. Korelasyon neden değildir; geçmiş sonuçları kopyalama."
+    },
+    "input_hash": "98031ace9b2c2066d75bf3f712ff13b6a6543aa291ed707e43cc1a0bbabfc4d6",
+    "inputs_frozen": true,
+    "model_versions": {
+      "GEMINI_MODEL": "gemini-3.5-flash-lite",
+      "MISTRAL_MODEL": "mistral-small-latest",
+      "GROQ_QWEN_MODEL": "qwen/qwen3.8-27b",
+      "GROQ_120B_MODEL": "openai/gpt-oss-120b",
+      "COHERE_MODEL": "command-a-plus-05-2026"
+    },
+    "prompt_version": 4,
+    "total_ai": 5,
+    "prediction_complete": true,
+    "consensus_min_successful": 3,
+    "prediction_kind": "AI",
+    "consensus": {
+      "min_successful": 3,
+      "successful_ai": 5,
+      "total_ai": 5,
+      "outcome": "AWAY",
+      "outcome_votes": 5,
+      "outcome_share": 100,
+      "score": "0-1",
+      "score_votes": 4,
+      "score_share": 80,
+      "winner_consensus": true,
+      "score_consensus": true,
+      "consensus_mode": "NORMAL",
+      "top_outcome": "AWAY",
+      "top_outcome_votes": 5,
+      "top_score": "0-1",
+      "top_score_votes": 4,
+      "average_subjective_confidence": 52,
+      "all_outcomes": {
+        "AWAY": 5
+      },
+      "all_scores": {
+        "0-1": 4,
+        "0-2": 1
+      },
+      "reasons_by_outcome": {
+        "AWAY": [
+          "Slovan Bratislava Şampiyonlar Ligi'nde galibiyet alamadı.",
+          "Slovan Bratislava maçlarında gol atamadı.",
+          "Shakhtar Donetsk puan tablosunda daha avantajlı.",
+          "Shakhtar deplasmanda daha dirençli oynuyor.",
+          "Slovan Bratislava son 4 maçta gol atamadı ve 13 gol yedi."
+        ]
+      },
+      "disagreement": false,
+      "failed_ai": []
+    },
+    "prediction_created_at": "2026-12-09T16:51:17.159364+00:00",
+    "experimental_predictions": {
+      "schema_version": 1,
+      "classification": "PROSPECTIVE",
+      "methods": {
+        "al_score_average_v1": {
+          "match_id": "575423",
+          "method": "al_score_average_v1",
+          "version": 1,
+          "classification": "PROSPECTIVE",
+          "predicted_score": "0-1",
+          "predicted_outcome": "AWAY",
+          "valid_ai_count": 5,
+          "models_used": [
+            {
+              "model": "Gemini 3.5 Flash-Lite",
+              "model_id": "gemini-3.5-flash-lite"
+            },
+            {
+              "model": "Groq Qwen 3.8 27B",
+              "model_id": "qwen/qwen3.8-27b"
+            },
+            {
+              "model": "Cohere Command A+",
+              "model_id": "command-a-plus-05-2026"
+            },
+            {
+              "model": "Groq GPT-OSS 120B",
+              "model_id": "openai/gpt-oss-120b"
+            },
+            {
+              "model": "Cloudflare Clef-omni",
+              "model_id": "@cf/cloudflare/clef-omni"
+            }
+          ],
+          "created_at": "2026-12-09T16:51:17.159364+00:00",
+          "failure_reason": null,
+          "source_votes_sha256": "80d1057e90ead81a7b1d93701bb005099e532730edf89451ea4ce97e51dc1958"
+        },
+        "al_most_frequent_score_v1": {
+          "match_id": "575423",
+          "method": "al_most_frequent_score_v1",
+          "version": 1,
+          "classification": "PROSPECTIVE",
+          "predicted_score": "0-1",
+          "predicted_outcome": "AWAY",
+          "valid_ai_count": 5,
+          "models_used": [
+            {
+              "model": "Gemini 3.5 Flash-Lite",
+              "model_id": "gemini-3.5-flash-lite"
+            },
+            {
+              "model": "Groq Qwen 3.8 27B",
+              "model_id": "qwen/qwen3.8-27b"
+            },
+            {
+              "model": "Cohere Command A+",
+              "model_id": "command-a-plus-05-2026"
+            },
+            {
+              "model": "Groq GPT-OSS 120B",
+              "model_id": "openai/gpt-oss-120b"
+            },
+            {
+              "model": "Cloudflare Clef-omni",
+              "model_id": "@cf/cloudflare/clef-omni"
+            }
+          ],
+          "created_at": "2026-12-09T16:51:17.159364+00:00",
+          "failure_reason": null,
+          "source_votes_sha256": "80d1057e90ead81a7b1d93701bb005099e532730edf89451ea4ce97e51dc1958"
+        }
+      }
+    },
+    "minutes_before_match": 53.7,
+    "prediction_mode": "NORMAL",
+    "published_consensus": {
+      "min_successful": 3,
+      "successful_ai": 5,
+      "total_ai": 5,
+      "outcome": "AWAY",
+      "outcome_votes": 5,
+      "outcome_share": 100,
+      "score": "0-1",
+      "score_votes": 4,
+      "score_share": 80,
+      "winner_consensus": true,
+      "score_consensus": true,
+      "consensus_mode": "NORMAL",
+      "top_outcome": "AWAY",
+      "top_outcome_votes": 5,
+      "top_score": "0-1",
+      "top_score_votes": 4,
+      "average_subjective_confidence": 52,
+      "all_outcomes": {
+        "AWAY": 5
+      },
+      "all_scores": {
+        "0-1": 4,
+        "0-2": 1
+      },
+      "reasons_by_outcome": {
+        "AWAY": [
+          "Slovan Bratislava Şampiyonlar Ligi'nde galibiyet alamadı.",
+          "Slovan Bratislava maçlarında gol atamadı.",
+          "Shakhtar Donetsk puan tablosunda daha avantajlı.",
+          "Shakhtar deplasmanda daha dirençli oynuyor.",
+          "Slovan Bratislava son 4 maçta gol atamadı ve 13 gol yedi."
+        ]
+      },
+      "disagreement": false,
+      "failed_ai": []
+    },
+    "message_format_version": 4,
+    "prediction_table": {
+      "mode": "NORMAL",
+      "summary_headers": [
+        "⚽ Maç",
+        "🕒 Saat",
+        "📋 Durum",
+        "🤖 Başarılı Tahmin Üreten AL",
+        "🏆 Ortak tahmin",
+        "🎯 Ortak skor",
+        "🤖 Skoru seçen AI’lar"
+      ],
+      "summary": [
+        "ŠK Slovan Bratislava – FK Shakhtar Donetsk",
+        "20:45 TSİ",
+        "✅ Resmî 11",
+        "5/5",
+        "FK Shakhtar Donetsk · 5/5",
+        "0–1 · 4/5",
+        "Gem 3.5L, Qwen, Cohere, GPT-OSS"
+      ],
+      "headers": [],
+      "rows": [],
+      "note": ""
+    },
+    "prediction_text": "⚽ Maç | 🕒 Saat | 📋 Durum | 🤖 Başarılı Tahmin Üreten AL | 🏆 Ortak tahmin | 🎯 Ortak skor | 🤖 Skoru seçen AI’lar\nŠK Slovan Bratislava – FK Shakhtar Donetsk | 20:45 TSİ | ✅ Resmî 11 | 5/5 | FK Shakhtar Donetsk · 5/5 | 0–1 · 4/5 | Gem 3.5L, Qwen, Cohere, GPT-OSS",
+    "prediction_ready": true,
+    "consensus_status": "FINAL",
+    "image_required": true,
+    "photo_delivery": {
+      "status": "SENDING",
+      "mode": "group",
+      "attempted_at": "2026-12-09T16:51:18.449607+00:00",
+      "first_attempt_at": "2026-12-09T16:51:18.449594+00:00",
+      "attempt_count": 1,
+      "group_key": "2026-12-09T17:45",
+      "group_size": 1
+    }
   }
 }
