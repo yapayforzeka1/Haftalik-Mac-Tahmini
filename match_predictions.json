@@ -99680,7 +99680,7 @@
       }
     ],
     "pool_round": 1,
-    "final_sent": false,
+    "final_sent": true,
     "result_sent": false,
     "test_mode": false,
     "context_prefetch_attempt_at": "2026-12-09T18:30:52.782417+00:00",
@@ -100749,13 +100749,77 @@
     "consensus_status": "FINAL",
     "image_required": true,
     "photo_delivery": {
-      "status": "SENDING",
+      "status": "SENT",
       "mode": "group",
       "attempted_at": "2026-12-09T19:07:36.766830+00:00",
       "first_attempt_at": "2026-12-09T19:07:36.766735+00:00",
       "attempt_count": 1,
       "group_key": "2026-12-09T20:00",
-      "group_size": 2
+      "group_size": 2,
+      "finished_at": "2026-12-09T19:07:40.950122+00:00",
+      "message_id": 165
+    },
+    "photo_sent": true,
+    "delivered_consensus": {
+      "min_successful": 3,
+      "successful_ai": 5,
+      "total_ai": 5,
+      "outcome": "AWAY",
+      "outcome_votes": 4,
+      "outcome_share": 80,
+      "score": null,
+      "score_votes": 0,
+      "score_share": 0,
+      "winner_consensus": true,
+      "score_consensus": false,
+      "consensus_mode": "OUTCOME_COMMON_SCORE_SPLIT",
+      "top_outcome": "AWAY",
+      "top_outcome_votes": 4,
+      "top_score": "1-2",
+      "top_score_votes": 2,
+      "average_subjective_confidence": 52,
+      "all_outcomes": {
+        "AWAY": 4,
+        "DRAW": 1
+      },
+      "all_scores": {
+        "1-2": 2,
+        "2-2": 1,
+        "0-2": 1,
+        "1-3": 1
+      },
+      "reasons_by_outcome": {
+        "AWAY": [
+          "Real Madrid deplasmanda yüksek gol formuna sahip.",
+          "Arsenal son maçlarında sürekli beraberlik alıyor.",
+          "Kylian Mbappé ve Jude Bellingham ilk 11'de büyük koz.",
+          "Puan durumunda Real Madrid ikinci sırada yer alıyor.",
+          "Real Madrid'in son 5 maçta 13 gol atıp sadece 5 yemesi, Arsenal'in 7-7 dengesine göre belirgin bir hücum üstünlüğü gösteriyor."
+        ],
+        "DRAW": [
+          "Real Madrid’in hücumu maç başına 2.6 gol ortalamasına sahip; Arsenal savunması son 5 maçta 1.4 gol yedi, bu da birkaç gol beklenebileceğini gösteriyor.",
+          "Arsenal’ın son beş maçı berabere bitti; bu da onların ev sahibi olarak zorlu bir rakip karşısında yenilmez olduğunu gösteriyor.",
+          "Her iki takım da son maçlarda gol atma yeteneği gösterdi; bu da yüksek skorlu bir beraberliği destekliyor."
+        ]
+      },
+      "disagreement": true,
+      "failed_ai": []
+    },
+    "delivered_models": [
+      "Gemini 3.5 Flash-Lite",
+      "Groq Qwen 3.8 27B",
+      "Cohere Command A+",
+      "Groq GPT-OSS 120B",
+      "Cloudflare Clef-omni"
+    ],
+    "published_successful_ai": 5,
+    "published_prediction_complete": true,
+    "prediction_receipt": {
+      "complete": true,
+      "transport": "photo",
+      "group_key": "2026-12-09T20:00",
+      "group_size": 2,
+      "message_id": 165
     }
   },
   "575286": {
@@ -103591,7 +103655,7 @@
       }
     ],
     "pool_round": 1,
-    "final_sent": false,
+    "final_sent": true,
     "result_sent": false,
     "test_mode": false,
     "context_prefetch_attempt_at": "2026-12-09T18:31:36.190981+00:00",
@@ -104629,13 +104693,73 @@
     "consensus_status": "FINAL",
     "image_required": true,
     "photo_delivery": {
-      "status": "SENDING",
+      "status": "SENT",
       "mode": "group",
       "attempted_at": "2026-12-09T19:07:36.766840+00:00",
       "first_attempt_at": "2026-12-09T19:07:36.766839+00:00",
       "attempt_count": 1,
       "group_key": "2026-12-09T20:00",
-      "group_size": 2
+      "group_size": 2,
+      "finished_at": "2026-12-09T19:07:40.950186+00:00",
+      "message_id": 165
+    },
+    "photo_sent": true,
+    "delivered_consensus": {
+      "min_successful": 3,
+      "successful_ai": 5,
+      "total_ai": 5,
+      "outcome": "HOME",
+      "outcome_votes": 4,
+      "outcome_share": 80,
+      "score": "2-1",
+      "score_votes": 4,
+      "score_share": 80,
+      "winner_consensus": true,
+      "score_consensus": true,
+      "consensus_mode": "NORMAL",
+      "top_outcome": "HOME",
+      "top_outcome_votes": 4,
+      "top_score": "2-1",
+      "top_score_votes": 4,
+      "average_subjective_confidence": 50,
+      "all_outcomes": {
+        "HOME": 4,
+        "DRAW": 1
+      },
+      "all_scores": {
+        "2-1": 4,
+        "1-1": 1
+      },
+      "reasons_by_outcome": {
+        "HOME": [
+          "Liverpool ev sahibi avantajına ve güçlü form grafiğine sahip",
+          "Porto deplasmanda skorer ancak savunması zorlanıyor",
+          "Puan durumunda Liverpool üst sıralarda yer alıyor",
+          "Açıklanan resmi kadrolar Liverpool'un kadro kalitesini gösteriyor",
+          "Liverpool evinde son 2 maçta 6 gol atıp sadece 1 yedi, Porto deplasmanda daha düşük gol ortalamasına sahip."
+        ],
+        "DRAW": [
+          "Cloudflare Clef-omni structured pre-match decision"
+        ]
+      },
+      "disagreement": true,
+      "failed_ai": []
+    },
+    "delivered_models": [
+      "Gemini 3.5 Flash-Lite",
+      "Groq Qwen 3.8 27B",
+      "Cohere Command A+",
+      "Groq GPT-OSS 120B",
+      "Cloudflare Clef-omni"
+    ],
+    "published_successful_ai": 5,
+    "published_prediction_complete": true,
+    "prediction_receipt": {
+      "complete": true,
+      "transport": "photo",
+      "group_key": "2026-12-09T20:00",
+      "group_size": 2,
+      "message_id": 165
     }
   },
   "575315": {
