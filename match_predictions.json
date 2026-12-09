@@ -99814,7 +99814,10 @@
         "error_detail": null,
         "request_attempts": null,
         "elapsed_seconds": null,
-        "queue_wait_seconds": null
+        "queue_wait_seconds": null,
+        "points": 4,
+        "outcome_correct": true,
+        "exact_score_correct": false
       },
       {
         "model": "Groq Qwen 3.8 27B",
@@ -99852,7 +99855,10 @@
         "error_detail": null,
         "request_attempts": 1,
         "elapsed_seconds": 2.853,
-        "queue_wait_seconds": 0.0
+        "queue_wait_seconds": 0.0,
+        "points": 4,
+        "outcome_correct": true,
+        "exact_score_correct": false
       },
       {
         "model": "Cohere Command A+",
@@ -99888,7 +99894,10 @@
         "error_detail": null,
         "request_attempts": 1,
         "elapsed_seconds": 9.446,
-        "queue_wait_seconds": null
+        "queue_wait_seconds": null,
+        "points": 0,
+        "outcome_correct": false,
+        "exact_score_correct": false
       },
       {
         "model": "Groq GPT-OSS 120B",
@@ -99926,7 +99935,10 @@
         "error_detail": null,
         "request_attempts": 1,
         "elapsed_seconds": 1.156,
-        "queue_wait_seconds": 2.853
+        "queue_wait_seconds": 2.853,
+        "points": 6,
+        "outcome_correct": true,
+        "exact_score_correct": false
       },
       {
         "model": "Cloudflare Clef-omni",
@@ -99959,7 +99971,10 @@
         "error_detail": null,
         "request_attempts": null,
         "elapsed_seconds": null,
-        "queue_wait_seconds": null
+        "queue_wait_seconds": null,
+        "points": 6,
+        "outcome_correct": true,
+        "exact_score_correct": false
       }
     ],
     "pool_round": 1,
@@ -101103,6 +101118,135 @@
       "group_key": "2026-12-09T20:00",
       "group_size": 2,
       "message_id": 165
+    },
+    "actual": {
+      "home": 2,
+      "away": 4,
+      "status": "FINISHED",
+      "scope": "REGULAR_90",
+      "updated_at": "2026-12-09T22:00:52.724620+00:00"
+    },
+    "consensus_points": 4,
+    "consensus_winner_applicable": true,
+    "consensus_score_applicable": false,
+    "consensus_outcome_correct": true,
+    "consensus_exact_score_correct": false,
+    "outcome_correct": true,
+    "exact_score_correct": false,
+    "grading_version": "4:kicktipp-8-6-4-0:REGULAR",
+    "post_match_analysis": {
+      "version": "4:kicktipp-8-6-4-0:REGULAR",
+      "features": {
+        "official_xi": true,
+        "research_available": false,
+        "home_form": true,
+        "away_form": true,
+        "standings": true
+      },
+      "models": [
+        {
+          "model": "Gemini 3.5 Flash-Lite",
+          "available": true,
+          "points": 4,
+          "exact": false,
+          "outcome_correct": true,
+          "goal_error": 3,
+          "home_bias": -1,
+          "away_bias": -2,
+          "factors_used": [
+            "form",
+            "standings",
+            "official_xi",
+            "research"
+          ],
+          "pre_match_reasons": [
+            "Real Madrid deplasmanda yüksek gol formuna sahip.",
+            "Arsenal son maçlarında sürekli beraberlik alıyor.",
+            "Kylian Mbappé ve Jude Bellingham ilk 11'de büyük koz.",
+            "Puan durumunda Real Madrid ikinci sırada yer alıyor."
+          ]
+        },
+        {
+          "model": "Groq Qwen 3.8 27B",
+          "available": true,
+          "points": 4,
+          "exact": false,
+          "outcome_correct": true,
+          "goal_error": 3,
+          "home_bias": -1,
+          "away_bias": -2,
+          "factors_used": [
+            "form",
+            "official_xi",
+            "standings"
+          ],
+          "pre_match_reasons": [
+            "Real Madrid'in son 5 maçta 13 gol atıp sadece 5 yemesi, Arsenal'in 7-7 dengesine göre belirgin bir hücum üstünlüğü gösteriyor.",
+            "Resmi kadrolarda Mbappé, Bellingham ve Valverde gibi dünya çapında hücum silahları varken, Arsenal'in son 5 maçta galibiyet alamaması (5 beraberlik) ofansif tıkanıklığına işaret ediyor.",
+            "Real Madrid'in deplasman performansı (son 2 maçta 5 gol, 1 yenen gol) ve Şampiyonlar Ligi sıralamasındaki 2. sıra konumu, Arsenal'in 7. sıra ve düşük puan ortalamasından daha güçlü bir sinyal veriyor.",
+            "Arsenal'in evinde son 2 maçta gol yemeden kazanamaması (2 beraberlik) ve Real Madrid'in PSV'ye karşı 5-1'lik dominant galibiyeti, deplasman takımının skor üretme kapasitesini destekliyor."
+          ]
+        },
+        {
+          "model": "Cohere Command A+",
+          "available": true,
+          "points": 0,
+          "exact": false,
+          "outcome_correct": false,
+          "goal_error": 2,
+          "home_bias": 0,
+          "away_bias": -2,
+          "factors_used": [
+            "form",
+            "official_xi"
+          ],
+          "pre_match_reasons": [
+            "Real Madrid’in hücumu maç başına 2.6 gol ortalamasına sahip; Arsenal savunması son 5 maçta 1.4 gol yedi, bu da birkaç gol beklenebileceğini gösteriyor.",
+            "Arsenal’ın son beş maçı berabere bitti; bu da onların ev sahibi olarak zorlu bir rakip karşısında yenilmez olduğunu gösteriyor.",
+            "Her iki takım da son maçlarda gol atma yeteneği gösterdi; bu da yüksek skorlu bir beraberliği destekliyor."
+          ]
+        },
+        {
+          "model": "Groq GPT-OSS 120B",
+          "available": true,
+          "points": 6,
+          "exact": false,
+          "outcome_correct": true,
+          "goal_error": 4,
+          "home_bias": -2,
+          "away_bias": -2,
+          "factors_used": [
+            "form",
+            "standings",
+            "official_xi"
+          ],
+          "pre_match_reasons": [
+            "Arsenal son 5 maçta gol üretmedi",
+            "Real son 5 maçta 2.6 ortalama gol attı",
+            "Real'in savunması Arsenal'e göre daha zayıf",
+            "Real şampiyonluk yarışında daha motive"
+          ]
+        },
+        {
+          "model": "Cloudflare Clef-omni",
+          "available": true,
+          "points": 6,
+          "exact": false,
+          "outcome_correct": true,
+          "goal_error": 2,
+          "home_bias": -1,
+          "away_bias": -1,
+          "factors_used": [
+            "form"
+          ],
+          "pre_match_reasons": [
+            "Cloudflare Clef-omni structured pre-match decision"
+          ]
+        }
+      ],
+      "policy": "balanced_v1",
+      "evidence_hash": "173826738251768daf224e5d61ce7c480c3553ed12939ebeca6c7a62c9803ad5",
+      "interpretation": "Birlikte görülme ölçümüdür; veri etkisinin nedensel kanıtı değildir."
     }
   },
   "575286": {
@@ -103883,7 +104027,10 @@
         "error_detail": null,
         "request_attempts": null,
         "elapsed_seconds": null,
-        "queue_wait_seconds": null
+        "queue_wait_seconds": null,
+        "points": 0,
+        "outcome_correct": false,
+        "exact_score_correct": false
       },
       {
         "model": "Groq Qwen 3.8 27B",
@@ -103921,7 +104068,10 @@
         "error_detail": null,
         "request_attempts": 3,
         "elapsed_seconds": 69.492,
-        "queue_wait_seconds": 0.0
+        "queue_wait_seconds": 0.0,
+        "points": 0,
+        "outcome_correct": false,
+        "exact_score_correct": false
       },
       {
         "model": "Cohere Command A+",
@@ -103957,7 +104107,10 @@
         "error_detail": null,
         "request_attempts": 1,
         "elapsed_seconds": 12.704,
-        "queue_wait_seconds": null
+        "queue_wait_seconds": null,
+        "points": 0,
+        "outcome_correct": false,
+        "exact_score_correct": false
       },
       {
         "model": "Groq GPT-OSS 120B",
@@ -103995,7 +104148,10 @@
         "error_detail": null,
         "request_attempts": 1,
         "elapsed_seconds": 1.008,
-        "queue_wait_seconds": 69.491
+        "queue_wait_seconds": 69.491,
+        "points": 0,
+        "outcome_correct": false,
+        "exact_score_correct": false
       },
       {
         "model": "Cloudflare Clef-omni",
@@ -104028,7 +104184,10 @@
         "error_detail": null,
         "request_attempts": null,
         "elapsed_seconds": null,
-        "queue_wait_seconds": null
+        "queue_wait_seconds": null,
+        "points": 0,
+        "outcome_correct": false,
+        "exact_score_correct": false
       }
     ],
     "pool_round": 1,
@@ -105137,6 +105296,135 @@
       "group_key": "2026-12-09T20:00",
       "group_size": 2,
       "message_id": 165
+    },
+    "actual": {
+      "home": 1,
+      "away": 2,
+      "status": "FINISHED",
+      "scope": "REGULAR_90",
+      "updated_at": "2026-12-09T22:00:52.725085+00:00"
+    },
+    "consensus_points": 0,
+    "consensus_winner_applicable": true,
+    "consensus_score_applicable": true,
+    "consensus_outcome_correct": false,
+    "consensus_exact_score_correct": false,
+    "outcome_correct": false,
+    "exact_score_correct": false,
+    "grading_version": "4:kicktipp-8-6-4-0:REGULAR",
+    "post_match_analysis": {
+      "version": "4:kicktipp-8-6-4-0:REGULAR",
+      "features": {
+        "official_xi": true,
+        "research_available": false,
+        "home_form": true,
+        "away_form": true,
+        "standings": true
+      },
+      "models": [
+        {
+          "model": "Gemini 3.5 Flash-Lite",
+          "available": true,
+          "points": 0,
+          "exact": false,
+          "outcome_correct": false,
+          "goal_error": 2,
+          "home_bias": 1,
+          "away_bias": -1,
+          "factors_used": [
+            "form",
+            "standings",
+            "official_xi",
+            "research"
+          ],
+          "pre_match_reasons": [
+            "Liverpool ev sahibi avantajına ve güçlü form grafiğine sahip",
+            "Porto deplasmanda skorer ancak savunması zorlanıyor",
+            "Puan durumunda Liverpool üst sıralarda yer alıyor",
+            "Açıklanan resmi kadrolar Liverpool'un kadro kalitesini gösteriyor"
+          ]
+        },
+        {
+          "model": "Groq Qwen 3.8 27B",
+          "available": true,
+          "points": 0,
+          "exact": false,
+          "outcome_correct": false,
+          "goal_error": 2,
+          "home_bias": 1,
+          "away_bias": -1,
+          "factors_used": [
+            "form",
+            "official_xi",
+            "standings"
+          ],
+          "pre_match_reasons": [
+            "Liverpool evinde son 2 maçta 6 gol atıp sadece 1 yedi, Porto deplasmanda daha düşük gol ortalamasına sahip.",
+            "Porto'nun son 5 maçta 11 gol atması hücum gücünü gösterse de, Liverpool'un evdeki savunma istikrarı (0.5 gol yeme) üstünlük sağlar.",
+            "Liverpool'un Chelsea'ye 3-0 yenilmesi form düşüşü sinyali verse de, evindeki Manchester United ve Sunderland galibiyetleri anahtar performans göstergesidir.",
+            "Porto'nun deplasman gol ortalaması (1.67) Liverpool'un ev gol ortalamasından (3.0) belirgin şekilde düşük."
+          ]
+        },
+        {
+          "model": "Cohere Command A+",
+          "available": true,
+          "points": 0,
+          "exact": false,
+          "outcome_correct": false,
+          "goal_error": 2,
+          "home_bias": 1,
+          "away_bias": -1,
+          "factors_used": [
+            "form"
+          ],
+          "pre_match_reasons": [
+            "Liverpool son 5 maçta evde 3.0 gol ortalamasıyla güçlü hücum sergiliyor",
+            "Porto deplasmanında maç başına 1.67 gol atıyor, bir gol bulma ihtimali yüksek",
+            "Liverpool ev savunması son 5 maçta sadece 0.5 gol yiyor, Porto'nun bir gol atması bekleniyor",
+            "Porto savunma istikrarlı, fazla gol vermiyor, bu nedenle yüksek skor olası değil"
+          ]
+        },
+        {
+          "model": "Groq GPT-OSS 120B",
+          "available": true,
+          "points": 0,
+          "exact": false,
+          "outcome_correct": false,
+          "goal_error": 2,
+          "home_bias": 1,
+          "away_bias": -1,
+          "factors_used": [
+            "form",
+            "standings",
+            "official_xi"
+          ],
+          "pre_match_reasons": [
+            "Liverpool ev sahibi formu güçlü (3W-1D-1L)",
+            "Porto deplasman formu iyi ama düşük lig konumu",
+            "Her iki takım da son 5 maçta ortalama 2+ gol attı",
+            "Ev sahibi sahada gol üretimi yüksek, rakip savunma zayıf"
+          ]
+        },
+        {
+          "model": "Cloudflare Clef-omni",
+          "available": true,
+          "points": 0,
+          "exact": false,
+          "outcome_correct": false,
+          "goal_error": 1,
+          "home_bias": 0,
+          "away_bias": -1,
+          "factors_used": [
+            "form"
+          ],
+          "pre_match_reasons": [
+            "Cloudflare Clef-omni structured pre-match decision"
+          ]
+        }
+      ],
+      "policy": "balanced_v1",
+      "evidence_hash": "d7974257b4d70a27c84ea15b9d35b4bd60eb48aea090e78d40b04d5af6fabb58",
+      "interpretation": "Birlikte görülme ölçümüdür; veri etkisinin nedensel kanıtı değildir."
     }
   },
   "575315": {
@@ -105192,7 +105480,10 @@
         "error_detail": null,
         "request_attempts": null,
         "elapsed_seconds": null,
-        "queue_wait_seconds": null
+        "queue_wait_seconds": null,
+        "points": 0,
+        "outcome_correct": false,
+        "exact_score_correct": false
       },
       {
         "model": "Groq Qwen 3.8 27B",
@@ -105229,7 +105520,10 @@
         "error_detail": null,
         "request_attempts": 1,
         "elapsed_seconds": 2.804,
-        "queue_wait_seconds": 0.0
+        "queue_wait_seconds": 0.0,
+        "points": 0,
+        "outcome_correct": false,
+        "exact_score_correct": false
       },
       {
         "model": "Cohere Command A+",
@@ -105266,7 +105560,10 @@
         "error_detail": null,
         "request_attempts": 1,
         "elapsed_seconds": 9.321,
-        "queue_wait_seconds": null
+        "queue_wait_seconds": null,
+        "points": 0,
+        "outcome_correct": false,
+        "exact_score_correct": false
       },
       {
         "model": "Groq GPT-OSS 120B",
@@ -105304,7 +105601,10 @@
         "error_detail": null,
         "request_attempts": 1,
         "elapsed_seconds": 1.06,
-        "queue_wait_seconds": 2.804
+        "queue_wait_seconds": 2.804,
+        "points": 0,
+        "outcome_correct": false,
+        "exact_score_correct": false
       },
       {
         "model": "Cloudflare Clef-omni",
@@ -105337,7 +105637,10 @@
         "error_detail": null,
         "request_attempts": null,
         "elapsed_seconds": null,
-        "queue_wait_seconds": null
+        "queue_wait_seconds": null,
+        "points": 0,
+        "outcome_correct": false,
+        "exact_score_correct": false
       }
     ],
     "pool_round": 1,
@@ -106160,6 +106463,134 @@
       "group_key": "2026-12-09T20:00",
       "group_size": 1,
       "message_id": 168
+    },
+    "actual": {
+      "home": 4,
+      "away": 0,
+      "status": "FINISHED",
+      "scope": "REGULAR_90",
+      "updated_at": "2026-12-09T22:00:52.725342+00:00"
+    },
+    "consensus_points": 0,
+    "consensus_winner_applicable": true,
+    "consensus_score_applicable": false,
+    "consensus_outcome_correct": false,
+    "consensus_exact_score_correct": false,
+    "outcome_correct": false,
+    "exact_score_correct": false,
+    "grading_version": "4:kicktipp-8-6-4-0:REGULAR",
+    "post_match_analysis": {
+      "version": "4:kicktipp-8-6-4-0:REGULAR",
+      "features": {
+        "official_xi": false,
+        "research_available": false,
+        "home_form": true,
+        "away_form": true,
+        "standings": true
+      },
+      "models": [
+        {
+          "model": "Gemini 3.5 Flash-Lite",
+          "available": true,
+          "points": 0,
+          "exact": false,
+          "outcome_correct": false,
+          "goal_error": 5,
+          "home_bias": -3,
+          "away_bias": 2,
+          "factors_used": [
+            "form",
+            "standings",
+            "research"
+          ],
+          "pre_match_reasons": [
+            "Bodø/Glimt Şampiyonlar Ligi'nde daha istikrarlı bir performans sergiledi.",
+            "Lens kendi sahasında son dönemde savunma zaafları yaşadı.",
+            "Puan durumunda Bodø/Glimt rakibinin önünde yer alıyor.",
+            "İki takımın son maçlarındaki gol trendleri dengeli bir mücadeleye işaret ediyor."
+          ]
+        },
+        {
+          "model": "Groq Qwen 3.8 27B",
+          "available": true,
+          "points": 0,
+          "exact": false,
+          "outcome_correct": false,
+          "goal_error": 5,
+          "home_bias": -3,
+          "away_bias": 2,
+          "factors_used": [
+            "form",
+            "standings"
+          ],
+          "pre_match_reasons": [
+            "Lens evinde son 3 maçta galibiyet alamadı ve sadece 2 gol atabildi.",
+            "Bodø/Glimt deplasmanda Napoli'ye 3 gol atarak hücum potansiyelini gösterdi.",
+            "Champions League puan durumunda Bodø/Glimt (7 puan) Lens'ten (3 puan) daha iyi durumda.",
+            "Lens'in evindeki düşük gol ortalaması (0.67) ile Bodø'nun deplasman gol ortalaması (1.5) karşılaştırıldığında deplasman üstünlüğü öne çıkıyor."
+          ]
+        },
+        {
+          "model": "Cohere Command A+",
+          "available": true,
+          "points": 0,
+          "exact": false,
+          "outcome_correct": false,
+          "goal_error": 4,
+          "home_bias": -3,
+          "away_bias": 1,
+          "factors_used": [
+            "form",
+            "standings"
+          ],
+          "pre_match_reasons": [
+            "Lens ev sahibi maç başına 0,67 gol ortalaması",
+            "Bodø deplasman maç başına 4,5 gol yeme ortalaması",
+            "Her iki takımın genel gol ortalaması maç başına 1,8'in altında",
+            "Puan durumu eşit güç gösteriyor, beraberlik olası"
+          ]
+        },
+        {
+          "model": "Groq GPT-OSS 120B",
+          "available": true,
+          "points": 0,
+          "exact": false,
+          "outcome_correct": false,
+          "goal_error": 4,
+          "home_bias": -4,
+          "away_bias": 0,
+          "factors_used": [
+            "form",
+            "standings",
+            "research"
+          ],
+          "pre_match_reasons": [
+            "Her iki takım da son 5 maçta düşük gol ortalaması",
+            "Lens evinde savunma zayıf, ancak gol üretimi düşük",
+            "Bodø/Glimt deplasmanda gol bulmada zorlanıyor",
+            "Her iki takımın puan durumu ve pozisyonu düşük, motivasyon sınırlı"
+          ]
+        },
+        {
+          "model": "Cloudflare Clef-omni",
+          "available": true,
+          "points": 0,
+          "exact": false,
+          "outcome_correct": false,
+          "goal_error": 4,
+          "home_bias": -4,
+          "away_bias": 0,
+          "factors_used": [
+            "form"
+          ],
+          "pre_match_reasons": [
+            "Cloudflare Clef-omni structured pre-match decision"
+          ]
+        }
+      ],
+      "policy": "balanced_v1",
+      "evidence_hash": "fcc3b86de43ecc098ff2a772d9ee7d7127c3f43b38e22e000c5f08a3f4ec029c",
+      "interpretation": "Birlikte görülme ölçümüdür; veri etkisinin nedensel kanıtı değildir."
     }
   },
   "575322": {
@@ -106216,7 +106647,10 @@
         "error_detail": null,
         "request_attempts": null,
         "elapsed_seconds": null,
-        "queue_wait_seconds": null
+        "queue_wait_seconds": null,
+        "points": 0,
+        "outcome_correct": false,
+        "exact_score_correct": false
       },
       {
         "model": "Groq Qwen 3.8 27B",
@@ -106254,7 +106688,10 @@
         "error_detail": null,
         "request_attempts": 3,
         "elapsed_seconds": 80.611,
-        "queue_wait_seconds": 0.0
+        "queue_wait_seconds": 0.0,
+        "points": 0,
+        "outcome_correct": false,
+        "exact_score_correct": false
       },
       {
         "model": "Cohere Command A+",
@@ -106292,7 +106729,10 @@
         "error_detail": null,
         "request_attempts": 1,
         "elapsed_seconds": 11.611,
-        "queue_wait_seconds": null
+        "queue_wait_seconds": null,
+        "points": 0,
+        "outcome_correct": false,
+        "exact_score_correct": false
       },
       {
         "model": "Groq GPT-OSS 120B",
@@ -106330,7 +106770,10 @@
         "error_detail": null,
         "request_attempts": 1,
         "elapsed_seconds": 2.022,
-        "queue_wait_seconds": 80.601
+        "queue_wait_seconds": 80.601,
+        "points": 0,
+        "outcome_correct": false,
+        "exact_score_correct": false
       },
       {
         "model": "Cloudflare Clef-omni",
@@ -106363,7 +106806,10 @@
         "error_detail": null,
         "request_attempts": null,
         "elapsed_seconds": null,
-        "queue_wait_seconds": null
+        "queue_wait_seconds": null,
+        "points": 0,
+        "outcome_correct": false,
+        "exact_score_correct": false
       }
     ],
     "pool_round": 1,
@@ -107484,6 +107930,137 @@
       "group_key": "2026-12-09T20:00",
       "group_size": 2,
       "message_id": 164
+    },
+    "actual": {
+      "home": 0,
+      "away": 1,
+      "status": "FINISHED",
+      "scope": "REGULAR_90",
+      "updated_at": "2026-12-09T22:00:52.725554+00:00"
+    },
+    "consensus_points": 0,
+    "consensus_winner_applicable": true,
+    "consensus_score_applicable": true,
+    "consensus_outcome_correct": false,
+    "consensus_exact_score_correct": false,
+    "outcome_correct": false,
+    "exact_score_correct": false,
+    "grading_version": "4:kicktipp-8-6-4-0:REGULAR",
+    "post_match_analysis": {
+      "version": "4:kicktipp-8-6-4-0:REGULAR",
+      "features": {
+        "official_xi": true,
+        "research_available": false,
+        "home_form": true,
+        "away_form": true,
+        "standings": true
+      },
+      "models": [
+        {
+          "model": "Gemini 3.5 Flash-Lite",
+          "available": true,
+          "points": 0,
+          "exact": false,
+          "outcome_correct": false,
+          "goal_error": 2,
+          "home_bias": 2,
+          "away_bias": 0,
+          "factors_used": [
+            "form",
+            "standings",
+            "official_xi",
+            "research"
+          ],
+          "pre_match_reasons": [
+            "VfB Stuttgart UEFA Şampiyonlar Ligi puan tablosunda daha avantajlı bir konumda bulunuyor.",
+            "Lille OSC deplasmanda maç başı gol yeme eğilimine sahip bir savunma yapısıyla sahada.",
+            "Açıklanan resmi ilk 11'ler incelendiğinde ev sahibinin kadro kalitesi skora direk etki edebilir.",
+            "İki takımın son maçlarındaki gol trendleri Stuttgart'ın iç sahasında bir adım önde olduğunu gösteriyor."
+          ]
+        },
+        {
+          "model": "Groq Qwen 3.8 27B",
+          "available": true,
+          "points": 0,
+          "exact": false,
+          "outcome_correct": false,
+          "goal_error": 1,
+          "home_bias": 1,
+          "away_bias": 0,
+          "factors_used": [
+            "form",
+            "official_xi",
+            "standings"
+          ],
+          "pre_match_reasons": [
+            "Stuttgart'ın deplasman formu çok zayıf (0G-2M) ve gol yeme ortalaması yüksek.",
+            "Lille'in evinde Bayern'i yenmesi Avrupa'da gol atma kapasitesini gösteriyor.",
+            "Her iki takımın da savunma kırılganlığı var, bu da karşılıklı golü destekliyor.",
+            "Resmi kadrolarda her iki tarafın da dengeli bir 4-3-3/4-2-3-1 yapısı var."
+          ]
+        },
+        {
+          "model": "Cohere Command A+",
+          "available": true,
+          "points": 0,
+          "exact": false,
+          "outcome_correct": false,
+          "goal_error": 2,
+          "home_bias": 2,
+          "away_bias": 0,
+          "factors_used": [
+            "form",
+            "official_xi",
+            "standings"
+          ],
+          "pre_match_reasons": [
+            "Stuttgart evde daha güçlü savunma gösterdi",
+            "Lille savunma performansı zayıf, özellikle ŞL'de",
+            "Her iki takım da son ev/deplasman maçlarında 2 golden fazla atamadı",
+            "Resmi kadrolar orta sahası ve forvetleri gol üretimini destekliyor"
+          ]
+        },
+        {
+          "model": "Groq GPT-OSS 120B",
+          "available": true,
+          "points": 0,
+          "exact": false,
+          "outcome_correct": false,
+          "goal_error": 1,
+          "home_bias": 1,
+          "away_bias": 0,
+          "factors_used": [
+            "form",
+            "official_xi",
+            "standings"
+          ],
+          "pre_match_reasons": [
+            "Her iki takım da son 5 maçta savunma zayıf",
+            "Stuttgart evinde gol üretimi düşük",
+            "Lille deplasmanda gol ortalaması düşük",
+            "İki takım da lig ve Avrupa kalitesinde eşit"
+          ]
+        },
+        {
+          "model": "Cloudflare Clef-omni",
+          "available": true,
+          "points": 0,
+          "exact": false,
+          "outcome_correct": false,
+          "goal_error": 1,
+          "home_bias": 1,
+          "away_bias": 0,
+          "factors_used": [
+            "form"
+          ],
+          "pre_match_reasons": [
+            "Cloudflare Clef-omni structured pre-match decision"
+          ]
+        }
+      ],
+      "policy": "balanced_v1",
+      "evidence_hash": "3b03b589b6e83ec5316a6c553a833bf4b30224b7331da703a95dd390aef04688",
+      "interpretation": "Birlikte görülme ölçümüdür; veri etkisinin nedensel kanıtı değildir."
     }
   }
 }

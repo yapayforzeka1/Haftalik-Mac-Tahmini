@@ -1,6 +1,6 @@
 {
   "dd6ff7728762bbe657e40b58720464c11c0adb0393f7ca7fbe786b98b2dbba20": {
-    "at": 1796853356.2088075,
+    "at": 1796853652.6935527,
     "data": {
       "filters": {
         "season": 2026
@@ -9,7 +9,7 @@
         "count": 144,
         "first": "2026-09-08",
         "last": "2027-01-27",
-        "played": 101
+        "played": 106
       },
       "competition": {
         "id": 2001,
@@ -6708,11 +6708,11 @@
           },
           "id": 575280,
           "utcDate": "2026-12-09T20:00:00Z",
-          "status": "IN_PLAY",
+          "status": "FINISHED",
           "matchday": 6,
           "stage": "LEAGUE_STAGE",
           "group": null,
-          "lastUpdated": "2026-12-09T21:54:18Z",
+          "lastUpdated": "2026-12-09T21:59:39Z",
           "homeTeam": {
             "id": 57,
             "name": "Arsenal FC",
@@ -6778,7 +6778,7 @@
           "matchday": 6,
           "stage": "LEAGUE_STAGE",
           "group": null,
-          "lastUpdated": "2026-12-09T21:54:18Z",
+          "lastUpdated": "2026-12-09T21:59:38Z",
           "homeTeam": {
             "id": 4,
             "name": "Borussia Dortmund",
@@ -6844,7 +6844,7 @@
           "matchday": 6,
           "stage": "LEAGUE_STAGE",
           "group": null,
-          "lastUpdated": "2026-12-09T21:54:19Z",
+          "lastUpdated": "2026-12-09T21:59:38Z",
           "homeTeam": {
             "id": 674,
             "name": "PSV",
@@ -6906,11 +6906,11 @@
           },
           "id": 575295,
           "utcDate": "2026-12-09T20:00:00Z",
-          "status": "IN_PLAY",
+          "status": "FINISHED",
           "matchday": 6,
           "stage": "LEAGUE_STAGE",
           "group": null,
-          "lastUpdated": "2026-12-09T21:54:51Z",
+          "lastUpdated": "2026-12-09T21:58:35Z",
           "homeTeam": {
             "id": 64,
             "name": "Liverpool FC",
@@ -6972,11 +6972,11 @@
           },
           "id": 575315,
           "utcDate": "2026-12-09T20:00:00Z",
-          "status": "IN_PLAY",
+          "status": "FINISHED",
           "matchday": 6,
           "stage": "LEAGUE_STAGE",
           "group": null,
-          "lastUpdated": "2026-12-09T21:54:19Z",
+          "lastUpdated": "2026-12-09T21:56:27Z",
           "homeTeam": {
             "id": 546,
             "name": "Racing Club de Lens",
@@ -7038,11 +7038,11 @@
           },
           "id": 575317,
           "utcDate": "2026-12-09T20:00:00Z",
-          "status": "IN_PLAY",
+          "status": "FINISHED",
           "matchday": 6,
           "stage": "LEAGUE_STAGE",
           "group": null,
-          "lastUpdated": "2026-12-09T21:54:51Z",
+          "lastUpdated": "2026-12-09T21:56:27Z",
           "homeTeam": {
             "id": 2016,
             "name": "LASK Linz",
@@ -7104,11 +7104,11 @@
           },
           "id": 575322,
           "utcDate": "2026-12-09T20:00:00Z",
-          "status": "IN_PLAY",
+          "status": "FINISHED",
           "matchday": 6,
           "stage": "LEAGUE_STAGE",
           "group": null,
-          "lastUpdated": "2026-12-09T21:54:51Z",
+          "lastUpdated": "2026-12-09T21:58:03Z",
           "homeTeam": {
             "id": 10,
             "name": "VfB Stuttgart",
