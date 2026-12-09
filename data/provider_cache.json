@@ -1,6 +1,6 @@
 {
   "dd6ff7728762bbe657e40b58720464c11c0adb0393f7ca7fbe786b98b2dbba20": {
-    "at": 1796853652.6935527,
+    "at": 1796853950.263083,
     "data": {
       "filters": {
         "season": 2026
@@ -9,7 +9,7 @@
         "count": 144,
         "first": "2026-09-08",
         "last": "2027-01-27",
-        "played": 106
+        "played": 108
       },
       "competition": {
         "id": 2001,
@@ -6774,11 +6774,11 @@
           },
           "id": 575286,
           "utcDate": "2026-12-09T20:00:00Z",
-          "status": "IN_PLAY",
+          "status": "FINISHED",
           "matchday": 6,
           "stage": "LEAGUE_STAGE",
           "group": null,
-          "lastUpdated": "2026-12-09T21:59:38Z",
+          "lastUpdated": "2026-12-09T22:03:55Z",
           "homeTeam": {
             "id": 4,
             "name": "Borussia Dortmund",
@@ -6794,10 +6794,10 @@
             "crest": "https://crests.football-data.org/108.png"
           },
           "score": {
-            "winner": "DRAW",
+            "winner": "HOME_TEAM",
             "duration": "REGULAR",
             "fullTime": {
-              "home": 1,
+              "home": 2,
               "away": 1
             },
             "halfTime": {
@@ -6840,11 +6840,11 @@
           },
           "id": 575290,
           "utcDate": "2026-12-09T20:00:00Z",
-          "status": "IN_PLAY",
+          "status": "FINISHED",
           "matchday": 6,
           "stage": "LEAGUE_STAGE",
           "group": null,
-          "lastUpdated": "2026-12-09T21:59:38Z",
+          "lastUpdated": "2026-12-09T22:00:43Z",
           "homeTeam": {
             "id": 674,
             "name": "PSV",

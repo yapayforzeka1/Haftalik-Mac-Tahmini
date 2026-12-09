@@ -101303,7 +101303,10 @@
         "error_detail": null,
         "request_attempts": null,
         "elapsed_seconds": null,
-        "queue_wait_seconds": null
+        "queue_wait_seconds": null,
+        "points": 0,
+        "outcome_correct": false,
+        "exact_score_correct": false
       },
       {
         "model": "Groq Qwen 3.8 27B",
@@ -101341,7 +101344,10 @@
         "error_detail": null,
         "request_attempts": 1,
         "elapsed_seconds": 3.124,
-        "queue_wait_seconds": 0.0
+        "queue_wait_seconds": 0.0,
+        "points": 0,
+        "outcome_correct": false,
+        "exact_score_correct": false
       },
       {
         "model": "Cohere Command A+",
@@ -101377,7 +101383,10 @@
         "error_detail": null,
         "request_attempts": 1,
         "elapsed_seconds": 11.822,
-        "queue_wait_seconds": null
+        "queue_wait_seconds": null,
+        "points": 0,
+        "outcome_correct": false,
+        "exact_score_correct": false
       },
       {
         "model": "Groq GPT-OSS 120B",
@@ -101415,7 +101424,10 @@
         "error_detail": null,
         "request_attempts": 1,
         "elapsed_seconds": 1.154,
-        "queue_wait_seconds": 3.125
+        "queue_wait_seconds": 3.125,
+        "points": 0,
+        "outcome_correct": false,
+        "exact_score_correct": false
       },
       {
         "model": "Cloudflare Clef-omni",
@@ -101448,7 +101460,10 @@
         "error_detail": null,
         "request_attempts": null,
         "elapsed_seconds": null,
-        "queue_wait_seconds": null
+        "queue_wait_seconds": null,
+        "points": 0,
+        "outcome_correct": false,
+        "exact_score_correct": false
       }
     ],
     "pool_round": 1,
@@ -102587,6 +102602,135 @@
       "group_key": "2026-12-09T20:00",
       "group_size": 1,
       "message_id": 167
+    },
+    "actual": {
+      "home": 2,
+      "away": 1,
+      "status": "FINISHED",
+      "scope": "REGULAR_90",
+      "updated_at": "2026-12-09T22:05:50.280333+00:00"
+    },
+    "consensus_points": 0,
+    "consensus_winner_applicable": true,
+    "consensus_score_applicable": false,
+    "consensus_outcome_correct": false,
+    "consensus_exact_score_correct": false,
+    "outcome_correct": false,
+    "exact_score_correct": false,
+    "grading_version": "4:kicktipp-8-6-4-0:REGULAR",
+    "post_match_analysis": {
+      "version": "4:kicktipp-8-6-4-0:REGULAR",
+      "features": {
+        "official_xi": true,
+        "research_available": false,
+        "home_form": true,
+        "away_form": true,
+        "standings": true
+      },
+      "models": [
+        {
+          "model": "Gemini 3.5 Flash-Lite",
+          "available": true,
+          "points": 0,
+          "exact": false,
+          "outcome_correct": false,
+          "goal_error": 2,
+          "home_bias": -1,
+          "away_bias": 1,
+          "factors_used": [
+            "form",
+            "standings",
+            "official_xi",
+            "research"
+          ],
+          "pre_match_reasons": [
+            "Inter son dönemde yüksek gol formuna sahip.",
+            "Puan durumunda iki takım da yakın konumda.",
+            "İnter'in deplasman hücum gücü etkili görünüyor.",
+            "Açıklanan ilk 11'ler dengeli bir mücadele vadediyor."
+          ]
+        },
+        {
+          "model": "Groq Qwen 3.8 27B",
+          "available": true,
+          "points": 0,
+          "exact": false,
+          "outcome_correct": false,
+          "goal_error": 2,
+          "home_bias": -1,
+          "away_bias": 1,
+          "factors_used": [
+            "form",
+            "official_xi",
+            "standings"
+          ],
+          "pre_match_reasons": [
+            "Inter'in son 5 maçta 3.2 gol ortalaması Dortmund'un 1.2'sine göre belirgin üstünlük",
+            "Inter'in evinde 8 gol atıp 0 yemesi, deplasman gol yeme riskini düşürüyor",
+            "Dortmund'un evinde 1.5 gol atıp 1.5 yemesi, Inter'in hücum gücüyle eşleşince dezavantaj",
+            "Resmi kadrolarda Inter'in Barella, Thuram ve Lautaro üçlüsüyle daha derin hücum hattı"
+          ]
+        },
+        {
+          "model": "Cohere Command A+",
+          "available": true,
+          "points": 0,
+          "exact": false,
+          "outcome_correct": false,
+          "goal_error": 2,
+          "home_bias": 0,
+          "away_bias": 2,
+          "factors_used": [
+            "form",
+            "official_xi"
+          ],
+          "pre_match_reasons": [
+            "Inter son 5 maçta maç başına 3.2 gol attı ve deplasmanlarda yüksek skorlı beraberlikler yaşadı",
+            "Dortmund evinde son 2 maçta 3 gol attı ve 3 gol yedi, ortalamalar düşük skora işaret ediyor",
+            "Her iki takımın da güçlü hücum oyuncuları ile gol üretmesi bekleniyor"
+          ]
+        },
+        {
+          "model": "Groq GPT-OSS 120B",
+          "available": true,
+          "points": 0,
+          "exact": false,
+          "outcome_correct": false,
+          "goal_error": 1,
+          "home_bias": 0,
+          "away_bias": 1,
+          "factors_used": [
+            "form",
+            "official_xi",
+            "standings"
+          ],
+          "pre_match_reasons": [
+            "Dortmund son 5 maçta savunma güçlü",
+            "Inter son 5 maçta gol üretimi yüksek",
+            "Her iki takım da ev/deplasmanda dengeli performans gösterdi",
+            "İki takımın resmi ilk 11'i gol bekletiyor"
+          ]
+        },
+        {
+          "model": "Cloudflare Clef-omni",
+          "available": true,
+          "points": 0,
+          "exact": false,
+          "outcome_correct": false,
+          "goal_error": 3,
+          "home_bias": -1,
+          "away_bias": 2,
+          "factors_used": [
+            "form"
+          ],
+          "pre_match_reasons": [
+            "Cloudflare Clef-omni structured pre-match decision"
+          ]
+        }
+      ],
+      "policy": "balanced_v1",
+      "evidence_hash": "778ee9e8d77d21641eea220f8a30d685437c89279657298982327aea5c7a2d61",
+      "interpretation": "Birlikte görülme ölçümüdür; veri etkisinin nedensel kanıtı değildir."
     }
   },
   "575290": {
@@ -102643,7 +102787,10 @@
         "error_detail": null,
         "request_attempts": null,
         "elapsed_seconds": null,
-        "queue_wait_seconds": null
+        "queue_wait_seconds": null,
+        "points": 0,
+        "outcome_correct": false,
+        "exact_score_correct": false
       },
       {
         "model": "Groq Qwen 3.8 27B",
@@ -102681,7 +102828,10 @@
         "error_detail": null,
         "request_attempts": 1,
         "elapsed_seconds": 1.496,
-        "queue_wait_seconds": 0.0
+        "queue_wait_seconds": 0.0,
+        "points": 0,
+        "outcome_correct": false,
+        "exact_score_correct": false
       },
       {
         "model": "Cohere Command A+",
@@ -102718,7 +102868,10 @@
         "error_detail": null,
         "request_attempts": 1,
         "elapsed_seconds": 7.853,
-        "queue_wait_seconds": null
+        "queue_wait_seconds": null,
+        "points": 0,
+        "outcome_correct": false,
+        "exact_score_correct": false
       },
       {
         "model": "Groq GPT-OSS 120B",
@@ -102756,7 +102909,10 @@
         "error_detail": null,
         "request_attempts": 1,
         "elapsed_seconds": 2.561,
-        "queue_wait_seconds": 1.496
+        "queue_wait_seconds": 1.496,
+        "points": 6,
+        "outcome_correct": true,
+        "exact_score_correct": false
       },
       {
         "model": "Cloudflare Clef-omni",
@@ -102789,7 +102945,10 @@
         "error_detail": null,
         "request_attempts": null,
         "elapsed_seconds": null,
-        "queue_wait_seconds": null
+        "queue_wait_seconds": null,
+        "points": 8,
+        "outcome_correct": true,
+        "exact_score_correct": true
       }
     ],
     "pool_round": 1,
@@ -103971,6 +104130,136 @@
       "group_key": "2026-12-09T20:00",
       "group_size": 2,
       "message_id": 164
+    },
+    "actual": {
+      "home": 1,
+      "away": 1,
+      "status": "FINISHED",
+      "scope": "REGULAR_90",
+      "updated_at": "2026-12-09T22:05:50.280654+00:00"
+    },
+    "consensus_points": null,
+    "consensus_winner_applicable": false,
+    "consensus_score_applicable": false,
+    "consensus_outcome_correct": false,
+    "consensus_exact_score_correct": false,
+    "outcome_correct": false,
+    "exact_score_correct": false,
+    "grading_version": "4:kicktipp-8-6-4-0:REGULAR",
+    "post_match_analysis": {
+      "version": "4:kicktipp-8-6-4-0:REGULAR",
+      "features": {
+        "official_xi": true,
+        "research_available": false,
+        "home_form": true,
+        "away_form": true,
+        "standings": true
+      },
+      "models": [
+        {
+          "model": "Gemini 3.5 Flash-Lite",
+          "available": true,
+          "points": 0,
+          "exact": false,
+          "outcome_correct": false,
+          "goal_error": 1,
+          "home_bias": 0,
+          "away_bias": 1,
+          "factors_used": [
+            "form",
+            "standings",
+            "official_xi",
+            "research"
+          ],
+          "pre_match_reasons": [
+            "Atlético Madrid Şampiyonlar Ligi puan tablosunda daha avantajlı konumda.",
+            "PSV son 5 maçında savunmada maç başına 1.80 gol yedi.",
+            "Julián Álvarez ve Álex Baena gibi hücum ayakları deplasmanda etkili.",
+            "Atletico'nun tecrübeli kadrosu bu kritik deplasmanda skoru koruyabilir."
+          ]
+        },
+        {
+          "model": "Groq Qwen 3.8 27B",
+          "available": true,
+          "points": 0,
+          "exact": false,
+          "outcome_correct": false,
+          "goal_error": 1,
+          "home_bias": 0,
+          "away_bias": 1,
+          "factors_used": [
+            "form",
+            "official_xi",
+            "standings"
+          ],
+          "pre_match_reasons": [
+            "PSV, Real Madrid'e 5-1 yenilerek Avrupa'da savunma zafiyetini gösterdi.",
+            "Atletico Madrid, deplasman maçlarında daha dengeli ve gol yemeden kazanma eğiliminde.",
+            "Julián Álvarez ve Koke gibi deneyimli isimler, PSV'nin savunma hatasını cezalandırabilir.",
+            "PSV'nin evindeki tek galibiyet düşük seviyeli rakibe karşı gelmiştir."
+          ]
+        },
+        {
+          "model": "Cohere Command A+",
+          "available": true,
+          "points": 0,
+          "exact": false,
+          "outcome_correct": false,
+          "goal_error": 1,
+          "home_bias": 1,
+          "away_bias": 0,
+          "factors_used": [
+            "form",
+            "official_xi"
+          ],
+          "pre_match_reasons": [
+            "PSV son 5 maçta güçlü ev performansı sergiledi",
+            "Atlético de Madrid deplasmanında gol üretir ancak savunma açıklar gösterdi",
+            "PSV'nin tam kadro ve yüksek motivasyonu var",
+            "Her iki takımın da yüksek gol ortalamaları maçın bol golle bitmesine neden olur"
+          ]
+        },
+        {
+          "model": "Groq GPT-OSS 120B",
+          "available": true,
+          "points": 6,
+          "exact": false,
+          "outcome_correct": true,
+          "goal_error": 2,
+          "home_bias": 1,
+          "away_bias": 1,
+          "factors_used": [
+            "form",
+            "official_xi",
+            "standings"
+          ],
+          "pre_match_reasons": [
+            "Her iki takım da son 5 maçta yüksek gol ortalaması gösterdi",
+            "PSV evinde 4-0 galibiyet, Atletico deplasmanda 5-6 kayıp sonrası savunma kırılgan",
+            "İki takım da Avrupa seviyesinde rakiplerle mücadele ediyor, kalite farkı az",
+            "Resmi ilk 11'lerde forvetler aktif, gol üretimi bekleniyor"
+          ]
+        },
+        {
+          "model": "Cloudflare Clef-omni",
+          "available": true,
+          "points": 8,
+          "exact": true,
+          "outcome_correct": true,
+          "goal_error": 0,
+          "home_bias": 0,
+          "away_bias": 0,
+          "factors_used": [
+            "form"
+          ],
+          "pre_match_reasons": [
+            "Cloudflare Clef-omni structured pre-match decision"
+          ]
+        }
+      ],
+      "policy": "balanced_v1",
+      "evidence_hash": "3cb89124bef2e1478242223b3c05be52a93ed08b56e7d96e737a25df697bcfcb",
+      "interpretation": "Birlikte görülme ölçümüdür; veri etkisinin nedensel kanıtı değildir."
     }
   },
   "575295": {
