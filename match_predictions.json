@@ -100918,15 +100918,38 @@
       },
       {
         "model": "Cohere Command A+",
-        "success": false,
-        "result": null,
-        "error": "RESPONSE_TRUNCATED",
-        "retry_after": "2026-12-09T19:16:36.787878+00:00",
-        "error_stage": "REQUEST",
+        "success": true,
+        "result": {
+          "home_team": "Borussia Dortmund",
+          "away_team": "FC Internazionale Milano",
+          "outcome": "AWAY",
+          "score": "2-3",
+          "confidence": 0,
+          "reasons": [
+            "Inter son 5 maçta maç başına 3.2 gol attı ve deplasmanlarda yüksek skorlı beraberlikler yaşadı",
+            "Dortmund evinde son 2 maçta 3 gol attı ve 3 gol yedi, ortalamalar düşük skora işaret ediyor",
+            "Her iki takımın da güçlü hücum oyuncuları ile gol üretmesi bekleniyor"
+          ],
+          "short_reason": "Inter hücumu Dortmund savunmasını aşar",
+          "score_candidates": [
+            "2-3",
+            "1-2",
+            "3-2"
+          ],
+          "change_vs_previous": "None",
+          "factors_used": [
+            "form",
+            "official_xi"
+          ],
+          "model_id": "command-a-plus-05-2026"
+        },
+        "error": null,
+        "retry_after": null,
+        "error_stage": null,
         "http_status": null,
         "error_detail": null,
-        "request_attempts": 2,
-        "elapsed_seconds": 36.394,
+        "request_attempts": 1,
+        "elapsed_seconds": 11.822,
         "queue_wait_seconds": null
       },
       {
@@ -101848,16 +101871,16 @@
     },
     "prompt_version": 4,
     "total_ai": 5,
-    "prediction_complete": false,
+    "prediction_complete": true,
     "consensus_min_successful": 3,
     "prediction_kind": "AI",
     "consensus": {
       "min_successful": 3,
-      "successful_ai": 4,
+      "successful_ai": 5,
       "total_ai": 5,
       "outcome": "AWAY",
-      "outcome_votes": 3,
-      "outcome_share": 75,
+      "outcome_votes": 4,
+      "outcome_share": 80,
       "score": null,
       "score_votes": 0,
       "score_share": 0,
@@ -101865,16 +101888,17 @@
       "score_consensus": false,
       "consensus_mode": "OUTCOME_COMMON_SCORE_SPLIT",
       "top_outcome": "AWAY",
-      "top_outcome_votes": 3,
+      "top_outcome_votes": 4,
       "top_score": "1-2",
       "top_score_votes": 2,
-      "average_subjective_confidence": 48,
+      "average_subjective_confidence": 38,
       "all_outcomes": {
-        "AWAY": 3,
+        "AWAY": 4,
         "DRAW": 1
       },
       "all_scores": {
         "1-2": 2,
+        "2-3": 1,
         "2-2": 1,
         "1-3": 1
       },
@@ -101894,12 +101918,7 @@
         ]
       },
       "disagreement": true,
-      "failed_ai": [
-        {
-          "model": "Cohere Command A+",
-          "error": "RESPONSE_TRUNCATED"
-        }
-      ]
+      "failed_ai": []
     },
     "prediction_created_at": "2026-12-09T19:02:11.564680+00:00",
     "experimental_predictions": {
@@ -101972,11 +101991,11 @@
     "prediction_mode": "OUTCOME_COMMON_SCORE_SPLIT",
     "published_consensus": {
       "min_successful": 3,
-      "successful_ai": 4,
+      "successful_ai": 5,
       "total_ai": 5,
       "outcome": "AWAY",
-      "outcome_votes": 3,
-      "outcome_share": 75,
+      "outcome_votes": 4,
+      "outcome_share": 80,
       "score": null,
       "score_votes": 0,
       "score_share": 0,
@@ -101984,16 +102003,17 @@
       "score_consensus": false,
       "consensus_mode": "OUTCOME_COMMON_SCORE_SPLIT",
       "top_outcome": "AWAY",
-      "top_outcome_votes": 3,
+      "top_outcome_votes": 4,
       "top_score": "1-2",
       "top_score_votes": 2,
-      "average_subjective_confidence": 48,
+      "average_subjective_confidence": 38,
       "all_outcomes": {
-        "AWAY": 3,
+        "AWAY": 4,
         "DRAW": 1
       },
       "all_scores": {
         "1-2": 2,
+        "2-3": 1,
         "2-2": 1,
         "1-3": 1
       },
@@ -102013,12 +102033,7 @@
         ]
       },
       "disagreement": true,
-      "failed_ai": [
-        {
-          "model": "Cohere Command A+",
-          "error": "RESPONSE_TRUNCATED"
-        }
-      ]
+      "failed_ai": []
     },
     "message_format_version": 4,
     "prediction_table": {
@@ -102035,8 +102050,8 @@
         "Borussia Dortmund – FC Internazionale Milano",
         "23:00 TSİ",
         "✅ Resmî 11",
-        "4/5",
-        "FC Internazionale Milano · 3/4",
+        "5/5",
+        "FC Internazionale Milano · 4/5",
         "Yok"
       ],
       "headers": [
@@ -102048,25 +102063,39 @@
         [
           "Gem 3.5L, Qwen",
           "1–2",
-          "2/4"
+          "2/5"
+        ],
+        [
+          "Cohere",
+          "2–3",
+          "1/5"
         ],
         [
           "GPT-OSS",
           "2–2",
-          "1/4"
+          "1/5"
         ],
         [
           "Clef",
           "1–3",
-          "1/4"
+          "1/5"
         ]
       ],
-      "note": "⚠️ GEÇİCİ ORTAK KARAR: FC Internazionale Milano (3/4 geçerli oy); toplam 4/5 AL yanıtladı. Eksik AL tahminleri yeniden denenecek."
+      "note": ""
     },
-    "prediction_text": "⚽ Maç | 🕒 Saat | 📋 Durum | 🤖 Başarılı Tahmin Üreten AL | 🏆 Ortak tahmin | 🎯 Ortak skor\nBorussia Dortmund – FC Internazionale Milano | 23:00 TSİ | ✅ Resmî 11 | 4/5 | FC Internazionale Milano · 3/4 | Yok\n\n🤖 AI Modelleri | 🎯 Skor | Oy\nGem 3.5L, Qwen | 1–2 | 2/4\nGPT-OSS | 2–2 | 1/4\nClef | 1–3 | 1/4\n\n⚠️ GEÇİCİ ORTAK KARAR: FC Internazionale Milano (3/4 geçerli oy); toplam 4/5 AL yanıtladı. Eksik AL tahminleri yeniden denenecek.",
+    "prediction_text": "⚽ Maç | 🕒 Saat | 📋 Durum | 🤖 Başarılı Tahmin Üreten AL | 🏆 Ortak tahmin | 🎯 Ortak skor\nBorussia Dortmund – FC Internazionale Milano | 23:00 TSİ | ✅ Resmî 11 | 5/5 | FC Internazionale Milano · 4/5 | Yok\n\n🤖 AI Modelleri | 🎯 Skor | Oy\nGem 3.5L, Qwen | 1–2 | 2/5\nCohere | 2–3 | 1/5\nGPT-OSS | 2–2 | 1/5\nClef | 1–3 | 1/5",
     "prediction_ready": true,
-    "consensus_status": "PROVISIONAL",
-    "image_required": true
+    "consensus_status": "FINAL",
+    "image_required": true,
+    "photo_delivery": {
+      "status": "SENDING",
+      "mode": "group",
+      "attempted_at": "2026-12-09T19:21:17.622402+00:00",
+      "first_attempt_at": "2026-12-09T19:21:17.622393+00:00",
+      "attempt_count": 1,
+      "group_key": "2026-12-09T20:00",
+      "group_size": 1
+    }
   },
   "575290": {
     "schema_version": 3,
@@ -104984,7 +105013,7 @@
     },
     "context_prepared_at": "2026-12-09T18:32:01.051709+00:00",
     "context_ready": true,
-    "xi_checked_at": "2026-12-09T19:15:53.946579+00:00"
+    "xi_checked_at": "2026-12-09T19:20:57.135199+00:00"
   },
   "575322": {
     "schema_version": 3,
