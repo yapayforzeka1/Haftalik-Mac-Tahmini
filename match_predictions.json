@@ -97223,7 +97223,10 @@
         "error_detail": null,
         "request_attempts": null,
         "elapsed_seconds": null,
-        "queue_wait_seconds": null
+        "queue_wait_seconds": null,
+        "points": 0,
+        "outcome_correct": false,
+        "exact_score_correct": false
       },
       {
         "model": "Groq Qwen 3.8 27B",
@@ -97260,7 +97263,10 @@
         "error_detail": null,
         "request_attempts": 1,
         "elapsed_seconds": 1.734,
-        "queue_wait_seconds": 0.0
+        "queue_wait_seconds": 0.0,
+        "points": 0,
+        "outcome_correct": false,
+        "exact_score_correct": false
       },
       {
         "model": "Cohere Command A+",
@@ -97296,7 +97302,10 @@
         "error_detail": null,
         "request_attempts": 1,
         "elapsed_seconds": 8.053,
-        "queue_wait_seconds": null
+        "queue_wait_seconds": null,
+        "points": 0,
+        "outcome_correct": false,
+        "exact_score_correct": false
       },
       {
         "model": "Groq GPT-OSS 120B",
@@ -97333,7 +97342,10 @@
         "error_detail": null,
         "request_attempts": 1,
         "elapsed_seconds": 0.939,
-        "queue_wait_seconds": 1.734
+        "queue_wait_seconds": 1.734,
+        "points": 6,
+        "outcome_correct": true,
+        "exact_score_correct": false
       },
       {
         "model": "Cloudflare Clef-omni",
@@ -97366,7 +97378,10 @@
         "error_detail": null,
         "request_attempts": null,
         "elapsed_seconds": null,
-        "queue_wait_seconds": null
+        "queue_wait_seconds": null,
+        "points": 6,
+        "outcome_correct": true,
+        "exact_score_correct": false
       }
     ],
     "pool_round": 1,
@@ -98189,6 +98204,131 @@
       "group_key": "2026-12-09T17:45",
       "group_size": 1,
       "message_id": 163
+    },
+    "actual": {
+      "home": 0,
+      "away": 0,
+      "status": "FINISHED",
+      "scope": "REGULAR_90",
+      "updated_at": "2026-12-09T19:50:51.481399+00:00"
+    },
+    "consensus_points": 0,
+    "consensus_winner_applicable": true,
+    "consensus_score_applicable": false,
+    "consensus_outcome_correct": false,
+    "consensus_exact_score_correct": false,
+    "outcome_correct": false,
+    "exact_score_correct": false,
+    "grading_version": "4:kicktipp-8-6-4-0:REGULAR",
+    "post_match_analysis": {
+      "version": "4:kicktipp-8-6-4-0:REGULAR",
+      "features": {
+        "official_xi": false,
+        "research_available": false,
+        "home_form": true,
+        "away_form": true,
+        "standings": true
+      },
+      "models": [
+        {
+          "model": "Gemini 3.5 Flash-Lite",
+          "available": true,
+          "points": 0,
+          "exact": false,
+          "outcome_correct": false,
+          "goal_error": 3,
+          "home_bias": 2,
+          "away_bias": 1,
+          "factors_used": [
+            "form",
+            "standings"
+          ],
+          "pre_match_reasons": [
+            "Real Betis son 5 maçta skorer bir grafik sergiledi.",
+            "Como 1907 deplasmanda zorlanıyor ve gol bulmakta zorlandı.",
+            "Puan durumunda iki takım da 12 puana sahip.",
+            "Ev sahibi takım saha avantajı ile bir adım önde."
+          ]
+        },
+        {
+          "model": "Groq Qwen 3.8 27B",
+          "available": true,
+          "points": 0,
+          "exact": false,
+          "outcome_correct": false,
+          "goal_error": 3,
+          "home_bias": 2,
+          "away_bias": 1,
+          "factors_used": [
+            "form",
+            "standings"
+          ],
+          "pre_match_reasons": [
+            "Betis'in evindeki gol yeme eğilimi ve Como'nun deplasmandaki kırılganlığı",
+            "Como'nun evindeki savunma başarısının deplasmanda işe yaramaması",
+            "Betis'in son maçlardaki yüksek gol üretimi (2.2 maç başı)",
+            "Her iki takımın da Avrupa'da orta sıralarda olması motivasyon farkını azaltıyor"
+          ]
+        },
+        {
+          "model": "Cohere Command A+",
+          "available": true,
+          "points": 0,
+          "exact": false,
+          "outcome_correct": false,
+          "goal_error": 2,
+          "home_bias": 2,
+          "away_bias": 0,
+          "factors_used": [
+            "form"
+          ],
+          "pre_match_reasons": [
+            "Betis son 5 maçta maç başına 2.2 gol attı",
+            "Como son 2 deplasman maçında 0 gol attı",
+            "Ev sahibi avantajı Betis'in hücumunu artırıyor",
+            "Como deplasmanlarda maç başına 2 gol yedi"
+          ]
+        },
+        {
+          "model": "Groq GPT-OSS 120B",
+          "available": true,
+          "points": 6,
+          "exact": false,
+          "outcome_correct": true,
+          "goal_error": 2,
+          "home_bias": 1,
+          "away_bias": 1,
+          "factors_used": [
+            "form",
+            "standings"
+          ],
+          "pre_match_reasons": [
+            "Her iki takım da son 5 maçta dengeli gol dengesi",
+            "Ev sahibi evinde gol atamıyor, 0-1 son maç",
+            "Deplasman evinde gol yemiş, 0-2 son maç",
+            "İki takım da puan ve pozisyon açısından eşit"
+          ]
+        },
+        {
+          "model": "Cloudflare Clef-omni",
+          "available": true,
+          "points": 6,
+          "exact": false,
+          "outcome_correct": true,
+          "goal_error": 2,
+          "home_bias": 1,
+          "away_bias": 1,
+          "factors_used": [
+            "form"
+          ],
+          "pre_match_reasons": [
+            "Cloudflare Clef-omni structured pre-match decision"
+          ]
+        }
+      ],
+      "policy": "balanced_v1",
+      "evidence_hash": "1ef9de742ec1809ac5cc6fca7e887496d01dc1571d321dd7c134237874ac52c9",
+      "interpretation": "Birlikte görülme ölçümüdür; veri etkisinin nedensel kanıtı değildir."
     }
   },
   "575423": {
