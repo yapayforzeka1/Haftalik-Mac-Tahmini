@@ -10,6 +10,7 @@ from data_provider import (
     BASE_URL,
     FootballDataClient,
     FootballDataError,
+    UEFAClient,
     APIFootballClient,
     FotMobClient,
     ESPNClient,
@@ -392,6 +393,21 @@ def official_xi(football, match):
     match_id = str(match.get("id", "unknown"))
     kickoff = datetime.fromisoformat(match["utcDate"].replace("Z", "+00:00"))
     combined = merge_official_xi(None, None)
+
+    try:
+        xi = UEFAClient(
+            cache=getattr(football, "cache", None),
+            save=getattr(football, "save", None),
+        ).get_match_official_xi(home, away, kickoff)
+        combined = merge_official_xi(combined, xi)
+        if combined["status"] == "ANNOUNCED":
+            print(f"XI_SOURCE | {match_id} | source=UEFA | status=ANNOUNCED", flush=True)
+            return combined
+        state = "PARTIAL" if combined["status"] == "PARTIAL" else "NOT_AVAILABLE"
+        print(f"XI_SOURCE | {match_id} | source=UEFA | status={state} | reason=NO_COMPLETE_VERIFIED_XI", flush=True)
+    except Exception as exc:
+        detail = _safe_source_error(exc)
+        print(f"XI_SOURCE | {match_id} | source=UEFA | status=ERROR | type={type(exc).__name__} | reason={detail or 'UNSPECIFIED'}", flush=True)
 
     try:
         details = football.get_match_details(match["id"])

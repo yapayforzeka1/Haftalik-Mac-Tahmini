@@ -1057,6 +1057,19 @@ def main():
                 break
             key = str(match['id'])
             r = predictions.setdefault(key, new_record(match, state, test_mode))
+            # Start official XI checks at T-75, before score-generation begins.
+            # The externally triggered five-minute runs repeat this check; the
+            # shared 240-second guard prevents duplicate provider calls later
+            # in the same run when the fixture enters the T-60 prediction window.
+            remaining = minutes_left(match)
+            if 30 < remaining <= 75 and not r.get('inputs_frozen') and not r.get('final_sent'):
+                try:
+                    refresh_lineups(
+                        r, r.setdefault('context', {}), match, football, save, remaining,
+                    )
+                except Exception as exc:
+                    r['xi_last_error'] = safe_error(exc)
+                    save()
             if r.get('context_ready') or r.get('final_sent') or r.get('prediction_ready'):
                 continue
             # Do not repeatedly call an unavailable API every five minutes.

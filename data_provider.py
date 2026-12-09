@@ -20,6 +20,9 @@ FOTMOB_REQUEST_TIMEOUT = 12
 ESPN_BASE_URL = "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions"
 ESPN_REQUEST_TIMEOUT = 12
 _ESPN_SCOREBOARD_CACHE: dict[str, tuple[float, list[dict[str, Any]]]] = {}
+UEFA_BASE_URL = "https://match.uefa.com/v5"
+UEFA_REQUEST_TIMEOUT = 10
+UEFA_CL_COMPETITION_ID = 3
 
 
 class FootballDataError(RuntimeError):
@@ -414,6 +417,173 @@ class FotMobClient:
 
 class ESPNError(RuntimeError):
     pass
+
+
+class UEFAError(RuntimeError):
+    pass
+
+
+class UEFAClient:
+    """Official UEFA match-center lineup lookup using its public web endpoint."""
+
+    def __init__(self, cache: dict[str, Any] | None = None, save=None) -> None:
+        self.cache = cache if isinstance(cache, dict) else {}
+        self.save = save
+
+    def _get(self, path: str, params: dict[str, Any] | None = None) -> Any:
+        response = requests.get(
+            f"{UEFA_BASE_URL}{path}",
+            params=params or {},
+            headers={"User-Agent": "Mozilla/5.0 (compatible; CLTahmin/2026)",
+                     "Accept": "application/json"},
+            timeout=UEFA_REQUEST_TIMEOUT,
+        )
+        if response.status_code != 200:
+            raise UEFAError(f"UEFA HTTP hatası ({response.status_code}), endpoint={path}.")
+        try:
+            return response.json()
+        except ValueError as error:
+            raise UEFAError(f"UEFA JSON yanıtı okunamadı, endpoint={path}.") from error
+
+    @staticmethod
+    def _team_name(team: Any) -> str:
+        if not isinstance(team, dict):
+            return ""
+        if team.get("internationalName"):
+            return str(team["internationalName"])
+        translations = team.get("translations")
+        if isinstance(translations, dict):
+            for key in ("displayName", "displayOfficialName"):
+                names = translations.get(key)
+                if isinstance(names, dict):
+                    for language in ("EN", "GB", "US"):
+                        if names.get(language):
+                            return str(names[language])
+                    if names:
+                        return str(next(iter(names.values())))
+        return str(team.get("teamCode") or "")
+
+    @staticmethod
+    def _kickoff(match: dict[str, Any]) -> datetime | None:
+        time_data = match.get("kickOffTime")
+        if not isinstance(time_data, dict):
+            return None
+        value = time_data.get("dateTime")
+        try:
+            if value:
+                parsed = datetime.fromisoformat(str(value).replace("Z", "+00:00"))
+                if parsed.tzinfo is not None:
+                    return parsed.astimezone(timezone.utc)
+            date = time_data.get("date")
+            offset = time_data.get("utcOffsetInHours")
+            if date and offset is not None:
+                from datetime import timedelta
+                local = datetime.fromisoformat(str(date))
+                return (local - timedelta(hours=float(offset))).replace(tzinfo=timezone.utc)
+        except (TypeError, ValueError, OverflowError):
+            return None
+        return None
+
+    def _season_matches(self, season_year: int) -> list[dict[str, Any]]:
+        key = f"uefa_cl_matches_{season_year}"
+        now = time.time()
+        entry = self.cache.get(key)
+        cached_matches = (entry.get("data") or {}).get("matches") if isinstance(entry, dict) else None
+        if isinstance(entry, dict) and isinstance(entry.get("at"), (int, float)) \
+                and isinstance(cached_matches, list) and 0 <= now - entry["at"] < 900:
+            return cached_matches
+
+        matches: list[dict[str, Any]] = []
+        page_size = 100
+        for offset in range(0, 1000, page_size):
+            data = self._get("/matches", params={
+                "competitionId": str(UEFA_CL_COMPETITION_ID),
+                "seasonYear": str(season_year),
+                "limit": str(page_size),
+                "offset": str(offset),
+            })
+            page = data.get("matches") if isinstance(data, dict) else data
+            if not isinstance(page, list):
+                raise UEFAError("UEFA maç listesi şeması geçersiz, endpoint=/matches.")
+            matches.extend(item for item in page if isinstance(item, dict))
+            if len(page) < page_size:
+                break
+        self.cache[key] = {"at": now, "data": {"matches": matches}}
+        if callable(self.save):
+            self.save()
+        return matches
+
+    def find_match(self, home_team: str, away_team: str, kickoff_utc: datetime) -> dict[str, Any] | None:
+        if kickoff_utc.tzinfo is None:
+            kickoff_utc = kickoff_utc.replace(tzinfo=timezone.utc)
+        kickoff_utc = kickoff_utc.astimezone(timezone.utc)
+        season_year = kickoff_utc.year if kickoff_utc.month >= 7 else kickoff_utc.year - 1
+        candidates = []
+        for match in self._season_matches(season_year):
+            home = match.get("homeTeam")
+            away = match.get("awayTeam")
+            if not isinstance(home, dict) or not isinstance(away, dict):
+                continue
+            if not (_team_names_match(home_team, self._team_name(home))
+                    and _team_names_match(away_team, self._team_name(away))):
+                continue
+            event_time = self._kickoff(match)
+            if event_time is None:
+                continue
+            difference = abs((event_time - kickoff_utc).total_seconds())
+            if difference <= 90 * 60 and match.get("id"):
+                candidates.append((difference, match))
+        return min(candidates, key=lambda item: item[0])[1] if candidates else None
+
+    @staticmethod
+    def _players(team_lineup: Any) -> list[dict[str, Any]]:
+        if not isinstance(team_lineup, dict) or not isinstance(team_lineup.get("field"), list):
+            return []
+        players = []
+        for entry in team_lineup["field"]:
+            if not isinstance(entry, dict):
+                continue
+            player = entry.get("player") if isinstance(entry.get("player"), dict) else {}
+            name = str(player.get("internationalName") or "").strip()
+            if not name:
+                translations = player.get("translations")
+                names = translations.get("name") if isinstance(translations, dict) else None
+                if isinstance(names, dict):
+                    name = str(names.get("EN") or next(iter(names.values()), "")).strip()
+            if not name:
+                continue
+            players.append({
+                "id": player.get("id"),
+                "name": name,
+                "number": entry.get("jerseyNumber"),
+                "pos": player.get("fieldPosition"),
+            })
+        if len(players) != 11 or len({player["name"].casefold() for player in players}) != 11:
+            return []
+        return players
+
+    def get_match_official_xi(self, home_team: str, away_team: str,
+                              kickoff_utc: datetime) -> dict[str, Any] | None:
+        match = self.find_match(home_team, away_team, kickoff_utc)
+        if not match:
+            return None
+        match_id = str(match["id"])
+        data = self._get(f"/matches/{match_id}/lineups")
+        if not isinstance(data, dict) or data.get("lineupStatus") not in {
+            "AVAILABLE", "TACTICAL_AVAILABLE",
+        }:
+            return None
+        home = self._players(data.get("homeTeam"))
+        away = self._players(data.get("awayTeam"))
+        if not home and not away:
+            return None
+        return {
+            "status": "ANNOUNCED" if len(home) == len(away) == 11 else "PARTIAL",
+            "home": home,
+            "away": away,
+            "source": "UEFA",
+            "match_id": match_id,
+        }
 
 
 class ESPNClient:
