@@ -104872,8 +104872,192 @@
     "score_scope": "REGULAR_90",
     "learning_policy": "balanced_v1",
     "policy_revision": 0,
-    "ai_votes": [],
-    "pool_round": 0,
+    "ai_votes": [
+      {
+        "model": "Gemini 3.5 Flash-Lite",
+        "success": true,
+        "result": {
+          "home_team": "Racing Club de Lens",
+          "away_team": "FK Bodø/Glimt",
+          "outcome": "AWAY",
+          "score": "1-2",
+          "confidence": 0,
+          "reasons": [
+            "Bodø/Glimt Şampiyonlar Ligi'nde daha istikrarlı bir performans sergiledi.",
+            "Lens kendi sahasında son dönemde savunma zaafları yaşadı.",
+            "Puan durumunda Bodø/Glimt rakibinin önünde yer alıyor.",
+            "İki takımın son maçlarındaki gol trendleri dengeli bir mücadeleye işaret ediyor."
+          ],
+          "short_reason": "Bodø/Glimt formda ve daha avantajlı.",
+          "score_candidates": [
+            "1-2",
+            "1-1",
+            "0-1"
+          ],
+          "change_vs_previous": "İlk analiz",
+          "factors_used": [
+            "form",
+            "standings",
+            "research"
+          ],
+          "model_id": "gemini-3.5-flash-lite"
+        },
+        "error": null,
+        "retry_after": null,
+        "error_stage": null,
+        "http_status": null,
+        "error_detail": null,
+        "request_attempts": null,
+        "elapsed_seconds": null,
+        "queue_wait_seconds": null
+      },
+      {
+        "model": "Groq Qwen 3.8 27B",
+        "success": true,
+        "result": {
+          "home_team": "Racing Club de Lens",
+          "away_team": "FK Bodø/Glimt",
+          "outcome": "AWAY",
+          "score": "1-2",
+          "confidence": 45,
+          "reasons": [
+            "Lens evinde son 3 maçta galibiyet alamadı ve sadece 2 gol atabildi.",
+            "Bodø/Glimt deplasmanda Napoli'ye 3 gol atarak hücum potansiyelini gösterdi.",
+            "Champions League puan durumunda Bodø/Glimt (7 puan) Lens'ten (3 puan) daha iyi durumda.",
+            "Lens'in evindeki düşük gol ortalaması (0.67) ile Bodø'nun deplasman gol ortalaması (1.5) karşılaştırıldığında deplasman üstünlüğü öne çıkıyor."
+          ],
+          "short_reason": "Lens evinde kısır, Bodø deplasmanda golcü",
+          "score_candidates": [
+            "1-2",
+            "0-1",
+            "1-1"
+          ],
+          "change_vs_previous": "yok",
+          "factors_used": [
+            "form",
+            "standings"
+          ],
+          "model_id": "qwen/qwen3.8-27b"
+        },
+        "error": null,
+        "retry_after": null,
+        "error_stage": null,
+        "http_status": null,
+        "error_detail": null,
+        "request_attempts": 1,
+        "elapsed_seconds": 2.804,
+        "queue_wait_seconds": 0.0
+      },
+      {
+        "model": "Cohere Command A+",
+        "success": true,
+        "result": {
+          "home_team": "Racing Club de Lens",
+          "away_team": "FK Bodø/Glimt",
+          "outcome": "DRAW",
+          "score": "1-1",
+          "confidence": 65,
+          "reasons": [
+            "Lens ev sahibi maç başına 0,67 gol ortalaması",
+            "Bodø deplasman maç başına 4,5 gol yeme ortalaması",
+            "Her iki takımın genel gol ortalaması maç başına 1,8'in altında",
+            "Puan durumu eşit güç gösteriyor, beraberlik olası"
+          ],
+          "short_reason": "Ev sahibi üstün, beraberlik olası",
+          "score_candidates": [
+            "1-1",
+            "0-0",
+            "2-1"
+          ],
+          "change_vs_previous": "",
+          "factors_used": [
+            "form",
+            "standings"
+          ],
+          "model_id": "command-a-plus-05-2026"
+        },
+        "error": null,
+        "retry_after": null,
+        "error_stage": null,
+        "http_status": null,
+        "error_detail": null,
+        "request_attempts": 1,
+        "elapsed_seconds": 9.321,
+        "queue_wait_seconds": null
+      },
+      {
+        "model": "Groq GPT-OSS 120B",
+        "success": true,
+        "result": {
+          "home_team": "Racing Club de Lens",
+          "away_team": "FK Bodø/Glimt",
+          "outcome": "DRAW",
+          "score": "0-0",
+          "confidence": 55,
+          "reasons": [
+            "Her iki takım da son 5 maçta düşük gol ortalaması",
+            "Lens evinde savunma zayıf, ancak gol üretimi düşük",
+            "Bodø/Glimt deplasmanda gol bulmada zorlanıyor",
+            "Her iki takımın puan durumu ve pozisyonu düşük, motivasyon sınırlı"
+          ],
+          "short_reason": "İki takım da gol bulamıyor",
+          "score_candidates": [
+            "0-0",
+            "1-0",
+            "0-1"
+          ],
+          "change_vs_previous": "yok",
+          "factors_used": [
+            "form",
+            "standings",
+            "research"
+          ],
+          "model_id": "openai/gpt-oss-120b"
+        },
+        "error": null,
+        "retry_after": null,
+        "error_stage": null,
+        "http_status": null,
+        "error_detail": null,
+        "request_attempts": 1,
+        "elapsed_seconds": 1.06,
+        "queue_wait_seconds": 2.804
+      },
+      {
+        "model": "Cloudflare Clef-omni",
+        "success": true,
+        "result": {
+          "home_team": "Racing Club de Lens",
+          "away_team": "FK Bodø/Glimt",
+          "outcome": "DRAW",
+          "score": "0-0",
+          "confidence": 59,
+          "reasons": [
+            "Cloudflare Clef-omni structured pre-match decision"
+          ],
+          "short_reason": "Clef-omni maç öncesi verileri değerlendirdi.",
+          "score_candidates": [
+            "0-0",
+            "1-1",
+            "2-2"
+          ],
+          "change_vs_previous": "",
+          "factors_used": [
+            "form"
+          ],
+          "model_id": "@cf/cloudflare/clef-omni"
+        },
+        "error": null,
+        "retry_after": null,
+        "error_stage": null,
+        "http_status": null,
+        "error_detail": null,
+        "request_attempts": null,
+        "elapsed_seconds": null,
+        "queue_wait_seconds": null
+      }
+    ],
+    "pool_round": 1,
     "final_sent": false,
     "result_sent": false,
     "test_mode": false,
@@ -105074,11 +105258,561 @@
         "status": "NOT_ANNOUNCED",
         "home": [],
         "away": []
+      },
+      "source_predicted_xi": {},
+      "predicted_xi": {
+        "status": "PREDICTED",
+        "home": [],
+        "away": []
+      },
+      "lineup_availability": {
+        "home": "MISSING",
+        "away": "MISSING"
       }
     },
     "context_prepared_at": "2026-12-09T18:32:01.051709+00:00",
     "context_ready": true,
-    "xi_checked_at": "2026-12-09T19:25:57.774715+00:00"
+    "xi_checked_at": "2026-12-09T19:30:56.751323+00:00",
+    "xi_final_checked": true,
+    "probable_xi_checked_at": "2026-12-09T19:31:03.829257+00:00",
+    "research": {
+      "status": "STRUCTURED_ONLY",
+      "summary": "Yalnızca football-data.org API'den alınmış tamamlanan maç sonuçları ve kayıtlı puan durumuna dayalı yapılandırılmış karşılaştırma. Sakatlık/ceza, oyuncu uygunluğu ve güncel haberler doğrulanmış DEĞİL. Ev sahibi: son 5 maçta 8-9 gol dengesi. Deplasman: son 5 maçta 5-9 gol dengesi.",
+      "home": {
+        "form": "Son 5 doğrulanmış maç: L-W-L-D-L.",
+        "goals_trend": "Son 5 maç: 8 gol attı, 9 gol yedi; maç başına 1.60 attı / 1.80 yedi.",
+        "recent_fixtures": [
+          "2026-12-05 Le Havre AC: 0-1 (HOME)",
+          "2026-11-28 Angers SCO: 5-2 (AWAY)",
+          "2026-11-24 RB Leipzig: 1-3 (AWAY)",
+          "2026-11-21 Toulouse FC: 1-1 (HOME)",
+          "2026-11-08 Olympique de Marseille: 1-2 (HOME)"
+        ],
+        "home_away": "Son 3 ilgili saha maçı: 0W-1D-2L; 2 gol attı, 4 gol yedi."
+      },
+      "away": {
+        "form": "Son 5 doğrulanmış maç: W-D-L-W-L.",
+        "goals_trend": "Son 5 maç: 5 gol attı, 9 gol yedi; maç başına 1.00 attı / 1.80 yedi.",
+        "recent_fixtures": [
+          "2026-11-24 LASK Linz: 1-0 (HOME)",
+          "2026-11-03 Lille OSC: 0-0 (HOME)",
+          "2026-10-20 SSC Napoli: 3-4 (AWAY)",
+          "2026-10-14 Borussia Dortmund: 1-0 (HOME)",
+          "2026-09-10 FC Bayern München: 0-5 (AWAY)"
+        ],
+        "home_away": "Son 2 ilgili saha maçı: 0W-0D-2L; 3 gol attı, 9 gol yedi."
+      },
+      "comparison": "",
+      "league_context": {
+        "home": {
+          "scope": "Champions League standings",
+          "position": 35,
+          "points": 3,
+          "played": 5
+        },
+        "away": {
+          "scope": "Champions League standings",
+          "position": 25,
+          "points": 7,
+          "played": 5
+        }
+      },
+      "opponent_quality": {},
+      "fixture_congestion": {
+        "home": "Maç geçmişinin tüm turnuvaları kapsadığı doğrulanmadı; dinlenme süresi ve maç yoğunluğu bilinmiyor.",
+        "away": "Maç geçmişinin tüm turnuvaları kapsadığı doğrulanmadı; dinlenme süresi ve maç yoğunluğu bilinmiyor."
+      },
+      "motivation": {},
+      "rotation_risk": {},
+      "official_squad": {},
+      "official_xi": {
+        "status": "NOT_ANNOUNCED"
+      },
+      "news": [],
+      "conflicts": [
+        "Harici güncel haberler doğrulanamadı."
+      ],
+      "sources": [
+        "football-data.org API: tamamlanan maç sonuçları ve turnuva puan durumu"
+      ],
+      "research_confidence": "LOW",
+      "researched_at": "2026-12-09T19:31:04.588418+00:00",
+      "source_kind": "FOOTBALL_DATA_API",
+      "provider_warning": "STRUCTURED_RESEARCH_ONLY",
+      "verified_at": "2026-12-09T19:31:04.588435+00:00",
+      "source_refs": [
+        {
+          "team_id": 546,
+          "endpoint": "/v4/teams/546/matches",
+          "source": "football-data.org"
+        },
+        {
+          "team_id": 5721,
+          "endpoint": "/v4/teams/5721/matches",
+          "source": "football-data.org"
+        }
+      ],
+      "predicted_xi": {
+        "status": "PREDICTED",
+        "home": [],
+        "away": []
+      },
+      "score_drivers": [
+        "Ev sahibi: son 5 maçta 8-9 gol dengesi.",
+        "Deplasman: son 5 maçta 5-9 gol dengesi."
+      ]
+    },
+    "history": {
+      "policy": "balanced_v1",
+      "instruction": "Tam skor önceliklidir. Verileri dengeli tart; eksik veriyi uydurma.",
+      "historical_matches": 86,
+      "models": {
+        "Gemini 3.6 Flash": {
+          "opportunities": 62,
+          "available": 25,
+          "points": 90,
+          "exact": 3,
+          "outcome": 21,
+          "goal_error": 57,
+          "coverage_pct": 40.3,
+          "exact_pct": 12.0,
+          "outcome_pct": 84.0,
+          "avg_points": 3.6,
+          "mean_goal_error": 2.28
+        },
+        "Mistral Small Latest": {
+          "opportunities": 13,
+          "available": 0,
+          "points": 0,
+          "exact": 0,
+          "outcome": 0,
+          "goal_error": 0,
+          "coverage_pct": 0.0,
+          "exact_pct": null,
+          "outcome_pct": null,
+          "avg_points": null,
+          "mean_goal_error": null
+        },
+        "Groq Qwen 3.6 27B": {
+          "opportunities": 13,
+          "available": 13,
+          "points": 33,
+          "exact": 3,
+          "outcome": 9,
+          "goal_error": 20,
+          "coverage_pct": 100.0,
+          "exact_pct": 23.1,
+          "outcome_pct": 69.2,
+          "avg_points": 2.54,
+          "mean_goal_error": 1.54
+        },
+        "Cohere Command A+": {
+          "opportunities": 86,
+          "available": 76,
+          "points": 191,
+          "exact": 5,
+          "outcome": 45,
+          "goal_error": 168,
+          "coverage_pct": 88.4,
+          "exact_pct": 6.6,
+          "outcome_pct": 59.2,
+          "avg_points": 2.51,
+          "mean_goal_error": 2.21
+        },
+        "Groq GPT-OSS 120B": {
+          "opportunities": 86,
+          "available": 83,
+          "points": 211,
+          "exact": 7,
+          "outcome": 49,
+          "goal_error": 192,
+          "coverage_pct": 96.5,
+          "exact_pct": 8.4,
+          "outcome_pct": 59.0,
+          "avg_points": 2.54,
+          "mean_goal_error": 2.31
+        },
+        "Groq Qwen 3.8 27B": {
+          "opportunities": 73,
+          "available": 73,
+          "points": 192,
+          "exact": 4,
+          "outcome": 42,
+          "goal_error": 167,
+          "coverage_pct": 100.0,
+          "exact_pct": 5.5,
+          "outcome_pct": 57.5,
+          "avg_points": 2.63,
+          "mean_goal_error": 2.29
+        },
+        "Cloudflare Clef-omni": {
+          "opportunities": 73,
+          "available": 73,
+          "points": 166,
+          "exact": 4,
+          "outcome": 37,
+          "goal_error": 174,
+          "coverage_pct": 100.0,
+          "exact_pct": 5.5,
+          "outcome_pct": 50.7,
+          "avg_points": 2.27,
+          "mean_goal_error": 2.38
+        },
+        "Gemini 3.5 Flash-Lite": {
+          "opportunities": 24,
+          "available": 19,
+          "points": 60,
+          "exact": 4,
+          "outcome": 10,
+          "goal_error": 30,
+          "coverage_pct": 79.2,
+          "exact_pct": 21.1,
+          "outcome_pct": 52.6,
+          "avg_points": 3.16,
+          "mean_goal_error": 1.58
+        }
+      },
+      "feature_associations": {
+        "official_xi=False": {
+          "matches": 40,
+          "exact_matches": 7
+        },
+        "research_available=False": {
+          "matches": 86,
+          "exact_matches": 16
+        },
+        "home_form=True": {
+          "matches": 84,
+          "exact_matches": 16
+        },
+        "away_form=True": {
+          "matches": 80,
+          "exact_matches": 14
+        },
+        "standings=True": {
+          "matches": 85,
+          "exact_matches": 16
+        },
+        "away_form=False": {
+          "matches": 6,
+          "exact_matches": 2
+        },
+        "official_xi=True": {
+          "matches": 46,
+          "exact_matches": 9
+        },
+        "home_form=False": {
+          "matches": 2,
+          "exact_matches": 0
+        },
+        "standings=False": {
+          "matches": 1,
+          "exact_matches": 0
+        }
+      },
+      "declared_factor_associations": {
+        "Groq Qwen 3.8 27B:form": {
+          "used": 73,
+          "exact": 4,
+          "outcome_correct": 42,
+          "goal_error": 167
+        },
+        "Cloudflare Clef-omni:form": {
+          "used": 73,
+          "exact": 4,
+          "outcome_correct": 37,
+          "goal_error": 174
+        },
+        "Groq Qwen 3.8 27B:standings": {
+          "used": 72,
+          "exact": 4,
+          "outcome_correct": 42,
+          "goal_error": 165
+        },
+        "Groq GPT-OSS 120B:form": {
+          "used": 70,
+          "exact": 5,
+          "outcome_correct": 39,
+          "goal_error": 171
+        },
+        "Groq GPT-OSS 120B:standings": {
+          "used": 69,
+          "exact": 5,
+          "outcome_correct": 38,
+          "goal_error": 169
+        },
+        "Groq Qwen 3.8 27B:rest": {
+          "used": 65,
+          "exact": 4,
+          "outcome_correct": 40,
+          "goal_error": 147
+        },
+        "Cohere Command A+:form": {
+          "used": 64,
+          "exact": 3,
+          "outcome_correct": 37,
+          "goal_error": 143
+        },
+        "Groq GPT-OSS 120B:rest": {
+          "used": 61,
+          "exact": 5,
+          "outcome_correct": 36,
+          "goal_error": 147
+        },
+        "Groq Qwen 3.8 27B:official_xi": {
+          "used": 41,
+          "exact": 2,
+          "outcome_correct": 23,
+          "goal_error": 93
+        },
+        "Cohere Command A+:standings": {
+          "used": 39,
+          "exact": 3,
+          "outcome_correct": 26,
+          "goal_error": 88
+        }
+      },
+      "warning": "Örneklem küçük olabilir. Korelasyon neden değildir; geçmiş sonuçları kopyalama."
+    },
+    "input_hash": "45a47c5c0462fbc183fc138c1deb4c22ebf8c10b613a09e8ea22e9fd2e148b17",
+    "inputs_frozen": true,
+    "model_versions": {
+      "GEMINI_MODEL": "gemini-3.5-flash-lite",
+      "MISTRAL_MODEL": "mistral-small-latest",
+      "GROQ_QWEN_MODEL": "qwen/qwen3.8-27b",
+      "GROQ_120B_MODEL": "openai/gpt-oss-120b",
+      "COHERE_MODEL": "command-a-plus-05-2026"
+    },
+    "prompt_version": 4,
+    "total_ai": 5,
+    "prediction_complete": true,
+    "consensus_min_successful": 3,
+    "prediction_kind": "AI",
+    "consensus": {
+      "min_successful": 3,
+      "successful_ai": 5,
+      "total_ai": 5,
+      "outcome": "DRAW",
+      "outcome_votes": 3,
+      "outcome_share": 60,
+      "score": null,
+      "score_votes": 0,
+      "score_share": 0,
+      "winner_consensus": true,
+      "score_consensus": false,
+      "consensus_mode": "OUTCOME_COMMON_SCORE_SPLIT",
+      "top_outcome": "DRAW",
+      "top_outcome_votes": 3,
+      "top_score": "1-2",
+      "top_score_votes": 2,
+      "average_subjective_confidence": 45,
+      "all_outcomes": {
+        "AWAY": 2,
+        "DRAW": 3
+      },
+      "all_scores": {
+        "1-2": 2,
+        "1-1": 1,
+        "0-0": 2
+      },
+      "reasons_by_outcome": {
+        "AWAY": [
+          "Bodø/Glimt Şampiyonlar Ligi'nde daha istikrarlı bir performans sergiledi.",
+          "Lens kendi sahasında son dönemde savunma zaafları yaşadı.",
+          "Puan durumunda Bodø/Glimt rakibinin önünde yer alıyor.",
+          "İki takımın son maçlarındaki gol trendleri dengeli bir mücadeleye işaret ediyor.",
+          "Lens evinde son 3 maçta galibiyet alamadı ve sadece 2 gol atabildi."
+        ],
+        "DRAW": [
+          "Lens ev sahibi maç başına 0,67 gol ortalaması",
+          "Bodø deplasman maç başına 4,5 gol yeme ortalaması",
+          "Her iki takımın genel gol ortalaması maç başına 1,8'in altında",
+          "Puan durumu eşit güç gösteriyor, beraberlik olası",
+          "Her iki takım da son 5 maçta düşük gol ortalaması"
+        ]
+      },
+      "disagreement": true,
+      "failed_ai": []
+    },
+    "prediction_created_at": "2026-12-09T19:31:14.447210+00:00",
+    "experimental_predictions": {
+      "schema_version": 1,
+      "classification": "PROSPECTIVE",
+      "methods": {
+        "al_score_average_v1": {
+          "match_id": "575315",
+          "method": "al_score_average_v1",
+          "version": 1,
+          "classification": "PROSPECTIVE",
+          "predicted_score": "1-1",
+          "predicted_outcome": "DRAW",
+          "valid_ai_count": 5,
+          "models_used": [
+            {
+              "model": "Gemini 3.5 Flash-Lite",
+              "model_id": "gemini-3.5-flash-lite"
+            },
+            {
+              "model": "Groq Qwen 3.8 27B",
+              "model_id": "qwen/qwen3.8-27b"
+            },
+            {
+              "model": "Cohere Command A+",
+              "model_id": "command-a-plus-05-2026"
+            },
+            {
+              "model": "Groq GPT-OSS 120B",
+              "model_id": "openai/gpt-oss-120b"
+            },
+            {
+              "model": "Cloudflare Clef-omni",
+              "model_id": "@cf/cloudflare/clef-omni"
+            }
+          ],
+          "created_at": "2026-12-09T19:31:14.447210+00:00",
+          "failure_reason": null,
+          "source_votes_sha256": "b4ff3e05216bb42391095baae96f9653bcd6750feb320df22a522c57f80f32f9"
+        },
+        "al_most_frequent_score_v1": {
+          "match_id": "575315",
+          "method": "al_most_frequent_score_v1",
+          "version": 1,
+          "classification": "PROSPECTIVE",
+          "predicted_score": null,
+          "predicted_outcome": null,
+          "valid_ai_count": 5,
+          "models_used": [
+            {
+              "model": "Gemini 3.5 Flash-Lite",
+              "model_id": "gemini-3.5-flash-lite"
+            },
+            {
+              "model": "Groq Qwen 3.8 27B",
+              "model_id": "qwen/qwen3.8-27b"
+            },
+            {
+              "model": "Cohere Command A+",
+              "model_id": "command-a-plus-05-2026"
+            },
+            {
+              "model": "Groq GPT-OSS 120B",
+              "model_id": "openai/gpt-oss-120b"
+            },
+            {
+              "model": "Cloudflare Clef-omni",
+              "model_id": "@cf/cloudflare/clef-omni"
+            }
+          ],
+          "created_at": "2026-12-09T19:31:14.447210+00:00",
+          "failure_reason": "TIED_TOP_SCORES",
+          "source_votes_sha256": "b4ff3e05216bb42391095baae96f9653bcd6750feb320df22a522c57f80f32f9"
+        }
+      }
+    },
+    "minutes_before_match": 28.8,
+    "prediction_mode": "OUTCOME_COMMON_SCORE_SPLIT",
+    "published_consensus": {
+      "min_successful": 3,
+      "successful_ai": 5,
+      "total_ai": 5,
+      "outcome": "DRAW",
+      "outcome_votes": 3,
+      "outcome_share": 60,
+      "score": null,
+      "score_votes": 0,
+      "score_share": 0,
+      "winner_consensus": true,
+      "score_consensus": false,
+      "consensus_mode": "OUTCOME_COMMON_SCORE_SPLIT",
+      "top_outcome": "DRAW",
+      "top_outcome_votes": 3,
+      "top_score": "1-2",
+      "top_score_votes": 2,
+      "average_subjective_confidence": 45,
+      "all_outcomes": {
+        "AWAY": 2,
+        "DRAW": 3
+      },
+      "all_scores": {
+        "1-2": 2,
+        "1-1": 1,
+        "0-0": 2
+      },
+      "reasons_by_outcome": {
+        "AWAY": [
+          "Bodø/Glimt Şampiyonlar Ligi'nde daha istikrarlı bir performans sergiledi.",
+          "Lens kendi sahasında son dönemde savunma zaafları yaşadı.",
+          "Puan durumunda Bodø/Glimt rakibinin önünde yer alıyor.",
+          "İki takımın son maçlarındaki gol trendleri dengeli bir mücadeleye işaret ediyor.",
+          "Lens evinde son 3 maçta galibiyet alamadı ve sadece 2 gol atabildi."
+        ],
+        "DRAW": [
+          "Lens ev sahibi maç başına 0,67 gol ortalaması",
+          "Bodø deplasman maç başına 4,5 gol yeme ortalaması",
+          "Her iki takımın genel gol ortalaması maç başına 1,8'in altında",
+          "Puan durumu eşit güç gösteriyor, beraberlik olası",
+          "Her iki takım da son 5 maçta düşük gol ortalaması"
+        ]
+      },
+      "disagreement": true,
+      "failed_ai": []
+    },
+    "message_format_version": 4,
+    "prediction_table": {
+      "mode": "OUTCOME_COMMON_SCORE_SPLIT",
+      "summary_headers": [
+        "⚽ Maç",
+        "🕒 Saat",
+        "📋 Durum",
+        "🤖 Başarılı Tahmin Üreten AL",
+        "🏆 Ortak tahmin",
+        "🎯 Ortak skor"
+      ],
+      "summary": [
+        "Racing Club de Lens – FK Bodø/Glimt",
+        "23:00 TSİ",
+        "⚠️ Kadro eksik",
+        "5/5",
+        "Beraberlik · 3/5",
+        "Yok"
+      ],
+      "headers": [
+        "🤖 AI Modelleri",
+        "🎯 Skor",
+        "Oy"
+      ],
+      "rows": [
+        [
+          "Gem 3.5L, Qwen",
+          "1–2",
+          "2/5"
+        ],
+        [
+          "GPT-OSS, Clef",
+          "0–0",
+          "2/5"
+        ],
+        [
+          "Cohere",
+          "1–1",
+          "1/5"
+        ]
+      ],
+      "note": ""
+    },
+    "prediction_text": "⚽ Maç | 🕒 Saat | 📋 Durum | 🤖 Başarılı Tahmin Üreten AL | 🏆 Ortak tahmin | 🎯 Ortak skor\nRacing Club de Lens – FK Bodø/Glimt | 23:00 TSİ | ⚠️ Kadro eksik | 5/5 | Beraberlik · 3/5 | Yok\n\n🤖 AI Modelleri | 🎯 Skor | Oy\nGem 3.5L, Qwen | 1–2 | 2/5\nGPT-OSS, Clef | 0–0 | 2/5\nCohere | 1–1 | 1/5",
+    "prediction_ready": true,
+    "consensus_status": "FINAL",
+    "image_required": true,
+    "photo_delivery": {
+      "status": "SENDING",
+      "mode": "group",
+      "attempted_at": "2026-12-09T19:31:16.170756+00:00",
+      "first_attempt_at": "2026-12-09T19:31:16.170744+00:00",
+      "attempt_count": 1,
+      "group_key": "2026-12-09T20:00",
+      "group_size": 1
+    }
   },
   "575322": {
     "schema_version": 3,
