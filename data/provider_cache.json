@@ -1,6 +1,6 @@
 {
   "dd6ff7728762bbe657e40b58720464c11c0adb0393f7ca7fbe786b98b2dbba20": {
-    "at": 1796829956.4827304,
+    "at": 1796831153.0784562,
     "data": {
       "filters": {
         "season": 2026
@@ -6610,7 +6610,14 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": []
+          "referees": [
+            {
+              "id": 43918,
+              "name": "François Letexier",
+              "type": "REFEREE",
+              "nationality": "France"
+            }
+          ]
         },
         {
           "area": {
@@ -6669,7 +6676,14 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": []
+          "referees": [
+            {
+              "id": 43943,
+              "name": "Tobias Stieler",
+              "type": "REFEREE",
+              "nationality": "Germany"
+            }
+          ]
         },
         {
           "area": {
