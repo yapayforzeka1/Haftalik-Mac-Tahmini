@@ -101025,7 +101025,7 @@
       }
     ],
     "pool_round": 1,
-    "final_sent": false,
+    "final_sent": true,
     "result_sent": false,
     "test_mode": false,
     "context_prefetch_attempt_at": "2026-12-09T18:31:11.306257+00:00",
@@ -102088,13 +102088,78 @@
     "consensus_status": "FINAL",
     "image_required": true,
     "photo_delivery": {
-      "status": "SENDING",
+      "status": "SENT",
       "mode": "group",
       "attempted_at": "2026-12-09T19:21:17.622402+00:00",
       "first_attempt_at": "2026-12-09T19:21:17.622393+00:00",
       "attempt_count": 1,
       "group_key": "2026-12-09T20:00",
-      "group_size": 1
+      "group_size": 1,
+      "finished_at": "2026-12-09T19:21:20.670035+00:00",
+      "message_id": 167
+    },
+    "photo_sent": true,
+    "delivered_consensus": {
+      "min_successful": 3,
+      "successful_ai": 5,
+      "total_ai": 5,
+      "outcome": "AWAY",
+      "outcome_votes": 4,
+      "outcome_share": 80,
+      "score": null,
+      "score_votes": 0,
+      "score_share": 0,
+      "winner_consensus": true,
+      "score_consensus": false,
+      "consensus_mode": "OUTCOME_COMMON_SCORE_SPLIT",
+      "top_outcome": "AWAY",
+      "top_outcome_votes": 4,
+      "top_score": "1-2",
+      "top_score_votes": 2,
+      "average_subjective_confidence": 38,
+      "all_outcomes": {
+        "AWAY": 4,
+        "DRAW": 1
+      },
+      "all_scores": {
+        "1-2": 2,
+        "2-3": 1,
+        "2-2": 1,
+        "1-3": 1
+      },
+      "reasons_by_outcome": {
+        "AWAY": [
+          "Inter son dönemde yüksek gol formuna sahip.",
+          "Puan durumunda iki takım da yakın konumda.",
+          "İnter'in deplasman hücum gücü etkili görünüyor.",
+          "Açıklanan ilk 11'ler dengeli bir mücadele vadediyor.",
+          "Inter'in son 5 maçta 3.2 gol ortalaması Dortmund'un 1.2'sine göre belirgin üstünlük"
+        ],
+        "DRAW": [
+          "Dortmund son 5 maçta savunma güçlü",
+          "Inter son 5 maçta gol üretimi yüksek",
+          "Her iki takım da ev/deplasmanda dengeli performans gösterdi",
+          "İki takımın resmi ilk 11'i gol bekletiyor"
+        ]
+      },
+      "disagreement": true,
+      "failed_ai": []
+    },
+    "delivered_models": [
+      "Gemini 3.5 Flash-Lite",
+      "Groq Qwen 3.8 27B",
+      "Cohere Command A+",
+      "Groq GPT-OSS 120B",
+      "Cloudflare Clef-omni"
+    ],
+    "published_successful_ai": 5,
+    "published_prediction_complete": true,
+    "prediction_receipt": {
+      "complete": true,
+      "transport": "photo",
+      "group_key": "2026-12-09T20:00",
+      "group_size": 1,
+      "message_id": 167
     }
   },
   "575290": {
