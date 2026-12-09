@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import os
+import time
 import unicodedata
 from datetime import datetime, timedelta, timezone
 from typing import Any
@@ -16,6 +17,9 @@ API_FOOTBALL_REQUEST_TIMEOUT = 12
 API_FOOTBALL_CL_LEAGUE_ID = 2
 FOTMOB_BASE_URL = "https://www.fotmob.com/api/data"
 FOTMOB_REQUEST_TIMEOUT = 12
+ESPN_BASE_URL = "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions"
+ESPN_REQUEST_TIMEOUT = 12
+_ESPN_SCOREBOARD_CACHE: dict[str, tuple[float, list[dict[str, Any]]]] = {}
 
 
 class FootballDataError(RuntimeError):
@@ -406,6 +410,168 @@ class FotMobClient:
         if options["predicted"] is None and options["reason"] != "MATCH_NOT_FOUND":
             print(f"XI_SOURCE | FotMob probable | {home_team} - {away_team} | {options['reason']}", flush=True)
         return options["predicted"]
+
+
+class ESPNError(RuntimeError):
+    pass
+
+
+class ESPNClient:
+    """Best-effort, keyless UEFA Champions League lineup fallback via ESPN."""
+
+    def _get(self, path: str, params: dict[str, Any] | None = None) -> dict[str, Any]:
+        response = requests.get(
+            f"{ESPN_BASE_URL}{path}",
+            params=params or {},
+            headers={"User-Agent": "Mozilla/5.0 (compatible; CLTahmin/2026)"},
+            timeout=ESPN_REQUEST_TIMEOUT,
+        )
+        if response.status_code != 200:
+            raise ESPNError(f"ESPN HTTP hatası ({response.status_code}), endpoint={path}.")
+        try:
+            data = response.json()
+        except ValueError as error:
+            raise ESPNError(f"ESPN JSON yanıtı okunamadı, endpoint={path}.") from error
+        if not isinstance(data, dict):
+            raise ESPNError(f"ESPN JSON şeması geçersiz, endpoint={path}.")
+        return data
+
+    def _scoreboard(self, date: str) -> list[dict[str, Any]]:
+        now = time.monotonic()
+        cached = _ESPN_SCOREBOARD_CACHE.get(date)
+        if cached and 0 <= now - cached[0] < 180:
+            return cached[1]
+        data = self._get("/scoreboard", params={"dates": date.replace("-", "")})
+        events = data.get("events")
+        if not isinstance(events, list):
+            events = []
+        _ESPN_SCOREBOARD_CACHE[date] = (now, events)
+        return events
+
+    @staticmethod
+    def _competitors(event: dict[str, Any]) -> list[dict[str, Any]]:
+        competitions = event.get("competitions") or []
+        if competitions and isinstance(competitions[0], dict):
+            competitors = competitions[0].get("competitors")
+            if isinstance(competitors, list):
+                return [item for item in competitors if isinstance(item, dict)]
+        competitors = event.get("competitors")
+        return [item for item in competitors if isinstance(item, dict)] if isinstance(competitors, list) else []
+
+    @staticmethod
+    def _team_name(team: Any) -> str:
+        if not isinstance(team, dict):
+            return ""
+        return str(team.get("displayName") or team.get("name") or "")
+
+    def find_match(
+        self,
+        home_team: str,
+        away_team: str,
+        kickoff_utc: datetime,
+    ) -> dict[str, Any] | None:
+        if kickoff_utc.tzinfo is None:
+            kickoff_utc = kickoff_utc.replace(tzinfo=timezone.utc)
+        kickoff_utc = kickoff_utc.astimezone(timezone.utc)
+        for offset in (0, -1, 1):
+            date = (kickoff_utc.date() + timedelta(days=offset)).isoformat()
+            for event in self._scoreboard(date):
+                competitors = self._competitors(event)
+                home = next((c for c in competitors if c.get("homeAway") == "home"), None)
+                away = next((c for c in competitors if c.get("homeAway") == "away"), None)
+                if not home or not away:
+                    continue
+                if not (
+                    _team_names_match(home_team, self._team_name(home.get("team")))
+                    and _team_names_match(away_team, self._team_name(away.get("team")))
+                ):
+                    continue
+                value = event.get("date")
+                try:
+                    event_time = datetime.fromisoformat(str(value).replace("Z", "+00:00"))
+                    if event_time.tzinfo is None:
+                        continue
+                    if abs((event_time.astimezone(timezone.utc) - kickoff_utc).total_seconds()) > 90 * 60:
+                        continue
+                except (TypeError, ValueError):
+                    continue
+                return {
+                    "id": str(event.get("id") or ""),
+                    "home": home,
+                    "away": away,
+                    "date": value,
+                }
+        return None
+
+    @staticmethod
+    def _starter_list(roster_group: Any) -> tuple[list[dict[str, Any]], str | None]:
+        if not isinstance(roster_group, dict) or not isinstance(roster_group.get("roster"), list):
+            return [], None
+        players = []
+        for item in roster_group["roster"]:
+            if not isinstance(item, dict) or item.get("starter") is not True:
+                continue
+            athlete = item.get("athlete") if isinstance(item.get("athlete"), dict) else {}
+            name = str(athlete.get("displayName") or athlete.get("fullName") or "").strip()
+            if not name:
+                continue
+            position = item.get("position") if isinstance(item.get("position"), dict) else {}
+            players.append({
+                "id": athlete.get("id"),
+                "name": name,
+                "number": item.get("jersey"),
+                "pos": position.get("abbreviation") or position.get("name"),
+                "grid": item.get("formationPlace"),
+            })
+        if len(players) != 11 or len({p["name"].casefold() for p in players}) != 11:
+            return [], None
+        team = roster_group.get("team") if isinstance(roster_group.get("team"), dict) else {}
+        return players, str(team.get("id")) if team.get("id") is not None else None
+
+    def get_match_official_xi(
+        self,
+        home_team: str,
+        away_team: str,
+        kickoff_utc: datetime,
+    ) -> dict[str, Any] | None:
+        event = self.find_match(home_team, away_team, kickoff_utc)
+        if not event or not event["id"]:
+            return None
+        summary = self._get("/summary", params={"event": event["id"]})
+        rosters = summary.get("rosters")
+        if not isinstance(rosters, list) or len(rosters) < 2:
+            return None
+
+        home_id = str((event.get("home", {}).get("team") or {}).get("id") or "")
+        away_id = str((event.get("away", {}).get("team") or {}).get("id") or "")
+        mapped: dict[str, list[dict[str, Any]]] = {}
+        for group in rosters[:2]:
+            players, team_id = self._starter_list(group)
+            if not players:
+                continue
+            group_team = group.get("team") if isinstance(group, dict) and isinstance(group.get("team"), dict) else {}
+            name = self._team_name(group_team)
+            if name and _team_names_match(home_team, name):
+                mapped["home"] = players
+            elif name and _team_names_match(away_team, name):
+                mapped["away"] = players
+            elif team_id and team_id == home_id:
+                mapped["home"] = players
+            elif team_id and team_id == away_id:
+                mapped["away"] = players
+            # Fail closed if ESPN omitted roster-team identity. Roster ordering
+            # alone is not enough to assign players to a team's XI.
+
+        if not mapped:
+            return None
+        return {
+            "status": "ANNOUNCED" if len(mapped.get("home", [])) == 11
+            and len(mapped.get("away", [])) == 11 else "PARTIAL",
+            "home": mapped.get("home", []),
+            "away": mapped.get("away", []),
+            "source": "ESPN",
+            "match_id": event["id"],
+        }
 
 
 class APIFootballClient:

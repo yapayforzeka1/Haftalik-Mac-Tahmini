@@ -12,6 +12,7 @@ from data_provider import (
     FootballDataError,
     APIFootballClient,
     FotMobClient,
+    ESPNClient,
 )
 from learning import digest
 
@@ -410,9 +411,14 @@ def official_xi(football, match):
     if os.getenv("API_FOOTBALL_KEY"):
         clients.append(APIFootballClient)
     clients.append(FotMobClient)
+    clients.append(ESPNClient)
 
     for factory in clients:
-        source = "API-Football" if factory is APIFootballClient else "FotMob"
+        source = {
+            APIFootballClient: "API-Football",
+            FotMobClient: "FotMob",
+            ESPNClient: "ESPN",
+        }[factory]
         try:
             xi = factory().get_match_official_xi(home, away, kickoff)
             combined = merge_official_xi(combined, xi)
