@@ -1,6 +1,6 @@
 {
   "dd6ff7728762bbe657e40b58720464c11c0adb0393f7ca7fbe786b98b2dbba20": {
-    "at": 1796845253.7371626,
+    "at": 1796845557.917791,
     "data": {
       "filters": {
         "season": 2026
@@ -9,7 +9,7 @@
         "count": 144,
         "first": "2026-09-08",
         "last": "2027-01-27",
-        "played": 99
+        "played": 100
       },
       "competition": {
         "id": 2001,
@@ -6580,7 +6580,7 @@
           "matchday": 6,
           "stage": "LEAGUE_STAGE",
           "group": null,
-          "lastUpdated": "2026-12-09T19:39:22Z",
+          "lastUpdated": "2026-12-09T19:44:42Z",
           "homeTeam": {
             "id": 90,
             "name": "Real Betis Balompié",
@@ -6642,11 +6642,11 @@
           },
           "id": 575423,
           "utcDate": "2026-12-09T17:45:00Z",
-          "status": "IN_PLAY",
+          "status": "FINISHED",
           "matchday": 6,
           "stage": "LEAGUE_STAGE",
           "group": null,
-          "lastUpdated": "2026-12-09T19:38:51Z",
+          "lastUpdated": "2026-12-09T19:40:27Z",
           "homeTeam": {
             "id": 7509,
             "name": "ŠK Slovan Bratislava",

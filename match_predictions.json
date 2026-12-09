@@ -98244,7 +98244,10 @@
         "error_detail": null,
         "request_attempts": null,
         "elapsed_seconds": null,
-        "queue_wait_seconds": null
+        "queue_wait_seconds": null,
+        "points": 4,
+        "outcome_correct": true,
+        "exact_score_correct": false
       },
       {
         "model": "Groq Qwen 3.8 27B",
@@ -98282,7 +98285,10 @@
         "error_detail": null,
         "request_attempts": 1,
         "elapsed_seconds": 2.165,
-        "queue_wait_seconds": 0.0
+        "queue_wait_seconds": 0.0,
+        "points": 4,
+        "outcome_correct": true,
+        "exact_score_correct": false
       },
       {
         "model": "Cohere Command A+",
@@ -98318,7 +98324,10 @@
         "error_detail": null,
         "request_attempts": 1,
         "elapsed_seconds": 7.629,
-        "queue_wait_seconds": null
+        "queue_wait_seconds": null,
+        "points": 4,
+        "outcome_correct": true,
+        "exact_score_correct": false
       },
       {
         "model": "Groq GPT-OSS 120B",
@@ -98356,7 +98365,10 @@
         "error_detail": null,
         "request_attempts": 1,
         "elapsed_seconds": 1.124,
-        "queue_wait_seconds": 2.165
+        "queue_wait_seconds": 2.165,
+        "points": 4,
+        "outcome_correct": true,
+        "exact_score_correct": false
       },
       {
         "model": "Cloudflare Clef-omni",
@@ -98389,7 +98401,10 @@
         "error_detail": null,
         "request_attempts": null,
         "elapsed_seconds": null,
-        "queue_wait_seconds": null
+        "queue_wait_seconds": null,
+        "points": 4,
+        "outcome_correct": true,
+        "exact_score_correct": false
       }
     ],
     "pool_round": 1,
@@ -99475,6 +99490,134 @@
       "group_key": "2026-12-09T17:45",
       "group_size": 1,
       "message_id": 162
+    },
+    "actual": {
+      "home": 0,
+      "away": 3,
+      "status": "FINISHED",
+      "scope": "REGULAR_90",
+      "updated_at": "2026-12-09T19:45:57.949619+00:00"
+    },
+    "consensus_points": 4,
+    "consensus_winner_applicable": true,
+    "consensus_score_applicable": true,
+    "consensus_outcome_correct": true,
+    "consensus_exact_score_correct": false,
+    "outcome_correct": true,
+    "exact_score_correct": false,
+    "grading_version": "4:kicktipp-8-6-4-0:REGULAR",
+    "post_match_analysis": {
+      "version": "4:kicktipp-8-6-4-0:REGULAR",
+      "features": {
+        "official_xi": true,
+        "research_available": false,
+        "home_form": true,
+        "away_form": true,
+        "standings": true
+      },
+      "models": [
+        {
+          "model": "Gemini 3.5 Flash-Lite",
+          "available": true,
+          "points": 4,
+          "exact": false,
+          "outcome_correct": true,
+          "goal_error": 2,
+          "home_bias": 0,
+          "away_bias": -2,
+          "factors_used": [
+            "form",
+            "standings",
+            "official_xi"
+          ],
+          "pre_match_reasons": [
+            "Slovan Bratislava Şampiyonlar Ligi'nde galibiyet alamadı.",
+            "Slovan Bratislava maçlarında gol atamadı.",
+            "Shakhtar Donetsk puan tablosunda daha avantajlı.",
+            "Shakhtar deplasmanda daha dirençli oynuyor."
+          ]
+        },
+        {
+          "model": "Groq Qwen 3.8 27B",
+          "available": true,
+          "points": 4,
+          "exact": false,
+          "outcome_correct": true,
+          "goal_error": 2,
+          "home_bias": 0,
+          "away_bias": -2,
+          "factors_used": [
+            "form",
+            "standings",
+            "official_xi"
+          ],
+          "pre_match_reasons": [
+            "Slovan Bratislava son 4 maçta gol atamadı ve 13 gol yedi.",
+            "Shakhtar Donetsk, Slovan'a kıyasla daha dengeli bir gol istatistiğine sahip.",
+            "Shakhtar'ın deplasman performansı (1 beraberlik, 1 mağlubiyet) Slovan'ın evdeki çöküşünden daha iyi.",
+            "Resmi kadrolar, Shakhtar'ın daha derin ve deneyimli bir kadroya sahip olduğunu gösteriyor."
+          ]
+        },
+        {
+          "model": "Cohere Command A+",
+          "available": true,
+          "points": 4,
+          "exact": false,
+          "outcome_correct": true,
+          "goal_error": 2,
+          "home_bias": 0,
+          "away_bias": -2,
+          "factors_used": [
+            "form"
+          ],
+          "pre_match_reasons": [
+            "Ev sahibi son dört maçta gol atamadı, hücum gücü olmadığını gösteriyor",
+            "Ev sahibi aynı dönemde 13 gol yedi, savunmasının zayıf olduğunu gösteriyor",
+            "Deplasman takımı maç başına 0.8 gol ortalamasıyla oynuyor ve zayıf savunmaya karşı gol bulabiliyor",
+            "Deplasman takımı son maçlarda galibiyet ve beraberlik aldı, bu avantajı kullanabilir"
+          ]
+        },
+        {
+          "model": "Groq GPT-OSS 120B",
+          "available": true,
+          "points": 4,
+          "exact": false,
+          "outcome_correct": true,
+          "goal_error": 2,
+          "home_bias": 0,
+          "away_bias": -2,
+          "factors_used": [
+            "form",
+            "standings",
+            "official_xi"
+          ],
+          "pre_match_reasons": [
+            "Ev sahibi son 4 maçta gol atamadı",
+            "Deplasman son 5 maçta gol attı",
+            "Deplasman savunması daha az gol yedi",
+            "Şampiyonlar Ligi sıralaması farkı"
+          ]
+        },
+        {
+          "model": "Cloudflare Clef-omni",
+          "available": true,
+          "points": 4,
+          "exact": false,
+          "outcome_correct": true,
+          "goal_error": 1,
+          "home_bias": 0,
+          "away_bias": -1,
+          "factors_used": [
+            "form"
+          ],
+          "pre_match_reasons": [
+            "Cloudflare Clef-omni structured pre-match decision"
+          ]
+        }
+      ],
+      "policy": "balanced_v1",
+      "evidence_hash": "e834d158f9136271595bb4c1506685aacf8788385fae848820992a8ba1e0fce1",
+      "interpretation": "Birlikte görülme ölçümüdür; veri etkisinin nedensel kanıtı değildir."
     }
   },
   "575280": {
