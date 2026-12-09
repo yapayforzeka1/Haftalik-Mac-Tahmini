@@ -1,6 +1,6 @@
 {
   "dd6ff7728762bbe657e40b58720464c11c0adb0393f7ca7fbe786b98b2dbba20": {
-    "at": 1796836255.354727,
+    "at": 1796836567.8817868,
     "data": {
       "filters": {
         "season": 2026
@@ -9942,76 +9942,6 @@
               "goalDifference": -18
             }
           ]
-        }
-      ]
-    }
-  },
-  "fafd948224b20259c81deb9591ed12248e718de02c34e7100b0176c987bbe808": {
-    "at": 1796750161.745395,
-    "data": {
-      "area": {
-        "id": 2077,
-        "name": "Europe",
-        "code": "EUR",
-        "flag": "https://crests.football-data.org/EUR.svg"
-      },
-      "competition": {
-        "id": 2001,
-        "name": "UEFA Champions League",
-        "code": "CL",
-        "type": "CUP",
-        "emblem": "https://crests.football-data.org/CL.png"
-      },
-      "season": {
-        "id": 2557,
-        "startDate": "2026-09-08",
-        "endDate": "2027-01-27",
-        "currentMatchday": 6,
-        "winner": null
-      },
-      "id": 575413,
-      "utcDate": "2026-12-08T17:45:00Z",
-      "status": "TIMED",
-      "venue": null,
-      "matchday": 6,
-      "stage": "LEAGUE_STAGE",
-      "group": null,
-      "lastUpdated": "2026-12-08T00:20:29Z",
-      "homeTeam": {
-        "id": 94,
-        "name": "Villarreal CF",
-        "shortName": "Villarreal",
-        "tla": "VIL",
-        "crest": "https://crests.football-data.org/94.png"
-      },
-      "awayTeam": {
-        "id": 10233,
-        "name": "Sabah FK",
-        "shortName": "Sabah FK",
-        "tla": "SAB",
-        "crest": "https://crests.football-data.org/10233.png"
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "odds": {
-        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-      },
-      "referees": [
-        {
-          "id": 15680,
-          "name": "Irfan Peljto",
-          "type": "REFEREE",
-          "nationality": "Bosnia and Herzegovina"
         }
       ]
     }
@@ -24261,7 +24191,7 @@
     }
   },
   "6c17538a126d1e4e7176f07dd18bdd61fb8360e22fe90c22fc88184f746a1e82": {
-    "at": 1796836261.5526767,
+    "at": 1796836574.0181763,
     "data": {
       "area": {
         "id": 2077,
