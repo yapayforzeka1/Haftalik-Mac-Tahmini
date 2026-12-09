@@ -1,0 +1,21 @@
+name: API-Football Hesap Eşleşme Kontrolü
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check-account:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Compare configured key account safely
+        run: python api_football_account_check.py
+        env:
+          API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
+          API_FOOTBALL_EXPECTED_EMAIL: ${{ secrets.API_FOOTBALL_EXPECTED_EMAIL }}
