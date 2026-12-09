@@ -1,6 +1,6 @@
 {
   "dd6ff7728762bbe657e40b58720464c11c0adb0393f7ca7fbe786b98b2dbba20": {
-    "at": 1796838656.8157039,
+    "at": 1796838955.371142,
     "data": {
       "filters": {
         "season": 2026
@@ -6580,7 +6580,7 @@
           "matchday": 6,
           "stage": "LEAGUE_STAGE",
           "group": null,
-          "lastUpdated": "2026-12-09T17:50:34Z",
+          "lastUpdated": "2026-12-09T17:54:50Z",
           "homeTeam": {
             "id": 90,
             "name": "Real Betis Balompié",
@@ -6646,7 +6646,7 @@
           "matchday": 6,
           "stage": "LEAGUE_STAGE",
           "group": null,
-          "lastUpdated": "2026-12-09T17:50:03Z",
+          "lastUpdated": "2026-12-09T17:55:23Z",
           "homeTeam": {
             "id": 7509,
             "name": "ŠK Slovan Bratislava",
@@ -6662,11 +6662,11 @@
             "crest": "https://crests.football-data.org/1887.png"
           },
           "score": {
-            "winner": "DRAW",
+            "winner": "AWAY_TEAM",
             "duration": "REGULAR",
             "fullTime": {
               "home": 0,
-              "away": 0
+              "away": 1
             },
             "halfTime": {
               "home": null,
