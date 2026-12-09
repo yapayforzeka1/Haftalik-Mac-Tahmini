@@ -97597,7 +97597,7 @@
       }
     ],
     "pool_round": 1,
-    "final_sent": false,
+    "final_sent": true,
     "result_sent": false,
     "test_mode": false,
     "context_prefetch_attempt_at": "2026-12-09T16:16:21.663787+00:00",
@@ -98616,13 +98616,69 @@
     "consensus_status": "FINAL",
     "image_required": true,
     "photo_delivery": {
-      "status": "SENDING",
+      "status": "SENT",
       "mode": "group",
       "attempted_at": "2026-12-09T16:51:18.449607+00:00",
       "first_attempt_at": "2026-12-09T16:51:18.449594+00:00",
       "attempt_count": 1,
       "group_key": "2026-12-09T17:45",
-      "group_size": 1
+      "group_size": 1,
+      "finished_at": "2026-12-09T16:51:21.757843+00:00",
+      "message_id": 162
+    },
+    "photo_sent": true,
+    "delivered_consensus": {
+      "min_successful": 3,
+      "successful_ai": 5,
+      "total_ai": 5,
+      "outcome": "AWAY",
+      "outcome_votes": 5,
+      "outcome_share": 100,
+      "score": "0-1",
+      "score_votes": 4,
+      "score_share": 80,
+      "winner_consensus": true,
+      "score_consensus": true,
+      "consensus_mode": "NORMAL",
+      "top_outcome": "AWAY",
+      "top_outcome_votes": 5,
+      "top_score": "0-1",
+      "top_score_votes": 4,
+      "average_subjective_confidence": 52,
+      "all_outcomes": {
+        "AWAY": 5
+      },
+      "all_scores": {
+        "0-1": 4,
+        "0-2": 1
+      },
+      "reasons_by_outcome": {
+        "AWAY": [
+          "Slovan Bratislava Şampiyonlar Ligi'nde galibiyet alamadı.",
+          "Slovan Bratislava maçlarında gol atamadı.",
+          "Shakhtar Donetsk puan tablosunda daha avantajlı.",
+          "Shakhtar deplasmanda daha dirençli oynuyor.",
+          "Slovan Bratislava son 4 maçta gol atamadı ve 13 gol yedi."
+        ]
+      },
+      "disagreement": false,
+      "failed_ai": []
+    },
+    "delivered_models": [
+      "Gemini 3.5 Flash-Lite",
+      "Groq Qwen 3.8 27B",
+      "Cohere Command A+",
+      "Groq GPT-OSS 120B",
+      "Cloudflare Clef-omni"
+    ],
+    "published_successful_ai": 5,
+    "published_prediction_complete": true,
+    "prediction_receipt": {
+      "complete": true,
+      "transport": "photo",
+      "group_key": "2026-12-09T17:45",
+      "group_size": 1,
+      "message_id": 162
     }
   }
 }
