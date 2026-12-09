@@ -1,5 +1,6 @@
 import providers
-from data_provider import FootballDataError, FotMobError
+import data_provider
+from data_provider import FootballDataError, FotMobClient, FotMobError
 
 
 def match():
@@ -24,7 +25,7 @@ def test_official_sources_log_safe_provider_failures(monkeypatch, capsys):
 
     class FotMob:
         def get_match_official_xi(self, *_args):
-            raise FotMobError("FotMob HTTP hatası (403).")
+            raise FotMobError("FotMob HTTP hatası (403), endpoint=/matchDetails.")
 
     monkeypatch.setattr(providers, "APIFootballClient", ApiFootball)
     monkeypatch.setattr(providers, "FotMobClient", FotMob)
@@ -35,7 +36,7 @@ def test_official_sources_log_safe_provider_failures(monkeypatch, capsys):
     assert "football-data HTTP 429" in output
     assert "source=API-Football | status=ERROR | type=RuntimeError" in output
     assert "source=FotMob | status=ERROR | type=FotMobError" in output
-    assert "FotMob HTTP hatası (403)." in output
+    assert "FotMob HTTP hatası (403), endpoint=/matchDetails." in output
     assert "private-api-key" not in output
 
 
@@ -44,7 +45,9 @@ def test_predicted_xi_logs_fotmob_exception_without_secrets(monkeypatch, capsys)
 
     class FotMob:
         def get_match_predicted_xi(self, *_args):
-            raise FotMobError("FotMob HTTP hatası (403); key=private-api-key")
+            raise FotMobError(
+                "FotMob HTTP hatası (403), endpoint=/matchDetails; key=private-api-key"
+            )
 
     monkeypatch.setattr(providers, "FotMobClient", FotMob)
 
@@ -54,3 +57,18 @@ def test_predicted_xi_logs_fotmob_exception_without_secrets(monkeypatch, capsys)
     assert "575413" in output and "source=FotMob | status=ERROR" in output
     assert "type=FotMobError" in output and "FotMob HTTP hatası (403)" in output
     assert "private-api-key" not in output
+
+
+def test_fotmob_http_error_includes_requested_endpoint(monkeypatch):
+    class Response:
+        status_code = 401
+
+    monkeypatch.setattr(data_provider.requests, "get", lambda *_args, **_kwargs: Response())
+
+    try:
+        FotMobClient()._get("/matchDetails", params={"matchId": 575418})
+    except FotMobError as error:
+        assert "HTTP hatası (401)" in str(error)
+        assert "endpoint=/matchDetails" in str(error)
+    else:
+        raise AssertionError("401 yanıtı FotMobError üretmeliydi")

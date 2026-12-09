@@ -208,11 +208,15 @@ class FotMobClient:
             timeout=FOTMOB_REQUEST_TIMEOUT,
         )
         if response.status_code != 200:
-            raise FotMobError(f"FotMob HTTP hatası ({response.status_code}).")
+            raise FotMobError(
+                f"FotMob HTTP hatası ({response.status_code}), endpoint={path}."
+            )
         try:
             return response.json()
         except ValueError as error:
-            raise FotMobError("FotMob JSON yanıtı okunamadı.") from error
+            raise FotMobError(
+                f"FotMob JSON yanıtı okunamadı, endpoint={path}."
+            ) from error
 
     def get_matches_by_date(self, date: str) -> list[dict[str, Any]]:
         if date in self._matches_cache:
