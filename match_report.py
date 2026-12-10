@@ -471,12 +471,32 @@ def _draw_consensus_cell(draw, y, record):
 def _draw_score_cell(draw, y, record):
     x0, x1 = TABLE_X[2], TABLE_X[3]
     _winner, score, _ov, _sv = _consensus(record)
-    # No made-up "probability" is shown beside the consensus score.
     cx = (x0 + x1) / 2
     _rounded(draw, (x0 + 9, y + 13, x1 - 9, y + 166), 12, CARD_2, BORDER)
-    _draw_center(draw, (cx, y + 50), score.replace("–", "-"), _font(38, True), TEXT if score != "—" else GOLD)
-    if score == "—":
-        _draw_center(draw, (cx, y + 111), "Kesin skor yok", _font(13), MUTED)
+    if score != "—":
+        _draw_center(draw, (cx, y + 50), score.replace("–", "-"), _font(38, True), TEXT)
+        return
+    stats = ((record.get("history") or {}).get("models") or {})
+    ranked = []
+    for model, values in stats.items():
+        if not isinstance(values, dict):
+            continue
+        count = values.get("available", values.get("matches", 0))
+        average = values.get("avg_points", values.get("average_points"))
+        if isinstance(count, int) and count >= 5 and isinstance(average, (int, float)):
+            ranked.append((float(average), model))
+    leader = max(ranked, default=(0, None), key=lambda item: (item[0], item[1] or ""))[1]
+    leader_vote = next((v for v in _successful_votes(record)
+                        if v.get("model") == leader and v.get("result", {}).get("score")), None)
+    if leader_vote:
+        _draw_center(draw, (cx, y + 28), "ARŞİV PUAN LİDERİ", _font(11, True), BLUE)
+        _draw_center(draw, (cx, y + 51), short_model(leader_vote["model"]), _font(13, True), GOLD)
+        _draw_center(draw, (cx, y + 79), str(leader_vote["result"]["score"]).replace("–", "-"),
+                     _font(31, True), TEXT)
+        _draw_center(draw, (cx, y + 119), "Bireysel skor · ortak skor yok", _font(10), MUTED)
+        return
+    _draw_center(draw, (cx, y + 50), "—", _font(38, True), GOLD)
+    _draw_center(draw, (cx, y + 111), "Kesin skor yok", _font(13), MUTED)
 
 
 def _draw_ai_cell(draw, y, record):

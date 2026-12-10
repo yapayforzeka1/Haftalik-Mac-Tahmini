@@ -672,15 +672,65 @@ def drain_prediction_updates(predictions, bot, chat_id, save):
         additions = [v for v in record.get('ai_votes', []) if v.get('success')
                      and isinstance(v.get('result'), dict) and v.get('model') not in known]
         added = '\n'.join(f"🤖 {escape(str(v.get('model', 'Model')))}: {escape(str(v['result'].get('score', '—')))}" for v in additions)
+        sent_as_photo = False
+        try:
+            kickoff = parse_utc(record['match_utc'])
+            in_final_window = kickoff - timedelta(minutes=15) <= now() < kickoff
+        except (KeyError, ValueError, TypeError):
+            in_final_window = False
+        if additions and in_final_window:
+            photo_update = record.setdefault('prediction_update_photo', {})
+            photo_status = photo_update.get('status')
+            if photo_status == 'SENT':
+                receipt['complete'] = True
+                sent_as_photo = True
+            elif photo_status in {'UNCERTAIN', 'SENDING'}:
+                if photo_status == 'SENDING':
+                    photo_update.update({'status': 'UNCERTAIN', 'reason': 'Önceki çalışmada görsel teslimatı doğrulanamadı.'})
+                    save()
+                continue
+            else:
+                photo_update.update({'status': 'SENDING', 'attempted_at': utcnow()})
+                save()
+                try:
+                    from match_report import render_match_group_image
+                    image_path = render_match_group_image([record], test_mode=bool(record.get('test_mode')),
+                                                          update_label='TAHMİN GÜNCELLENDİ')
+                    caption = f"🔄 Tahmin güncellendi · {count}/5 AL"
+                    alerts = []
+                    if old is not None and decision(old) != decision(current):
+                        alerts.append(f"🚨 ORTAK KARAR DEĞİŞTİ: {decision(old)} → {decision(current)}")
+                    if old is not None and score(old) != score(current):
+                        alerts.append(f"🚨 ORTAK SKOR DEĞİŞTİ: {score(old)} → {score(current)}")
+                    if alerts:
+                        caption += "\n" + "\n".join(alerts)
+                    result = bot.photo(chat_id, image_path,
+                                       caption=caption)
+                except TelegramDeliveryUncertain as exc:
+                    photo_update.update({'status': 'UNCERTAIN', 'reason': safe_error(exc), 'finished_at': utcnow()})
+                    save()
+                    print(f"Tahmin görsel güncellemesi belirsiz; tekrar engellendi: {record.get('match_id')}", flush=True)
+                    continue
+                except (TelegramError, OSError) as exc:
+                    photo_update.update({'status': 'REJECTED', 'reason': safe_error(exc), 'finished_at': utcnow()})
+                    save()
+                    print(f"Tahmin görsel güncellemesi bekliyor: {record.get('match_id')} / {safe_error(exc)}", flush=True)
+                    continue
+                photo_update.update({'status': 'SENT', 'message_id': result.get('message_id'), 'finished_at': utcnow()})
+                receipt['complete'] = True
+                receipt['transport'] = 'photo'
+                receipt['message_id'] = result.get('message_id')
+                sent_as_photo = True
         text = (f"🔄 <b>TAHMİN GÜNCELLENDİ · {count}/5 AL</b>\n\n"
                 f"⚽ {escape(str(record.get('home_team', '—')))} — {escape(str(record.get('away_team', '—')))}\n{added}\n\n"
                 f"{comparison('ORTAK KARAR', decision(old), decision(current))}\n\n"
                 f"{comparison('ORTAK SKOR', score(old), score(current))}")
-        try:
-            deliver_text(bot, chat_id, text, receipt, save, parse_mode='HTML')
-        except (TelegramError, OSError) as exc:
-            print(f"Tahmin güncellemesi bekliyor: {record.get('match_id')} / {safe_error(exc)}")
-            continue
+        if not sent_as_photo:
+            try:
+                deliver_text(bot, chat_id, text, receipt, save, parse_mode='HTML')
+            except (TelegramError, OSError) as exc:
+                print(f"Tahmin güncellemesi bekliyor: {record.get('match_id')} / {safe_error(exc)}")
+                continue
         if receipt.get('complete'):
             record['prediction_update_required'] = False
             record['published_successful_ai'] = count
@@ -918,6 +968,12 @@ def prepare_prediction(r, match, football, predictions, state, save, deadline, t
     # Do not start a second round that would bypass Retry-After or multiply calls.
     r['ai_votes'] = [asdict(v) for v in votes]
     r['total_ai'] = len(votes)
+    successful_models = {v.get('model') for v in r['ai_votes']
+                         if v.get('success') and isinstance(v.get('result'), dict)}
+    missing_models = [v.get('model', 'Unknown') for v in r['ai_votes'] if v.get('model') not in successful_models]
+    print(f"AI COVERAGE | {r.get('match_id')} | {len(successful_models)}/5"
+          f" | missing={','.join(missing_models) if missing_models else '-'}"
+          f" | retry=next scheduled run if provider permits", flush=True)
     complete = _votes_complete(r['ai_votes'])
     successful_count = _successful_ai_count(r['ai_votes'])
     if previous_ready and _vote_signature(previous_votes) == _vote_signature(r['ai_votes']):

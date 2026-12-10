@@ -8,7 +8,7 @@ from __future__ import annotations
 import hashlib
 import json
 from collections import defaultdict
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
 
 from scoring import VERSION, outcome, parse_score, score_prediction
 
@@ -212,9 +212,37 @@ def maybe_propose_rollback(predictions, state):
 def learning_context(predictions, state, kickoff):
     prior = {k: r for k, r in predictions.items() if eligible(r, kickoff) and r.get("post_match_analysis")}
     summary = summarize(prior)
+    cutoff = kickoff - timedelta(days=14)
+    recent = {}
+    for record in prior.values():
+        try:
+            match_time = datetime.fromisoformat(record["match_utc"].replace("Z", "+00:00"))
+        except (KeyError, TypeError, ValueError):
+            continue
+        if not cutoff <= match_time < kickoff:
+            continue
+        review = record.get("post_match_analysis") or {}
+        for row in review.get("models", []):
+            model = row.get("model")
+            if not model:
+                continue
+            item = recent.setdefault(model, {"opportunities": 0, "available": 0, "points": 0,
+                                             "exact": 0, "outcome_correct": 0})
+            item["opportunities"] += 1
+            if row.get("available") and isinstance(row.get("points"), (int, float)):
+                item["available"] += 1
+                item["points"] += row["points"]
+                item["exact"] += bool(row.get("exact"))
+                item["outcome_correct"] += bool(row.get("outcome_correct"))
+    for item in recent.values():
+        n = item["available"]
+        item["average_points"] = round(item["points"] / n, 2) if n else None
+        item["exact_rate"] = round(item["exact"] / n, 3) if n else None
+        item["outcome_rate"] = round(item["outcome_correct"] / n, 3) if n else None
     return {"policy": state["policy"], "instruction": POLICIES[state["policy"]],
             "historical_matches": len(prior), "models": summary["models"],
+            "recent_14d_models": recent,
             "feature_associations": summary["feature_associations"],
             "declared_factor_associations": dict(sorted(factor_summary(prior).items(),
                 key=lambda item:item[1]['used'], reverse=True)[:10]),
-            "warning": "Örneklem küçük olabilir. Korelasyon neden değildir; geçmiş sonuçları kopyalama."}
+            "warning": "Örneklem küçük olabilir. 14 günlük model metrikleri yalnızca yardımcı bağlamdır; korelasyon neden değildir ve geçmiş sonuçları kopyalama."}
