@@ -678,7 +678,7 @@ def drain_prediction_updates(predictions, bot, chat_id, save):
             in_final_window = kickoff - timedelta(minutes=15) <= now() < kickoff
         except (KeyError, ValueError, TypeError):
             in_final_window = False
-        if additions and in_final_window:
+        if additions and in_final_window and callable(getattr(bot, 'photo', None)):
             photo_update = record.setdefault('prediction_update_photo', {})
             photo_status = photo_update.get('status')
             if photo_status == 'SENT':
